@@ -1,0 +1,369 @@
+// Bank soal TWK: Bela Negara (sumber: Try Out SKD CASN 2027 Part 7)
+// Bisa dimuat bersama file lain: soal ditambahkan ke kelompok 'bela-negara'.
+window.BANK_SOAL = window.BANK_SOAL || {};
+(function () {
+  var g = window.BANK_SOAL['bela-negara'] || (window.BANK_SOAL['bela-negara'] = { indikator: 'Bela Negara', soal: [] });
+  var baru = [
+  {
+    "soal": "Radikalisme dan intoleransi dapat merusak hubungan sosial serta mengancam persatuan bangsa. Sebagai wujud bela negara dalam menjaga keutuhan NKRI, langkah yang paling tepat untuk mencegah perpecahan dalam masyarakat adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperluas pendidikan toleransi untuk meningkatkan kesadaran masyarakat terhadap keberagaman.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini relevan karena pendidikan toleransi dapat meningkatkan pemahaman masyarakat, tetapi lebih menekankan peningkatan kesadaran."
+      },
+      {
+        "teks": "Melibatkan tokoh masyarakat dalam menyampaikan pentingnya menjaga persatuan bangsa.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mendukung persatuan melalui peran tokoh masyarakat, tetapi belum secara langsung mengatasi prasangka antarkelompok."
+      },
+      {
+        "teks": "Mengadakan kegiatan sosial lintas kelompok untuk mempererat hubungan antarwarga.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini cukup tepat karena kegiatan sosial dapat mempererat hubungan warga, tetapi belum tentu menyelesaikan perbedaan yang menjadi sumber ketegangan."
+      },
+      {
+        "teks": "Membangun dialog antarkelompok untuk mengatasi prasangka dan memperkuat kepercayaan.",
+        "bobot": 5,
+        "pembahasan": "Pilihan ini tepat karena dialog antarkelompok dapat mengatasi prasangka dan membangun kepercayaan yang diperlukan untuk menjaga persatuan masyarakat. Hal ini mencerminkan bela negara dalam menghadapi ancaman nonmiliter yang berpotensi mengganggu keutuhan NKRI. Pilihan ini menekankan penyelesaian sumber perpecahan melalui komunikasi dan saling pengertian antarkelompok."
+      },
+      {
+        "teks": "Meningkatkan kerja sama warga dalam mengawasi penyebaran paham yang memecah persatuan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini penting untuk mencegah penyebaran paham yang memecah persatuan, tetapi lebih menekankan pengawasan daripada perbaikan hubungan sosial."
+      }
+    ]
+  },
+  {
+    "soal": "Seorang guru di daerah terpencil, meskipun dengan fasilitas yang terbatas, tetap berusaha memberikan pendidikan yang terbaik kepada murid-muridnya. Tindakan ini menunjukkan bahwa kesejahteraan di bidang pendidikan dapat ditingkatkan dengan ...",
+    "opsi": [
+      {
+        "teks": "Menginspirasi siswa untuk tetap semangat belajar meskipun dalam kondisi yang serba terbatas.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menginspirasi siswa untuk tetap bersemangat belajar, yang penting, tetapi lebih berfokus pada dampaknya terhadap siswa daripada tindakan guru itu sendiri."
+      },
+      {
+        "teks": "Dedikasi dan pengabdian guru sebagai wujud cinta terhadap bangsa.",
+        "bobot": 5,
+        "pembahasan": "Pilihan ini paling tepat karena tindakan guru di daerah terpencil yang tetap berusaha memberikan pendidikan terbaik meskipun dengan fasilitas yang terbatas adalah bukti nyata dari dedikasi dan pengabdiannya. Dedikasi ini menunjukkan bahwa kesejahteraan pendidikan tidak hanya bergantung pada fasilitas, tetapi juga pada komitmen guru untuk mendidik dengan sepenuh hati. Dengan demikian, pilihan ini menyoroti inti dari tindakan guru sebagai wujud nyata dari cinta dan pengabdian terhadap bangsa."
+      },
+      {
+        "teks": "Membangkitkan rasa tanggung jawab siswa untuk menghargai pendidikan yang mereka terima.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan tanggung jawab siswa, yang relevan, tetapi kurang spesifik dalam menangkap esensi pengabdian guru."
+      },
+      {
+        "teks": "Mendorong siswa untuk saling membantu dan bekerja sama dalam menghadapi tantangan pendidikan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berbicara tentang gotong royong, yang merupakan hasil dari kolaborasi, tetapi bukan cerminan langsung dari tindakan individu guru."
+      },
+      {
+        "teks": "Menanamkan nilai-nilai kegigihan dan dedikasi melalui teladan yang diberikan oleh guru.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menanamkan nilai kegigihan dan dedikasi, yang penting, tetapi lebih bersifat umum dibandingkan dengan pengabdian langsung yang ditunjukkan oleh guru."
+      }
+    ]
+  },
+  {
+    "soal": "Pangeran Diponegoro adalah pahlawan nasional yang dikenal karena keberaniannya melawan penjajahan Belanda. Bagaimana semangat bela negara yang ditunjukkan oleh Pangeran Diponegoro dapat diadaptasi dalam menghadapi tantangan modern terhadap kedaulatan dan keadilan di Indonesia?",
+    "opsi": [
+      {
+        "teks": "Memanfaatkan teknologi digital untuk memperkuat kesadaran nasional dan memperjuangkan keadilan di ranah publik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memanfaatkan teknologi digital, yang penting, tetapi lebih berfokus pada kesadaran daripada tindakan langsung yang memperjuangkan keadilan."
+      },
+      {
+        "teks": "Menggalang dukungan rakyat untuk memberantas praktik korupsi yang merusak fondasi negara.",
+        "bobot": 5,
+        "pembahasan": "Pilihan ini paling tepat. Semangat Pangeran Diponegoro dalam melawan penjajahan Belanda dapat diadaptasi di era modern melalui upaya untuk memberantas korupsi, yang merupakan ancaman serius terhadap kedaulatan dan keadilan di Indonesia. Dengan menggalang dukungan rakyat untuk melawan korupsi, kita dapat memperkuat fondasi negara dan memastikan bahwa keadilan ditegakkan. Dengan demikian, pilihan ini secara langsung mengadaptasi semangat perjuangan Pangeran Diponegoro dalam konteks modern, melalui upaya memberantas korupsi yang merusak kedaulatan dan keadilan di Indonesia."
+      },
+      {
+        "teks": "Menginisiasi diplomasi aktif untuk memperkuat pengaruh Indonesia di tingkat internasional.",
+        "bobot": 0,
+        "pembahasan": "Diplomasi aktif relevan untuk kedaulatan di kancah internasional, tetapi kurang berkaitan dengan keadilan di dalam negeri."
+      },
+      {
+        "teks": "Mendorong revitalisasi ekonomi dengan fokus pada kemandirian dan keberlanjutan sumber daya lokal.",
+        "bobot": 0,
+        "pembahasan": "Revitalisasi ekonomi juga penting, tetapi lebih terkait dengan kemandirian ekonomi daripada langsung memperjuangkan kedaulatan dan keadilan."
+      },
+      {
+        "teks": "Menginspirasi generasi muda untuk terlibat aktif dalam proses demokrasi guna memastikan tegaknya kedaulatan rakyat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mendorong keterlibatan dalam demokrasi, yang penting, tetapi dalam konteks ini memberantas korupsi lebih langsung mencerminkan semangat perjuangan Pangeran Diponegoro."
+      }
+    ]
+  },
+  {
+    "soal": "Pada tahun 1911, Haji Samanhudi mendirikan Sarekat Dagang Islam di Solo sebagai salah satu pergerakan untuk mencapai kemerdekaan Indonesia. Gerakan ini berusaha memperkuat dan mempersatukan bangsa dengan fokus pada penguatan dalam bidang tertentu. Bidang apa yang menjadi fokus utama Sarekat Dagang Islam dalam usahanya membangun kekuatan dan persatuan bangsa?",
+    "opsi": [
+      {
+        "teks": "Ekonomi dengan mendukung pengusaha lokal agar mampu bersaing dengan pengusaha nonlokal dan memperkuat ketahanan ekonomi nasional.",
+        "bobot": 5,
+        "pembahasan": "Sarekat Dagang Islam didirikan oleh Haji Samanhudi pada tahun 1911 di Solo sebagai upaya untuk memperkuat dan mempersatukan bangsa Indonesia. Gerakan ini berfokus pada bidang ekonomi dengan tujuan mendukung pengusaha lokal agar mereka dapat bersaing dengan pengusaha nonlokal. Dengan memperkuat ketahanan ekonomi nasional, Sarekat Dagang Islam berharap dapat mengurangi ketergantungan pada pihak asing dan menciptakan basis ekonomi yang lebih mandiri dan kuat bagi masyarakat Indonesia."
+      },
+      {
+        "teks": "Kebudayaan dengan mempromosikan kesenian daerah untuk memperkuat identitas nasional dan meningkatkan citra Indonesia di mata dunia.",
+        "bobot": 0,
+        "pembahasan": "Sarekat Dagang Islam tidak berfokus pada promosi kesenian daerah. Sesuai namanya, bidang utamanya adalah perdagangan."
+      },
+      {
+        "teks": "Pendidikan dengan menyebarkan ilmu pengetahuan untuk membentuk kesadaran nasional dan mendorong semangat persatuan di kalangan rakyat Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Sarekat Dagang Islam tidak berfokus pada penyebaran ilmu pengetahuan, melainkan pada penguatan usaha para pedagang pribumi."
+      },
+      {
+        "teks": "Keagamaan dengan menggerakkan masyarakat berdasarkan nilai-nilai spiritual untuk memperkuat moralitas dan solidaritas sosial.",
+        "bobot": 0,
+        "pembahasan": "Meskipun anggotanya umumnya pedagang muslim, tujuan utama organisasi ini bukan pembinaan keagamaan, melainkan memperkuat pedagang pribumi dalam menghadapi persaingan dagang."
+      },
+      {
+        "teks": "Politik dengan mengadvokasi kebijakan yang melindungi kepentingan masyarakat lokal dari dominasi pihak asing dan nonlokal.",
+        "bobot": 0,
+        "pembahasan": "Pada awal berdirinya, Sarekat Dagang Islam belum berfokus pada advokasi kebijakan politik. Fokusnya adalah ekonomi perdagangan, sedangkan orientasi politik berkembang kemudian."
+      }
+    ]
+  },
+  {
+    "soal": "Kesadaran berbangsa dan bernegara adalah nilai dasar dari bela negara. Manakah di antara pilihan berikut yang paling tepat mencerminkan sikap sadar berbangsa dan bernegara dalam konteks aktif mengabdi dan mempertahankan integritas bangsa dan negara?",
+    "opsi": [
+      {
+        "teks": "Aktif berpartisipasi dalam program pemerintah dan inisiatif lokal yang bertujuan untuk menguatkan pertahanan dan keamanan nasional.",
+        "bobot": 5,
+        "pembahasan": "Pilihan ini paling tepat karena mencerminkan kesadaran berbangsa dan bernegara secara praktis, yaitu melalui partisipasi aktif dalam program yang ditujukan untuk memperkuat pertahanan dan keamanan negara. Dengan terlibat dalam kegiatan tersebut, seseorang tidak hanya menunjukkan dedikasi terhadap kepentingan nasional, tetapi juga mendukung upaya pemerintah dalam mengamankan wilayah negara dari berbagai ancaman. Pilihan lain juga menunjukkan kesadaran berbangsa dan bernegara, tetapi tidak sefokus pilihan ini pada tindakan langsung."
+      },
+      {
+        "teks": "Menjaga kesehatan fisik dan mental sebagai persiapan diri untuk dapat berkontribusi pada kebutuhan pertahanan negara.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berfokus pada kesehatan sebagai persiapan, bukan tindakan langsung dalam bela negara."
+      },
+      {
+        "teks": "Menyuarakan dan memperjuangkan kebijakan yang mendukung kestabilan politik dan keamanan di wilayah Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berfokus pada advokasi kebijakan, bukan tindakan langsung dalam bela negara."
+      },
+      {
+        "teks": "Memperdalam pemahaman dan menghargai sejarah serta kontribusi pahlawan nasional dalam mempertahankan kemerdekaan Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berfokus pada apresiasi sejarah, bukan tindakan langsung dalam bela negara."
+      },
+      {
+        "teks": "Menanamkan nilai-nilai patriotisme dan nasionalisme kepada generasi muda melalui pendidikan dan kegiatan sosial.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berfokus pada pendidikan nilai, bukan tindakan langsung dalam bela negara."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan pernyataan berikut!\n1) Mengembangkan usaha lokal untuk memperluas kesempatan kerja bagi masyarakat.\n2) Menolak keterlibatan dalam penyebaran ajakan kekerasan terhadap kelompok tertentu.\n3) Mengikuti pelatihan kebencanaan untuk meningkatkan kesiapan menghadapi keadaan darurat.\n4) Melaporkan upaya perekrutan kelompok kekerasan melalui saluran yang tersedia.\n5) Mendampingi teman yang mendapat tekanan untuk bergabung dengan kelompok kekerasan.\n6) Melestarikan budaya daerah untuk memperkuat identitas bangsa Indonesia.\n\nBentuk bela negara yang secara langsung mencegah berkembangnya kelompok kekerasan yang mengancam persatuan bangsa ditunjukkan oleh pernyataan ...",
+    "opsi": [
+      {
+        "teks": "1, 2, dan 4.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan 1 kurang tepat karena pengembangan usaha lokal memperkuat ekonomi, tetapi tidak secara langsung menghambat kelompok kekerasan. Pilihan ini juga tidak memuat pernyataan 5 tentang pendampingan teman yang ditekan untuk bergabung."
+      },
+      {
+        "teks": "2, 4, dan 5.",
+        "bobot": 5,
+        "pembahasan": "Bela negara mencakup peran warga dalam menghadapi berbagai ancaman terhadap keselamatan masyarakat dan keberlangsungan bangsa. Fokus pertanyaan ini adalah pencegahan berkembangnya kelompok kekerasan, sehingga tindakan yang dipilih harus langsung berkaitan dengan penyebaran ajakan, perekrutan, atau perlindungan terhadap sasaran perekrutan. Pernyataan 2 tepat karena penolakan ikut menyebarkan ajakan kekerasan membatasi perluasan pengaruh kelompok tersebut. Pernyataan 4 tepat karena pelaporan memungkinkan upaya perekrutan ditindaklanjuti oleh pihak yang berwenang. Pernyataan 5 tepat karena pendampingan membantu seseorang menghadapi tekanan dan menghindari keterlibatan dalam kelompok kekerasan. Pernyataan 1 dapat memperkuat ketahanan ekonomi masyarakat, tetapi tidak secara langsung menangani kegiatan kelompok kekerasan. Pernyataan 3 merupakan bentuk kesiapsiagaan menghadapi ancaman bencana, sedangkan sasaran pertanyaan adalah ancaman kekerasan antarkelompok. Pernyataan 6 memperkuat identitas nasional, tetapi pelestarian budaya belum secara langsung menghambat penyebaran ajakan atau perekrutan. Ketiga pernyataan tersebut tetap bernilai bagi bela negara, tetapi berbeda sasaran dengan yang diminta soal."
+      },
+      {
+        "teks": "2, 3, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan 3 dan 6 kurang tepat karena pelatihan kebencanaan dan pelestarian budaya tidak secara langsung mencegah perekrutan atau penyebaran ajakan kekerasan. Pilihan ini juga tidak memuat pernyataan 4 dan 5."
+      },
+      {
+        "teks": "3, 4, dan 5.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan 3 kurang tepat karena pelatihan kebencanaan berkaitan dengan kesiapan menghadapi bencana, bukan pencegahan kelompok kekerasan. Pilihan ini juga tidak memuat pernyataan 2 tentang menolak ikut menyebarkan ajakan kekerasan."
+      },
+      {
+        "teks": "1, 5, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan 1 dan 6 kurang tepat karena pengembangan usaha lokal dan pelestarian budaya memperkuat ketahanan masyarakat secara umum, tetapi tidak secara langsung mencegah kelompok kekerasan. Pilihan ini juga tidak memuat pernyataan 2 dan 4."
+      }
+    ]
+  },
+  {
+    "soal": "Sebuah instansi pemerintah mengalami serangan siber yang berupaya mengambil data masyarakat dan melumpuhkan layanan publik. Seorang warga yang memiliki keahlian teknologi informasi ikut membantu pengamanan sistem sesuai kemampuannya. Prinsip peran warga negara dalam bela negara yang paling tepat tercermin dalam situasi tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Bela negara dilakukan dengan menjaga layanan pemerintah tetap berjalan bagi masyarakat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini masih tepat dalam konteks menjaga keberlangsungan layanan, tetapi lebih menekankan hasil pelayanan daripada peran warga dalam menghadapi ancaman."
+      },
+      {
+        "teks": "Bela negara diwujudkan melalui peningkatan kualitas sistem agar pelayanan semakin efektif.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini positif karena peningkatan kualitas sistem dapat mendukung pelayanan, tetapi fokusnya lebih pada efektivitas layanan, bukan bela negara."
+      },
+      {
+        "teks": "Bela negara melalui teknologi diarahkan pada perlindungan sarana pemerintah dari gangguan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga relevan karena perlindungan sarana pemerintah penting, tetapi masih mempersempit bela negara pada pengamanan sistem."
+      },
+      {
+        "teks": "Bela negara dapat dilakukan sesuai keahlian untuk menghadapi ancaman nonmiliter terhadap negara.",
+        "bobot": 5,
+        "pembahasan": "Bela negara merupakan hak dan kewajiban setiap warga negara yang dapat diwujudkan sesuai peran, kemampuan, dan bidang keahlian masing-masing. Bela negara juga tidak terbatas pada menghadapi ancaman militer, tetapi mencakup ancaman nonmiliter seperti serangan siber yang dapat mengganggu layanan publik, keamanan data, dan kepentingan negara. Pilihan ini paling tepat karena menunjukkan bahwa warga negara dapat menggunakan keahliannya untuk membantu menghadapi ancaman nonmiliter terhadap negara. Dalam konteks soal, kemampuan teknologi informasi dimanfaatkan untuk membantu mengamankan sistem pemerintah dari serangan siber. Oleh karena itu, pilihan ini paling utuh mencerminkan prinsip peran warga negara dalam bela negara."
+      },
+      {
+        "teks": "Bela negara diwujudkan melalui partisipasi warga dalam menjaga kepentingan umum.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini benar bahwa partisipasi warga diperlukan untuk menjaga kepentingan umum, tetapi belum menegaskan bahwa peran tersebut dapat dilakukan sesuai keahlian dalam menghadapi ancaman nonmiliter."
+      }
+    ]
+  },
+  {
+    "soal": "Petani di desa memakai mesin impor, tetapi perbaikannya masih bergantung pada teknisi asing. Sejumlah teknisi muda kemudian melatih petani memperbaiki mesin tersebut. Makna utama bela negara dalam menghadapi modernisasi tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Mempercepat kemajuan pertanian melalui penambahan peralatan berteknologi tinggi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena kasus tidak menunjukkan penambahan peralatan, melainkan peningkatan kemampuan mengelola mesin yang sudah digunakan."
+      },
+      {
+        "teks": "Memperkuat ketahanan pangan melalui penguasaan teknologi oleh masyarakat.",
+        "bobot": 5,
+        "pembahasan": "Bela negara dalam menghadapi modernisasi dapat diwujudkan melalui penggunaan keahlian untuk meningkatkan kemandirian masyarakat dan memperkuat ketahanan bangsa. Dalam kasus ini, penggunaan mesin modern masih disertai ketergantungan pada teknisi asing untuk memperbaikinya. Ketergantungan tersebut dapat menghambat kegiatan produksi apabila mesin rusak dan bantuan teknisi belum tersedia. Pilihan ini paling tepat karena pelatihan yang diberikan teknisi muda meningkatkan kemampuan petani dalam menangani kerusakan mesin. Kemampuan tersebut membantu menjaga kelancaran produksi tanaman pangan sehingga mendukung ketahanan pangan. Nilai bela negaranya terletak pada kontribusi keahlian untuk mengurangi kerentanan masyarakat dan menjaga keberlangsungan produksi."
+      },
+      {
+        "teks": "Membangun kemandirian pertanian melalui penggantian teknologi impor dengan lokal.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena mesin impor tetap dipakai. Kemandirian dalam kasus ini dibangun melalui penguasaan teknologi, bukan penggantian asal produknya."
+      },
+      {
+        "teks": "Mendorong pemerataan pembangunan melalui penyeragaman keterampilan kerja petani.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena pelatihan bertujuan meningkatkan kemampuan sesuai kebutuhan perbaikan mesin; tidak terdapat upaya menyeragamkan keterampilan petani sebagai dasar pemerataan pembangunan."
+      },
+      {
+        "teks": "Meningkatkan daya saing pertanian melalui penerapan standar teknisi asing.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena keberadaan teknisi asing tidak berarti kegiatan tersebut bertujuan menerapkan standar kerja asing. Fokus kegiatannya adalah membangun kemampuan petani."
+      }
+    ]
+  },
+  {
+    "soal": "Warga bergiliran menjaga lingkungan dan berkoordinasi dengan aparat ketika menemukan gangguan keamanan. Arti penting bela negara yang paling tepat adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperkuat solidaritas dalam menjaga ketertiban.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena solidaritas memang terbentuk melalui kegiatan bersama, tetapi inti kasus bukan sekadar mempererat hubungan antarwarga."
+      },
+      {
+        "teks": "Menumbuhkan tanggung jawab bersama menjaga keamanan.",
+        "bobot": 5,
+        "pembahasan": "Bela negara dapat diwujudkan melalui keterlibatan warga dalam menjaga keamanan sesuai peran masing-masing. Dalam soal, warga bergiliran menjaga lingkungan dan berkoordinasi dengan aparat. Hal tersebut menunjukkan adanya pembagian peran dan kesadaran bahwa keamanan bukan hanya tugas aparat, tetapi juga menjadi tanggung jawab bersama masyarakat. Pilihan ini paling tepat karena langsung mencerminkan kesadaran warga untuk ikut bertanggung jawab menjaga keamanan lingkungan. Adanya pembagian giliran dan koordinasi dengan aparat menunjukkan partisipasi yang teratur dan dilakukan bersama. Jadi, pilihan ini paling sesuai karena menggambarkan arti penting bela negara dalam kehidupan sehari-hari, yaitu tumbuhnya tanggung jawab bersama untuk ikut menjaga keamanan lingkungan."
+      },
+      {
+        "teks": "Meningkatkan kesiapan menghadapi gangguan lingkungan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan situasi tersebut karena warga menjadi lebih siap menghadapi gangguan, tetapi kesiapan hanya merupakan salah satu dampak dari kegiatan pengamanan, bukan makna utamanya."
+      },
+      {
+        "teks": "Membangun kedisiplinan menjalankan aturan keamanan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan kedisiplinan dalam mengikuti aturan atau jadwal pengamanan, sedangkan soal lebih menyoroti keterlibatan warga secara bersama."
+      },
+      {
+        "teks": "Menumbuhkan keberanian dalam melindungi lingkungan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih menekankan keberanian menghadapi ancaman, padahal tindakan warga dalam soal lebih menunjukkan partisipasi dan tanggung jawab daripada keberanian secara langsung."
+      }
+    ]
+  },
+  {
+    "soal": "Setelah Agresi Militer Belanda II, Belanda berusaha meyakinkan dunia bahwa Republik Indonesia telah kehilangan kekuatan politik dan militernya. Serangan Umum 1 Maret 1949 kemudian menunjukkan bahwa TNI masih mampu melakukan perlawanan terorganisasi di Yogyakarta. Pelajaran strategis yang paling tepat dari peristiwa tersebut bagi perjuangan mempertahankan kemerdekaan adalah ...",
+    "opsi": [
+      {
+        "teks": "Perjuangan militer dapat memperkuat posisi diplomasi ketika mampu menunjukkan eksistensi dan kekuatan Republik kepada dunia internasional.",
+        "bobot": 5,
+        "pembahasan": "Serangan Umum 1 Maret 1949 memiliki arti penting bukan hanya dari sisi militer, tetapi juga dari sisi politik dan diplomasi. Setelah Agresi Militer Belanda II, Belanda berusaha membangun kesan bahwa Republik Indonesia telah kehilangan kekuatan dan tidak lagi mampu mempertahankan eksistensinya. Keberhasilan TNI melakukan serangan terorganisasi di Yogyakarta menunjukkan bahwa Republik masih memiliki kekuatan dan kemampuan untuk melawan. Pilihan ini paling tepat karena menggambarkan hubungan antara perjuangan militer dan diplomasi, yaitu bahwa keberhasilan di medan pertempuran dapat memperkuat posisi Indonesia dalam memperjuangkan pengakuan dan dukungan di tingkat internasional. Oleh karena itu, pilihan ini paling tepat karena menunjukkan bahwa perjuangan militer dapat menjadi alat strategis untuk memperkuat perjuangan diplomasi Indonesia."
+      },
+      {
+        "teks": "Penguasaan wilayah menjadi tujuan utama perjuangan karena menentukan keberlangsungan pemerintahan Republik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena penguasaan Yogyakarta dalam serangan tersebut tidak bersifat permanen sehingga bukan tujuan utama perjuangan."
+      },
+      {
+        "teks": "Tekanan bersenjata diperlukan untuk menggantikan diplomasi ketika pihak lawan tidak menghormati kesepakatan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga kurang tepat karena perjuangan bersenjata tidak menggantikan diplomasi, melainkan berjalan berdampingan dan saling memperkuat."
+      },
+      {
+        "teks": "Dukungan internasional dapat diperoleh apabila perjuangan Indonesia menunjukkan keunggulan militer terhadap Belanda.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlalu menekankan keunggulan militer, padahal tujuan utamanya bukan membuktikan bahwa Indonesia lebih kuat secara militer daripada Belanda, melainkan menunjukkan bahwa Republik masih eksis dan mampu melakukan perlawanan."
+      },
+      {
+        "teks": "Perlawanan rakyat akan semakin kuat apabila seluruh strategi perjuangan diarahkan pada perebutan pusat pemerintahan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga terlalu sempit karena perjuangan mempertahankan kemerdekaan tidak hanya berpusat pada perebutan pusat pemerintahan, tetapi dilakukan melalui berbagai strategi politik, militer, dan diplomasi."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan tindakan berikut!\n1) Seorang dokter memilih bertugas di wilayah terpencil untuk membantu masyarakat yang kekurangan tenaga kesehatan.\n2) Seorang atlet mengikuti pemusatan latihan nasional dalam waktu panjang untuk mempersiapkan diri mewakili Indonesia dalam kejuaraan internasional.\n3) Seorang pegawai memilih penugasan yang paling sesuai dengan kemampuan dan kenyamanannya agar dapat menjaga kualitas kinerja.\n4) Masyarakat bekerja sama melindungi wilayahnya dari tindakan yang mengancam keutuhan NKRI.\n5) Seorang pengusaha hanya menggunakan produk dalam negeri meskipun kualitasnya tidak sesuai kebutuhan masyarakat.\nBerdasarkan sikap patriotisme, tindakan yang menunjukkan pengabdian dan kesediaan berkorban demi kepentingan bangsa ditunjukkan oleh nomor ...",
+    "opsi": [
+      {
+        "teks": "1), 2), dan 3).",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena memuat pernyataan 3 yang masih mengutamakan kenyamanan pribadi dan tidak memuat pernyataan 4 tentang melindungi keutuhan NKRI."
+      },
+      {
+        "teks": "1), 4), dan 5).",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena memuat pernyataan 5 yang mengabaikan kebutuhan masyarakat dan tidak memuat pernyataan 2 tentang pengorbanan atlet demi bangsa."
+      },
+      {
+        "teks": "1), 2), dan 4).",
+        "bobot": 5,
+        "pembahasan": "Patriotisme merupakan sikap cinta tanah air yang diwujudkan melalui pengabdian, keberanian, kerja nyata, serta kesediaan memberikan waktu, tenaga, maupun kepentingan pribadi demi bangsa dan negara. Pernyataan 1 tepat karena dokter bersedia mengabdikan keahliannya di wilayah terpencil yang kekurangan tenaga kesehatan sehingga menunjukkan kepedulian dan pengabdian nyata kepada masyarakat. Pernyataan 2 juga tepat karena atlet mengikuti pemusatan latihan nasional dalam waktu panjang untuk mempersiapkan diri mewakili Indonesia, yang menunjukkan komitmen serta pengorbanan waktu dan tenaga demi membawa nama bangsa. Pernyataan 4 tepat karena masyarakat ikut melindungi wilayah dari tindakan yang mengancam keutuhan NKRI sehingga mencerminkan keberanian dan tanggung jawab terhadap negara. Pernyataan 3 memang menunjukkan sikap profesional, tetapi masih menempatkan kenyamanan pribadi sebagai pertimbangan sehingga unsur pengorbanannya belum kuat. Pernyataan 5 juga kurang tepat karena patriotisme tidak berarti menggunakan produk dalam negeri secara tidak rasional ketika kualitasnya tidak sesuai kebutuhan masyarakat. Oleh karena itu, tindakan yang paling mencerminkan pengabdian dan kesediaan berkorban demi kepentingan bangsa ditunjukkan oleh pernyataan 1, 2, dan 4."
+      },
+      {
+        "teks": "2), 3), dan 4).",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena memuat pernyataan 3 yang unsur pengorbanannya belum kuat dan tidak memuat pernyataan 1 tentang pengabdian dokter di wilayah terpencil."
+      },
+      {
+        "teks": "3), 4), dan 5).",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena memuat pernyataan 3 dan 5 serta tidak memuat pernyataan 1 dan 2 yang jelas menunjukkan pengabdian dan pengorbanan."
+      }
+    ]
+  },
+  {
+    "soal": "Sekelompok mahasiswa terpilih mengikuti kompetisi konten digital yang dapat memperkuat portofolio mereka. Pada saat yang sama daerahnya terkena banjir dan posko kekurangan relawan digital sehingga verifikasi informasi serta penyaluran bantuan mulai terhambat. Sikap yang paling mencerminkan rela berkorban adalah ...",
+    "opsi": [
+      {
+        "teks": "Tetap mengikuti kompetisi dan menyumbangkan sebagian hadiah apabila berhasil menjadi juara.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kepedulian, tetapi bantuan baru diberikan apabila mahasiswa berhasil memperoleh hadiah sehingga belum menjawab kebutuhan posko saat itu."
+      },
+      {
+        "teks": "Membuat konten penggalangan bantuan sambil tetap memprioritaskan persiapan kompetisi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga bermanfaat karena membantu penggalangan bantuan, tetapi persiapan kompetisi tetap menjadi prioritas utama."
+      },
+      {
+        "teks": "Mengajak relawan lain menangani informasi posko sementara mereka membantu penggalangan dana secara daring.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini positif karena tetap memberikan kontribusi melalui penggalangan dana, tetapi kebutuhan utama posko terhadap kemampuan digital justru dialihkan kepada relawan lain."
+      },
+      {
+        "teks": "Membagi waktu antara kompetisi dan posko agar kontribusi sosial serta kesempatan pribadi tetap berjalan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat seimbang karena berusaha menjalankan dua kepentingan sekaligus, tetapi dalam kondisi darurat yang membutuhkan kemampuan mereka secara segera, sikap tersebut belum menunjukkan pengorbanan yang paling kuat."
+      },
+      {
+        "teks": "Menunda keikutsertaan dan menggunakan kemampuan digital untuk membantu posko sampai penyaluran bantuan terkendali.",
+        "bobot": 5,
+        "pembahasan": "Rela berkorban merupakan kesediaan mendahulukan kepentingan masyarakat, bangsa, dan negara ketika terdapat kepentingan pribadi yang juga bernilai. Dalam konteks soal, posko sedang kekurangan relawan digital sehingga kemampuan mahasiswa dibutuhkan segera untuk memverifikasi informasi dan membantu kelancaran penyaluran bantuan. Pilihan ini paling tepat karena mahasiswa bersedia menunda kesempatan yang bermanfaat bagi portofolionya dan menggunakan kemampuan yang dimiliki untuk memenuhi kebutuhan masyarakat yang lebih mendesak. Tindakan tersebut menunjukkan adanya pengorbanan nyata terhadap kesempatan pribadi demi kepentingan bersama. Oleh karena itu, pilihan ini paling mencerminkan rela berkorban karena kepentingan masyarakat yang mendesak ditempatkan di atas kesempatan pribadi."
+      }
+    ]
+  }
+];
+  baru.forEach(function (q) { g.soal.push(q); });
+})();
