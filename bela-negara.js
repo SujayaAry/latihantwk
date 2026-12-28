@@ -363,6 +363,126 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Rela berkorban merupakan kesediaan mendahulukan kepentingan masyarakat, bangsa, dan negara ketika terdapat kepentingan pribadi yang juga bernilai. Dalam konteks soal, posko sedang kekurangan relawan digital sehingga kemampuan mahasiswa dibutuhkan segera untuk memverifikasi informasi dan membantu kelancaran penyaluran bantuan. Pilihan ini paling tepat karena mahasiswa bersedia menunda kesempatan yang bermanfaat bagi portofolionya dan menggunakan kemampuan yang dimiliki untuk memenuhi kebutuhan masyarakat yang lebih mendesak. Tindakan tersebut menunjukkan adanya pengorbanan nyata terhadap kesempatan pribadi demi kepentingan bersama. Oleh karena itu, pilihan ini paling mencerminkan rela berkorban karena kepentingan masyarakat yang mendesak ditempatkan di atas kesempatan pribadi."
       }
     ]
+  },
+  {
+    "soal": "Modernisasi industri membuka pekerjaan baru, tetapi keterampilan pemuda setempat belum sesuai dengan kebutuhan industri. Program organisasi kepemudaan yang paling mencerminkan bela negara adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperluas jenis pelatihan agar pemuda memiliki keterampilan di berbagai bidang.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan keluasan keterampilan, tetapi banyaknya bidang yang dipelajari belum menjamin kesesuaian dengan pekerjaan."
+      },
+      {
+        "teks": "Menggunakan tuntutan pekerjaan sebagai dasar penentuan keterampilan yang akan dilatih.",
+        "bobot": 5,
+        "pembahasan": "Bela negara dalam menghadapi modernisasi dapat diwujudkan melalui peningkatan kemampuan generasi muda untuk memperkuat daya saing dan ketahanan ekonomi bangsa. Persoalan utama dalam soal adalah ketidaksesuaian keterampilan pemuda dengan kebutuhan industri. Pilihan ini paling tepat karena menjadikan tuntutan pekerjaan sebagai dasar pelatihan sehingga kemampuan yang dikembangkan relevan dengan kebutuhan tersebut. Dengan demikian, kontribusi yang paling sesuai adalah mempersiapkan kemampuan pemuda berdasarkan tuntutan nyata dunia kerja."
+      },
+      {
+        "teks": "Memperdalam keterampilan yang telah dikuasai agar pemuda memiliki keunggulan khusus.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memperkuat kemampuan yang sudah dimiliki, padahal keterampilan tersebut belum sesuai dengan kebutuhan industri."
+      },
+      {
+        "teks": "Menentukan materi pelatihan berdasarkan minat pemuda agar partisipasi belajar meningkat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini dapat meningkatkan motivasi belajar, tetapi minat peserta tetap perlu dihubungkan dengan keterampilan yang dibutuhkan."
+      },
+      {
+        "teks": "Memusatkan pelatihan pada proses seleksi agar peluang diterima kerja meningkat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini meningkatkan kesiapan menghadapi seleksi, tetapi belum menjawab kemampuan menjalankan pekerjaan setelah diterima."
+      }
+    ]
+  },
+  {
+    "soal": "Warga di sekitar fasilitas listrik yang menunjang layanan publik beberapa kali melihat aktivitas mencurigakan pada malam hari. Sebagian warga ingin bertindak langsung agar potensi gangguan dapat segera dicegah. Tindakan yang paling sesuai dengan Pasal 27 ayat (3) UUD NRI Tahun 1945 adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperketat penjagaan lingkungan dengan membatasi akses pihak luar untuk sementara.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kepedulian terhadap keamanan, tetapi pembatasan akses oleh warga dapat melampaui perannya."
+      },
+      {
+        "teks": "Memeriksa identitas pihak yang dicurigai agar informasi yang diperoleh lebih lengkap.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat aktif, tetapi pemeriksaan langsung terhadap pihak yang baru dicurigai bukan kewenangan masyarakat."
+      },
+      {
+        "teks": "Menyampaikan temuan kepada warga sekitar agar kewaspadaan bersama semakin meningkat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini dapat meningkatkan kewaspadaan bersama, tetapi belum memastikan adanya tindak lanjut yang tepat."
+      },
+      {
+        "teks": "Membentuk patroli warga secara teratur sambil menunggu arahan penanganan dari aparat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga positif karena patroli warga merupakan bentuk partisipasi dalam menjaga lingkungan, tetapi masih berhenti pada peningkatan penjagaan dan menunggu arahan. Karena dalam stimulus sudah terdapat temuan konkret, langkah yang lebih tepat adalah melaporkannya kepada pihak berwenang."
+      },
+      {
+        "teks": "Meningkatkan pengawasan lingkungan lalu melaporkan temuan kepada aparat yang berwenang.",
+        "bobot": 5,
+        "pembahasan": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Artinya, warga perlu berperan aktif ketika menemukan potensi ancaman terhadap kepentingan negara, tetapi tindakan tersebut tetap harus dilakukan sesuai peran dan kewenangannya. Pilihan ini paling tepat karena warga menunjukkan partisipasi aktif melalui pengawasan lingkungan sekaligus memastikan temuan diteruskan kepada aparat yang memiliki kewenangan untuk menindaklanjutinya. Oleh karena itu, pilihan ini paling sesuai karena mencerminkan bela negara yang aktif, bertanggung jawab, dan tetap sesuai kewenangan."
+      }
+    ]
+  },
+  {
+    "soal": "Seorang penulis menemukan buku digital populer yang memuat narasi sejarah secara menyesatkan hingga memicu prasangka antarkelompok. Ia kemudian menyusun karya berbasis sumber tepercaya dan mengadakan diskusi literasi agar masyarakat memahami sejarah secara lebih utuh. Sikap penulis tersebut paling tepat menunjukkan ...",
+    "opsi": [
+      {
+        "teks": "Patriotisme, karena mencurahkan waktu dan kemampuannya untuk kepentingan masyarakat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan patriotisme karena menunjukkan pengabdian, tetapi stimulus tidak menonjolkan pengorbanan pribadi."
+      },
+      {
+        "teks": "Nasionalisme, karena menjaga pemahaman masyarakat terhadap sejarah dan identitas kebangsaan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan nasionalisme karena berkaitan dengan identitas kebangsaan, tetapi belum sekuat unsur menghadapi ancaman informasi."
+      },
+      {
+        "teks": "Bela negara, karena menggunakan keahlian literasinya untuk menghadapi ancaman informasi yang dapat mengganggu persatuan bangsa.",
+        "bobot": 5,
+        "pembahasan": "Bela negara dapat diwujudkan melalui tindakan sesuai profesi dan kemampuan untuk menjaga kepentingan serta keutuhan bangsa dari berbagai ancaman, termasuk ancaman nonmiliter berupa informasi menyesatkan yang dapat memicu perpecahan. Dalam kasus tersebut, penulis tidak hanya menunjukkan kepedulian terhadap sejarah, tetapi menggunakan keahlian literasinya untuk meluruskan narasi yang menimbulkan prasangka antarkelompok. Oleh karena itu, pilihan ini paling tepat karena menunjukkan bentuk bela negara melalui kompetensi yang dimiliki untuk menjaga persatuan bangsa. Dengan demikian, sikap penulis paling tepat menunjukkan bela negara."
+      },
+      {
+        "teks": "Cinta tanah air, karena menunjukkan kepedulian terhadap sejarah sebagai bagian dari kekayaan bangsa.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan cinta tanah air melalui kepedulian terhadap sejarah bangsa, namun fokusnya lebih pada penghargaan terhadap kekayaan bangsa."
+      },
+      {
+        "teks": "Integritas, karena menyampaikan informasi berdasarkan sumber yang dapat dipertanggungjawabkan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan integritas karena penulis menggunakan sumber tepercaya, tetapi hal tersebut merupakan cara bertindak, bukan inti sikap yang paling dominan."
+      }
+    ]
+  },
+  {
+    "soal": "Dalam Puputan Margarana tahun 1946, I Gusti Ngurah Rai memimpin perlawanan terhadap Belanda hingga gugur bersama pasukannya. Nilai rela berkorban demi bangsa paling jelas tercermin dalam ...",
+    "opsi": [
+      {
+        "teks": "Keberaniannya tetap memimpin perlawanan dalam situasi yang sulit.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena lebih menonjolkan nilai keberanian. Seseorang dapat disebut berani ketika tetap menghadapi ancaman atau keadaan sulit. Namun, keberanian belum tentu disertai kesediaan mengorbankan kepentingan pribadi untuk tujuan yang lebih besar."
+      },
+      {
+        "teks": "Kesediaannya menghadapi risiko besar demi mempertahankan kemerdekaan.",
+        "bobot": 5,
+        "pembahasan": "Nilai rela berkorban ditunjukkan ketika seseorang bersedia menghadapi risiko, kehilangan kepentingan pribadi, bahkan keselamatan dirinya demi kepentingan bangsa dan negara. Dalam Puputan Margarana, I Gusti Ngurah Rai tetap memimpin perlawanan terhadap Belanda meskipun menyadari besarnya risiko yang dihadapi. Sikap tersebut menunjukkan bahwa mempertahankan kemerdekaan menjadi kepentingan yang lebih utama daripada keselamatan pribadi."
+      },
+      {
+        "teks": "Keteguhannya menjalankan tugas sebagai pemimpin dalam pertempuran.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih menunjukkan tanggung jawab. Seorang pemimpin memang harus tetap menjalankan kewajibannya dalam keadaan sulit. Namun, nilai yang ditekankan adalah keteguhan dalam melaksanakan tugas, bukan pengorbanan kepentingan pribadi demi bangsa."
+      },
+      {
+        "teks": "Kecakapannya mengarahkan pasukan menghadapi tekanan pihak Belanda.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan kemampuan memimpin dan menyusun strategi. Mengatur pasukan merupakan bagian dari kecakapan seorang pemimpin dalam menghadapi pertempuran, sehingga tidak secara khusus menggambarkan nilai rela berkorban."
+      },
+      {
+        "teks": "Kemampuannya mempertahankan semangat pasukan selama perlawanan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kemampuan membangun semangat juang pasukan. Sikap ini penting dalam kepemimpinan karena dapat menjaga keteguhan anggota dalam perjuangan, tetapi fokusnya berada pada pengaruh terhadap pasukan, bukan pada pengorbanan diri demi kepentingan bangsa."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
