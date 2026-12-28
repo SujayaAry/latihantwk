@@ -183,6 +183,96 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini berkaitan dengan kemandirian gerakan, tetapi bukan nilai yang paling menonjol dalam konteks tersebut."
       }
     ]
+  },
+  {
+    "soal": "Pada awal abad ke-20, Dewi Sartika mendirikan Sakola Istri untuk memperluas kesempatan pendidikan bagi perempuan yang saat itu masih terbatas. Jika dikaitkan dengan nilai integritas, penerapan keteladanan tersebut dalam pendidikan saat ini paling tepat ditunjukkan oleh ...",
+    "opsi": [
+      {
+        "teks": "Memperluas kesempatan pendidikan secara setara serta membekali peserta didik dengan kecakapan yang bermanfaat.",
+        "bobot": 5,
+        "pembahasan": "Integritas tidak hanya berkaitan dengan kejujuran, tetapi juga mencakup nilai adil, peduli, tanggung jawab, mandiri, disiplin, kerja keras, sederhana, dan berani. Dalam perjuangan Dewi Sartika, nilai yang paling kuat terlihat adalah adil, karena ia berupaya membuka kesempatan pendidikan bagi perempuan yang pada masa itu masih menghadapi keterbatasan akses. Pilihan ini paling tepat karena mencerminkan perlakuan yang setara dalam memperoleh pendidikan sekaligus memberikan bekal kecakapan yang bermanfaat bagi kehidupan. Oleh karena itu, pilihan ini paling mencerminkan penerapan nilai adil dalam integritas yang dapat diteladani dari perjuangan Dewi Sartika."
+      },
+      {
+        "teks": "Mengembangkan program khusus bagi kelompok tertentu agar kebutuhan belajarnya dapat ditangani secara lebih terarah.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memang memperhatikan kebutuhan kelompok tertentu, tetapi fokusnya lebih pada pengelompokan layanan."
+      },
+      {
+        "teks": "Meningkatkan kegiatan akademik agar peserta didik memiliki ruang yang lebih luas untuk menunjukkan kemampuan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mendorong pengembangan kemampuan akademik, namun belum menekankan kesetaraan kesempatan."
+      },
+      {
+        "teks": "Memperbanyak pelatihan keterampilan agar peserta didik lebih siap memenuhi kebutuhan dunia kerja.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan upaya meningkatkan keterampilan, tetapi lebih berorientasi pada kesiapan kerja."
+      },
+      {
+        "teks": "Memberikan dukungan lebih besar kepada peserta didik berprestasi agar potensinya dapat berkembang secara optimal.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga positif karena mendukung peserta didik berprestasi, tetapi pemberian perhatian berdasarkan prestasi belum menggambarkan semangat memperluas kesempatan pendidikan secara setara."
+      }
+    ]
+  },
+  {
+    "soal": "Sri Sultan Hamengku Buwono IX pernah ditilang karena melanggar lalu lintas. Meski berkedudukan tinggi, ia menerima kesalahan tanpa meminta perlakuan khusus. Keteladanan tersebut paling tepat diterapkan pejabat dengan ...",
+    "opsi": [
+      {
+        "teks": "Menjelaskan kedudukannya agar proses dilakukan secara tepat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menjelaskan kedudukan bukan inti dari keteladanan tersebut. Justru nilai yang ditekankan adalah bahwa jabatan tidak boleh memengaruhi proses penegakan aturan."
+      },
+      {
+        "teks": "Menerima proses hukum tanpa memanfaatkan kedudukannya.",
+        "bobot": 5,
+        "pembahasan": "Keteladanan Sri Sultan Hamengku Buwono IX dalam peristiwa tersebut terlihat dari sikapnya yang tetap menerima proses hukum meskipun memiliki kedudukan tinggi. Ia tidak menggunakan jabatan untuk memperoleh keringanan atau perlakuan khusus. Sikap ini mencerminkan integritas, yaitu bertindak sesuai aturan dan berani menerima konsekuensi atas kesalahan tanpa memanfaatkan kekuasaan."
+      },
+      {
+        "teks": "Memastikan prosedur berjalan benar sebelum menerima sanksi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena memastikan prosedur memang penting, tetapi fokusnya bergeser pada pemeriksaan proses. Dalam konteks soal, nilai utama yang diuji adalah kesediaan menerima aturan tanpa memanfaatkan jabatan."
+      },
+      {
+        "teks": "Menyampaikan pelanggaran sebagai bentuk tanggung jawab publik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena keterbukaan kepada masyarakat merupakan bentuk akuntabilitas, tetapi tidak menjadi inti peristiwa tersebut. Keteladanan Sultan lebih menekankan sikap menerima konsekuensi secara jujur dan adil."
+      },
+      {
+        "teks": "Meminta petugas lain menangani agar proses tetap objektif.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena mengganti petugas bukan langkah yang diperlukan selama proses sudah berjalan sesuai aturan. Objektivitas justru ditunjukkan dengan membiarkan petugas menjalankan tugas tanpa intervensi dari pejabat."
+      }
+    ]
+  },
+  {
+    "soal": "Seorang pegawai mengakui memanipulasi kehadiran dan mengembalikan kelebihan tunjangannya. Ia meminta rekannya menganggap masalah selesai. Sikap yang paling tepat adalah ...",
+    "opsi": [
+      {
+        "teks": "Memastikan pengembalian dana telah tercatat dengan benar.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan ketelitian dalam memastikan pengembalian dana tercatat dengan benar. Namun, tindakan ini hanya menyelesaikan bagian administratif dan belum menangani pelanggaran berupa manipulasi kehadiran."
+      },
+      {
+        "teks": "Meminta rekan membuat komitmen agar tidak mengulanginya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan upaya memperbaiki perilaku rekan agar kesalahan tidak terulang. Akan tetapi, komitmen pribadi tidak menggantikan pertanggungjawaban atas pelanggaran yang sudah terjadi."
+      },
+      {
+        "teks": "Mendorong penyelesaian secara internal dengan pihak terkait.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat baik karena melibatkan pihak terkait dalam penyelesaian. Namun, penyelesaian secara internal belum tentu menggunakan mekanisme resmi sehingga berisiko membuat pelanggaran dianggap selesai berdasarkan kesepakatan tertentu."
+      },
+      {
+        "teks": "Meneruskan temuan tersebut melalui mekanisme yang berlaku.",
+        "bobot": 5,
+        "pembahasan": "Integritas tidak hanya ditunjukkan dengan mengakui kesalahan atau mengembalikan kerugian, tetapi juga dengan bertanggung jawab atas tindakan yang telah dilakukan dan mengikuti aturan yang berlaku. Dalam kasus ini, pegawai memang telah mengembalikan kelebihan tunjangan, tetapi tindakan memanipulasi kehadiran tetap merupakan pelanggaran yang perlu dipertanggungjawabkan. Pengembalian dana memperbaiki kerugian yang timbul, tetapi tidak otomatis membuat pelanggaran dianggap selesai. Pilihan ini paling tepat karena meneruskan temuan melalui mekanisme yang berlaku memungkinkan kejadian tersebut ditelaah dan ditindak secara objektif oleh pihak yang berwenang. Sikap ini menunjukkan bahwa penyelesaian tidak ditentukan berdasarkan hubungan pribadi, tetapi berdasarkan aturan dan pertanggungjawaban yang berlaku."
+      },
+      {
+        "teks": "Memastikan kerugian telah dipulihkan sebelum masalah ditutup.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan pemulihan kerugian, tetapi pengembalian tunjangan hanya memperbaiki akibat finansial. Tindakan manipulasi kehadiran tetap perlu ditangani sesuai ketentuan yang berlaku."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
