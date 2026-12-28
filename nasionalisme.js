@@ -423,6 +423,216 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini juga positif karena mengenalkan makna budaya kepada peserta, tetapi lebih berfokus pada penjelasan, bukan pada peningkatan daya tarik pertunjukan."
       }
     ]
+  },
+  {
+    "soal": "Perhatikan tindakan berikut!\n1) Memprioritaskan produk nasional yang setara mutu dan fungsi.\n2) Mengutamakan produk lokal sebagai bentuk dukungan meskipun belum sesuai kebutuhan.\n3) Memberikan kritik berbasis mutu agar produk nasional semakin kompetitif.\n4) Memilih produk nasional terutama karena menawarkan harga yang paling menguntungkan.\n5) Mempromosikan karya nasional yang unggul tanpa merendahkan produk luar.\n6) Memilih produk yang paling sesuai kebutuhan agar penggunaan sumber daya tetap efisien.\n\nSikap yang paling mencerminkan cinta tanah air secara proporsional ditunjukkan oleh nomor ...",
+    "opsi": [
+      {
+        "teks": "1, 2, dan 4.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena pernyataan 2 mendukung produk lokal meskipun belum sesuai kebutuhan, sedangkan pernyataan 4 terutama didorong oleh pertimbangan harga. Keduanya belum menunjukkan cinta tanah air yang proporsional, walaupun pernyataan 1 sudah tepat."
+      },
+      {
+        "teks": "1, 3, dan 5.",
+        "bobot": 5,
+        "pembahasan": "Cinta tanah air dapat diwujudkan melalui rasa bangga, kepedulian, dan dukungan terhadap hasil karya bangsa secara rasional. Karena itu, pernyataan 1, 3, dan 5 paling tepat. Pernyataan 1 menunjukkan keberpihakan terhadap produk nasional yang memiliki mutu dan fungsi setara. Pernyataan 3 mencerminkan kepedulian terhadap peningkatan kualitas dan daya saing produk dalam negeri melalui kritik yang membangun. Pernyataan 5 menunjukkan kebanggaan terhadap karya bangsa dengan tetap menghargai produk negara lain. Pernyataan 2 kurang tepat karena dukungan terhadap produk lokal tetap perlu mempertimbangkan kesesuaian dengan kebutuhan. Pernyataan 4 memang menghasilkan pilihan terhadap produk nasional, tetapi alasan utamanya adalah keuntungan harga sehingga lebih mencerminkan pertimbangan ekonomi. Pernyataan 6 juga merupakan sikap yang baik karena menekankan efisiensi dan kesesuaian kebutuhan, tetapi belum menunjukkan unsur kebanggaan atau dukungan khusus terhadap hasil karya bangsa. Oleh karena itu, sikap yang paling mencerminkan cinta tanah air secara proporsional ditunjukkan oleh 1, 3, dan 5."
+      },
+      {
+        "teks": "2, 3, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena hanya pernyataan 3 yang sesuai. Pernyataan 2 mengabaikan kesesuaian kebutuhan, sedangkan pernyataan 6 menekankan efisiensi tanpa dukungan khusus terhadap karya bangsa."
+      },
+      {
+        "teks": "1, 4, dan 5.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memuat pernyataan 1 dan 5 yang tepat, tetapi pernyataan 4 lebih mencerminkan pertimbangan ekonomi karena alasan utamanya adalah harga."
+      },
+      {
+        "teks": "3, 5, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memuat pernyataan 3 dan 5 yang tepat, tetapi pernyataan 6 belum menunjukkan kebanggaan atau dukungan khusus terhadap hasil karya bangsa."
+      }
+    ]
+  },
+  {
+    "soal": "Dalam program pertukaran pelajar di luar negeri, mahasiswa Indonesia yang berasal dari berbagai daerah diminta menampilkan sesuatu yang menggambarkan identitas Indonesia. Tindakan yang paling mencerminkan nasionalisme dalam mempertahankan identitas nasional adalah ...",
+    "opsi": [
+      {
+        "teks": "Menampilkan budaya daerah yang paling dikenal masyarakat internasional agar Indonesia memiliki identitas yang mudah dikenali.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memang memperkenalkan budaya Indonesia, tetapi hanya menonjolkan budaya yang paling dikenal sehingga belum merepresentasikan keberagaman identitas nasional secara utuh."
+      },
+      {
+        "teks": "Mengemas pertunjukan mengikuti budaya populer dunia kemudian menambahkan beberapa simbol Indonesia agar lebih mudah diterima penonton.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat adaptif terhadap budaya global, tetapi justru menjadikan unsur Indonesia sebagai pelengkap sehingga identitas nasional dapat kehilangan posisi utama."
+      },
+      {
+        "teks": "Menampilkan keberagaman budaya daerah sebagai bagian dari identitas nasional serta memperkenalkannya dengan bangga sebagai kekayaan bangsa Indonesia.",
+        "bobot": 5,
+        "pembahasan": "Nasionalisme merupakan sikap cinta dan bangga terhadap bangsa yang diwujudkan melalui upaya menjaga identitas nasional, menempatkan kepentingan bangsa di atas kepentingan kelompok, serta tetap terbuka terhadap pergaulan global tanpa kehilangan jati diri. Dalam konteks soal, mahasiswa Indonesia berada di lingkungan internasional dan diminta menampilkan sesuatu yang menggambarkan identitas Indonesia. Pilihan ini paling tepat karena menampilkan keberagaman budaya daerah sebagai satu kesatuan identitas nasional. Budaya daerah tidak diposisikan secara terpisah, tetapi diperkenalkan sebagai bagian dari kekayaan bangsa Indonesia. Sikap tersebut menunjukkan kebanggaan terhadap identitas nasional sekaligus memperlihatkan bahwa keberagaman merupakan kekuatan bangsa. Oleh karena itu, pilihan ini paling mencerminkan nasionalisme karena mampu mempertahankan identitas nasional dengan memperkenalkan keberagaman budaya daerah secara bangga sebagai bagian dari kekayaan bangsa Indonesia."
+      },
+      {
+        "teks": "Memilih budaya daerah secara bergantian agar setiap anggota memperoleh kesempatan yang sama dalam memperkenalkan daerah asalnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan pemerataan kesempatan antaranggota, tetapi fokusnya lebih pada representasi daerah masing-masing daripada memperkuat identitas Indonesia sebagai satu bangsa."
+      },
+      {
+        "teks": "Memusatkan penampilan pada berbagai prestasi Indonesia agar masyarakat internasional mengetahui perkembangan bangsa Indonesia saat ini.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kebanggaan terhadap pencapaian bangsa, tetapi prestasi nasional tidak secara langsung menjawab konteks mempertahankan identitas budaya Indonesia di tengah lingkungan global."
+      }
+    ]
+  },
+  {
+    "soal": "Saat mengikuti pertukaran pelajar, Raka mendengar temannya menilai bahwa gotong royong menunjukkan masyarakat Indonesia kurang mandiri. Tanggapan yang paling mencerminkan cinta tanah air dalam meluruskan penilaian tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Menjelaskan gotong royong sebagai tahap menuju kemandirian seperti masyarakat negara temannya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menempatkan gotong royong sebagai tahap menuju pola kemandirian negara lain, sehingga masih menerima anggapan bahwa masyarakat yang bergotong royong belum mandiri."
+      },
+      {
+        "teks": "Menunjukkan gotong royong sebagai bukti kepedulian sosial yang lebih tinggi daripada bangsa lain.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena membela budaya Indonesia melalui klaim keunggulan atas bangsa lain yang tidak didukung informasi dalam kasus."
+      },
+      {
+        "teks": "Menjelaskan gotong royong sebagai warisan leluhur yang patut dihargai dan dipertahankan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan penghargaan terhadap warisan budaya, tetapi alasan bahwa tradisi diwariskan belum menjawab persoalan hubungan gotong royong dengan kemandirian."
+      },
+      {
+        "teks": "Menjelaskan gotong royong sebagai kerja sama yang tetap menjaga tanggung jawab pribadi.",
+        "bobot": 5,
+        "pembahasan": "Cinta tanah air tercermin melalui kebanggaan dan penghargaan terhadap budaya bangsa yang disertai pemahaman terhadap nilai-nilainya. Dalam pergaulan internasional, sikap tersebut dapat ditunjukkan dengan meluruskan pandangan yang keliru mengenai budaya Indonesia secara beralasan dan tetap menghargai bangsa lain. Pilihan ini paling tepat karena menjelaskan bahwa gotong royong dapat berjalan bersama kemandirian. Setiap orang tetap menyumbangkan kemampuan dan bertanggung jawab atas perannya, sementara pekerjaan dilakukan bersama untuk mencapai tujuan bersama. Karena itu, kesediaan bekerja sama tidak dengan sendirinya menunjukkan ketidakmampuan seseorang untuk mandiri."
+      },
+      {
+        "teks": "Menjelaskan gotong royong sebagai kemandirian kelompok yang menggantikan kemandirian pribadi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menganggap kemandirian kelompok menggantikan kemandirian pribadi, padahal kerja sama tetap memerlukan kontribusi dan tanggung jawab setiap orang."
+      }
+    ]
+  },
+  {
+    "soal": "Perusahaan Indonesia mengembangkan teknologi baterai strategis. Investor asing menawarkan modal besar, tetapi meminta hak pengembangan teknologi dipindahkan ke luar negeri. Keputusan yang paling mencerminkan nasionalisme dengan tetap terbuka terhadap kerja sama internasional dan mengutamakan kepentingan nasional adalah ...",
+    "opsi": [
+      {
+        "teks": "Menegosiasikan investasi sambil menjaga pengembangan teknologi, SDM, dan manfaat strategis tetap di Indonesia.",
+        "bobot": 5,
+        "pembahasan": "Nasionalisme di era globalisasi tidak berarti menolak kerja sama dengan pihak asing, tetapi memastikan kerja sama tersebut tetap menjaga kepentingan strategis bangsa. Pilihan ini paling tepat karena Indonesia tetap memperoleh modal dan akses pasar internasional tanpa kehilangan pengembangan teknologi, peningkatan kemampuan tenaga kerja, dan manfaat jangka panjang bagi negara."
+      },
+      {
+        "teks": "Menerima investasi karena akses pasar internasional dapat meningkatkan nama Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih menekankan pengakuan internasional daripada perlindungan kepentingan nasional."
+      },
+      {
+        "teks": "Mengutamakan pendanaan dalam negeri agar teknologi tetap dikelola sepenuhnya oleh Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kemandirian, tetapi terlalu membatasi peluang kerja sama yang sebenarnya dapat memberi manfaat."
+      },
+      {
+        "teks": "Memberikan hak pengembangan kepada investor asing selama sebagian produksi tetap dilakukan di Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini masih berisiko membuat Indonesia kehilangan kendali atas pengembangan teknologi."
+      },
+      {
+        "teks": "Memilih investor dengan modal terbesar lalu menggunakan sebagian keuntungan untuk inovasi nasional.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih berorientasi pada besarnya investasi dan keuntungan, bukan pada penguasaan teknologi dan kepentingan strategis bangsa."
+      }
+    ]
+  },
+  {
+    "soal": "Pemuda masa kini hidup di tengah perbedaan pandangan, budaya, dan kepentingan daerah. Dalam sebuah forum pemuda nasional, perbedaan pendapat mulai membuat peserta terbagi berdasarkan kelompok asalnya. Tindakan yang paling mencerminkan semangat Sumpah Pemuda adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengurangi pembahasan yang berpotensi menimbulkan perbedaan agar hubungan antarpemuda tetap terjaga.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini hanya menghindari pembahasan yang berbeda sehingga tidak benar-benar menyelesaikan perpecahan."
+      },
+      {
+        "teks": "Memberikan ruang kepada setiap kelompok untuk memperjuangkan kepentingan daerahnya sebelum menentukan tujuan bersama.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini masih menempatkan kepentingan daerah sebagai prioritas awal."
+      },
+      {
+        "teks": "Mengikuti pandangan yang didukung mayoritas agar keputusan dapat segera diterima oleh sebagian besar peserta.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan suara mayoritas, bukan persatuan berdasarkan kebersamaan."
+      },
+      {
+        "teks": "Menyatukan berbagai pandangan dalam kerja sama lintas daerah untuk mencapai tujuan bersama sebagai bangsa Indonesia.",
+        "bobot": 5,
+        "pembahasan": "Semangat Sumpah Pemuda menegaskan nilai persatuan bangsa di tengah perbedaan latar belakang daerah, budaya, dan kelompok. Intinya bukan menghapus perbedaan, tetapi menempatkan identitas sebagai bangsa Indonesia dan kepentingan bersama di atas kepentingan kedaerahan. Pilihan ini paling tepat karena berbagai pandangan tetap diakomodasi, kemudian diarahkan dalam kerja sama lintas daerah untuk mencapai tujuan bersama."
+      },
+      {
+        "teks": "Memperbanyak kegiatan kebersamaan agar setiap kelompok semakin memahami budaya dan karakter daerah lainnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini dapat memperkuat saling pengertian, tetapi belum langsung menyatukan perbedaan untuk mencapai tujuan nasional bersama."
+      }
+    ]
+  },
+  {
+    "soal": "Perjuangan Indonesia pada awal abad ke-20 mulai beralih dari perlawanan daerah menjadi gerakan nasional. Makna paling mendasar dari perubahan tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Tumbuhnya kesadaran berjuang untuk kepentingan bersama sebagai satu bangsa.",
+        "bobot": 5,
+        "pembahasan": "Peralihan dari perjuangan kedaerahan menuju gerakan nasional menunjukkan perubahan penting dalam cara pandang perjuangan bangsa Indonesia. Jika sebelumnya perlawanan lebih banyak dilakukan untuk kepentingan daerah masing-masing, pada masa pergerakan nasional mulai tumbuh kesadaran bahwa penjajahan merupakan persoalan bersama yang harus dihadapi sebagai satu bangsa. Pilihan ini paling tepat karena menunjukkan perubahan yang paling mendasar, yaitu tumbuhnya kesadaran kebangsaan. Perjuangan tidak lagi dipandang sebagai kepentingan daerah tertentu, tetapi sebagai perjuangan bersama untuk kepentingan bangsa Indonesia."
+      },
+      {
+        "teks": "Berkembangnya organisasi modern sebagai sarana perjuangan bersama.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini benar bahwa organisasi modern berkembang sebagai sarana perjuangan, tetapi organisasi merupakan wadah atau alat perjuangan, bukan makna utama dari perubahan tersebut."
+      },
+      {
+        "teks": "Meningkatnya peran kaum terpelajar dalam gerakan kebangsaan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga sesuai dengan perkembangan masa itu karena kaum terpelajar memiliki peran penting, tetapi lebih menunjukkan pelaku yang mendorong pergerakan."
+      },
+      {
+        "teks": "Meluasnya hubungan antardaerah dalam mendukung perjuangan bersama.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menggambarkan semakin luasnya hubungan dan kerja sama antardaerah, tetapi hal tersebut merupakan dampak dari tumbuhnya kesadaran sebagai satu bangsa."
+      },
+      {
+        "teks": "Berubahnya perjuangan menjadi lebih terencana dan terorganisasi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan perubahan strategi perjuangan menjadi lebih terencana dan terorganisasi, tetapi masih berfokus pada cara perjuangan, bukan perubahan kesadaran yang menjadi dasarnya."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan tindakan berikut!\n1) Membangun kerja sama lintas kelompok untuk menyelesaikan persoalan bersama.\n2) Mengutamakan kepentingan daerah agar setiap kelompok mampu berkembang secara mandiri.\n3) Menempatkan kepentingan bangsa di atas perbedaan suku dan golongan.\n4) Memberikan ruang yang sama kepada setiap kelompok tanpa mendorong tujuan kebangsaan bersama.\n5) Mengembangkan kesadaran bahwa kemajuan bangsa memerlukan partisipasi seluruh masyarakat.\n6) Memperkuat identitas kelompok agar dapat bersaing dengan kelompok lain dalam kehidupan nasional.\n\nSikap yang paling mencerminkan semangat perjuangan Indische Partij ditunjukkan oleh nomor ...",
+    "opsi": [
+      {
+        "teks": "1, 2, dan 5.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memuat pernyataan 1 dan 5 yang tepat, tetapi pernyataan 2 masih mengutamakan kepentingan daerah dan kelompok."
+      },
+      {
+        "teks": "1, 3, dan 5.",
+        "bobot": 5,
+        "pembahasan": "Indische Partij menekankan persatuan lintas golongan, kepentingan bangsa, dan tumbuhnya kesadaran kebangsaan serta memperjuangkan persatuan penduduk Hindia tanpa membedakan asal keturunan serta menumbuhkan kesadaran untuk menentukan masa depan bangsa sendiri. Karena itu, pernyataan 1, 3, dan 5 paling sesuai. Pernyataan 1 tepat karena mencerminkan kerja sama tanpa membedakan latar belakang. Pernyataan 3 menegaskan bahwa kepentingan bangsa ditempatkan di atas kepentingan kelompok. Pernyataan 5 menunjukkan kesadaran bahwa kemajuan bangsa memerlukan keterlibatan seluruh masyarakat. Pernyataan 2 kurang tepat karena masih mengutamakan kepentingan daerah dan kelompok. Pernyataan 4 memang menunjukkan kesetaraan, tetapi belum mengarah pada tujuan kebangsaan bersama. Pernyataan 6 lebih menekankan persaingan antarkelompok sehingga tidak sesuai dengan semangat persatuan yang diperjuangkan Indische Partij."
+      },
+      {
+        "teks": "2, 3, dan 4.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena pernyataan 3 memang sesuai, tetapi pernyataan 2 mengutamakan kepentingan daerah dan pernyataan 4 belum mengarah pada tujuan kebangsaan bersama."
+      },
+      {
+        "teks": "3, 4, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memuat pernyataan 3 yang tepat, tetapi pernyataan 4 tidak mendorong tujuan bersama dan pernyataan 6 lebih menekankan persaingan antarkelompok."
+      },
+      {
+        "teks": "1, 5, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memuat pernyataan 1 dan 5 yang tepat, tetapi pernyataan 6 menekankan persaingan antarkelompok sehingga tidak sesuai dengan semangat persatuan."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
