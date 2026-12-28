@@ -543,6 +543,306 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini membantu memenuhi kebutuhan dasar, tetapi sifatnya lebih berupa dukungan langsung dan belum memperkuat akses layanan pemerintah secara berkelanjutan."
       }
     ]
+  },
+  {
+    "soal": "Dalam suatu kondisi yang dinilai memenuhi syarat untuk ditetapkan sebagai keadaan bahaya, pemerintah mempertimbangkan langkah konstitusional yang harus ditempuh. Sebagian pihak berpendapat bahwa Presiden cukup menggunakan kedudukannya sebagai pemegang kekuasaan tertinggi atas TNI untuk menetapkan keadaan tersebut. Analisis konstitusional yang paling tepat adalah ...",
+    "opsi": [
+      {
+        "teks": "Pasal 10, karena Presiden sebagai pemegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara sekaligus berwenang menetapkan keadaan bahaya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menjebak karena Pasal 10 memang menempatkan Presiden sebagai pemegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara, tetapi pasal tersebut tidak menjadi dasar penetapan keadaan bahaya."
+      },
+      {
+        "teks": "Pasal 12, karena Presiden menyatakan keadaan bahaya, sedangkan syarat-syarat dan akibatnya ditetapkan dengan undang-undang.",
+        "bobot": 5,
+        "pembahasan": "UUD NRI Tahun 1945 membedakan kewenangan Presiden sebagai pemegang kekuasaan tertinggi atas TNI dengan kewenangan Presiden dalam menyatakan keadaan bahaya. Pilihan ini paling tepat karena Pasal 12 secara khusus mengatur bahwa Presiden menyatakan keadaan bahaya, sedangkan syarat-syarat dan akibat keadaan bahaya ditetapkan dengan undang-undang. Oleh karena itu, dasar konstitusional yang paling tepat adalah Pasal 12 UUD NRI Tahun 1945."
+      },
+      {
+        "teks": "Pasal 11 ayat (1), karena keadaan bahaya berkaitan dengan penggunaan kekuatan negara sehingga penetapannya memerlukan persetujuan DPR.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena Pasal 11 ayat (1) mengatur kewenangan Presiden dalam menyatakan perang, membuat perdamaian, dan perjanjian dengan negara lain dengan persetujuan DPR."
+      },
+      {
+        "teks": "Pasal 22 ayat (1), karena keadaan bahaya merupakan bentuk kegentingan yang memaksa sehingga harus terlebih dahulu ditangani melalui Perppu.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga kurang tepat karena Pasal 22 ayat (1) berkaitan dengan kewenangan Presiden menetapkan Perppu dalam hal ihwal kegentingan yang memaksa, sedangkan konsep tersebut tidak otomatis sama dengan keadaan bahaya."
+      },
+      {
+        "teks": "Pasal 30 ayat (2), karena ancaman terhadap keamanan nasional harus ditangani melalui sistem pertahanan dan keamanan rakyat semesta sebelum keadaan bahaya ditetapkan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memang berkaitan dengan pertahanan dan keamanan negara, tetapi Pasal 30 ayat (2) mengatur sistem pertahanan dan keamanan rakyat semesta, bukan dasar kewenangan Presiden untuk menyatakan keadaan bahaya."
+      }
+    ]
+  },
+  {
+    "soal": "Masyarakat meminta Badan Pemeriksa Keuangan mengambil alih pengelolaan anggaran kementerian yang diduga menyimpang. Tindakan yang sesuai kewenangan lembaga tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Memeriksa kebutuhan kementerian dan menetapkan kembali alokasi anggarannya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena menetapkan kembali alokasi anggaran bukan kewenangan lembaga pemeriksa."
+      },
+      {
+        "teks": "Memeriksa penyimpangan anggaran dan menetapkan hukuman pidana bagi pelakunya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mengecoh karena kegiatan pemeriksaannya sesuai, tetapi penjatuhan hukuman pidana merupakan kewenangan pengadilan."
+      },
+      {
+        "teks": "Menguji kelengkapan laporan dan mengesahkan pertanggungjawaban anggaran kementerian.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena pemeriksaan laporan keuangan menghasilkan opini mengenai kewajaran penyajiannya, bukan pengesahan pertanggungjawaban anggaran."
+      },
+      {
+        "teks": "Memeriksa pengelolaan anggaran dan melaporkan hasilnya kepada lembaga perwakilan.",
+        "bobot": 5,
+        "pembahasan": "Badan Pemeriksa Keuangan bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri. Berdasarkan Pasal 23E Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, hasil pemeriksaannya disampaikan kepada lembaga perwakilan sesuai kewenangannya. Pilihan ini paling tepat karena memuat kegiatan pemeriksaan dan pelaporan yang sesuai dengan tugas tersebut. Permintaan masyarakat tidak memberikan kewenangan untuk mengambil alih pengelolaan anggaran kementerian. Dengan demikian, hanya pilihan ini yang seluruh tindakannya sesuai dengan kewenangan Badan Pemeriksa Keuangan."
+      },
+      {
+        "teks": "Mengkaji pelaksanaan program dan mengendalikan pencairan anggaran berikutnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tidak tepat karena mengendalikan pencairan anggaran merupakan bagian dari pelaksanaan anggaran oleh pihak pengelola."
+      }
+    ]
+  },
+  {
+    "soal": "Setelah mendengar keterangan saksi, warga menyepakati hukuman bagi seseorang yang diduga mencuri. Tindakan warga yang sesuai dengan prinsip Indonesia sebagai negara hukum adalah ...",
+    "opsi": [
+      {
+        "teks": "Melaporkan dugaan pencurian beserta informasi yang diketahui untuk diproses oleh kepolisian.",
+        "bobot": 5,
+        "pembahasan": "Prinsip negara hukum dalam Pasal 1 ayat (3) UUD 1945 menuntut penanganan perkara berdasarkan hukum, termasuk ketepatan kewenangan dan prosedurnya. Kesepakatan warga serta adanya keterangan saksi tidak memberikan kewenangan kepada masyarakat untuk menentukan kesalahan dan menjatuhkan hukuman pidana. Pilihan ini paling tepat karena warga menyampaikan dugaan pencurian dan informasi yang diketahui kepada kepolisian untuk ditindaklanjuti melalui proses hukum. Jadi, penerapan negara hukum tidak cukup dengan menghadirkan saksi, bermusyawarah, atau melibatkan aparat; kewenangan dan prosedurnya juga harus tepat."
+      },
+      {
+        "teks": "Meminta kepolisian mengesahkan hukuman hasil musyawarah agar memiliki kekuatan hukum.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tampak melibatkan lembaga berwenang, tetapi kepolisian bukan lembaga pengesah hukuman hasil musyawarah warga."
+      },
+      {
+        "teks": "Menyidangkan terduga pencuri dalam forum warga dengan memberikan kesempatan membela diri.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tampak adil karena memberikan kesempatan membela diri, tetapi forum warga tidak memiliki kewenangan mengadili perkara pidana."
+      },
+      {
+        "teks": "Mengajukan terduga pencuri langsung ke pengadilan dengan membawa saksi untuk disidangkan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tampak tepat karena melibatkan pengadilan, tetapi warga tidak dapat langsung membawa seseorang untuk disidangkan dengan melewati tahapan penanganan perkara pidana."
+      },
+      {
+        "teks": "Menunggu pengakuan terduga pencuri sebagai syarat untuk melaporkan perkara kepada kepolisian.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tampak berhati-hati, tetapi pengakuan orang yang dilaporkan bukan syarat pelaporan dugaan tindak pidana."
+      }
+    ]
+  },
+  {
+    "soal": "Di sebuah sekolah, video seorang siswa yang melakukan kesalahan saat presentasi menjadi viral dan dijadikan bahan lelucon. Komentar yang merendahkan membuat siswa tersebut menarik diri dan tidak masuk sekolah. Tindakan yang paling mencerminkan sila kedua Pancasila dalam menjaga martabat manusia adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengadakan edukasi etika bermedia sosial agar siswa lebih berhati-hati dalam mengunggah konten.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini merupakan tindakan preventif yang baik, tetapi belum secara langsung memulihkan martabat dan melindungi korban."
+      },
+      {
+        "teks": "Mempertemukan siswa yang terlibat agar persoalan dapat diselesaikan melalui komunikasi yang baik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini baik karena dialog dapat membantu penyelesaian konflik, tetapi kasus telah menimbulkan perendahan dan dampak serius terhadap korban sehingga tidak cukup hanya diselesaikan melalui komunikasi."
+      },
+      {
+        "teks": "Menghentikan penyebaran konten sambil melindungi dan mendampingi korban serta menindaklanjuti pelaku secara beradab.",
+        "bobot": 5,
+        "pembahasan": "Sila kedua menekankan penghormatan terhadap harkat dan martabat manusia, perlakuan yang manusiawi, serta perlindungan terhadap seseorang yang mengalami tindakan merendahkan. Dalam kasus tersebut, persoalannya bukan hanya penggunaan media sosial yang kurang bijak, tetapi sudah terjadi perendahan yang berdampak pada kondisi sosial dan psikologis. Pilihan ini paling tepat karena menangani masalah secara utuh: menghentikan tindakan yang merendahkan, melindungi dan mendampingi korban, sekaligus menindaklanjuti pelaku secara beradab melalui mekanisme sekolah."
+      },
+      {
+        "teks": "Meminta penyebar video menghapus unggahan dan mengajak siswa lain tidak memperpanjang persoalan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini belum tepat karena menghapus unggahan merupakan langkah penting, tetapi “agar tidak memperpanjang persoalan” lebih berorientasi pada penghentian masalah daripada perlindungan."
+      },
+      {
+        "teks": "Membuat kampanye penggunaan media sosial yang santun agar kejadian serupa tidak terulang.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tidak menyelesaikan masalah utama yang membutuhkan tindakan langsung terhadap korban dan tindakan yang sedang berlangsung."
+      }
+    ]
+  },
+  {
+    "soal": "Sebuah video keributan viral disertai narasi yang menyudutkan kelompok tertentu. Akibatnya, muncul prasangka dan komentar saling menyalahkan antarkelompok. Tindakan yang paling sesuai dengan sila ketiga Pancasila untuk mencegah berkembangnya perpecahan adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengajak masyarakat menahan komentar yang dapat memperkeruh keadaan sampai informasi lebih jelas.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menahan komentar memang dapat membantu meredakan suasana untuk sementara. Namun, langkah ini belum menyelesaikan informasi yang sudah memicu prasangka antarkelompok."
+      },
+      {
+        "teks": "Menghapus konten-konten provokatif agar ketegangan antarkelompok tidak semakin berkembang.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menghapus konten provokatif dapat membatasi penyebaran informasi yang memperkeruh keadaan. Akan tetapi, tindakan ini belum tentu menghilangkan kecurigaan yang sudah muncul di antara kelompok yang terlibat."
+      },
+      {
+        "teks": "Melakukan klarifikasi informasi bersama perwakilan kelompok agar prasangka tidak berkembang menjadi perpecahan.",
+        "bobot": 5,
+        "pembahasan": "Sila ketiga Pancasila menekankan pentingnya menjaga persatuan Indonesia dengan menghindari sikap yang dapat memperbesar prasangka, konflik, dan perpecahan antarkelompok. Dalam kasus tersebut, masalah utama bukan hanya adanya video viral, tetapi juga narasi yang menyudutkan kelompok tertentu hingga memicu saling menyalahkan. Karena itu, tindakan yang paling tepat adalah langkah yang mampu meluruskan sumber kesalahpahaman sekaligus mencegah ketegangan berkembang lebih jauh. Pilihan ini paling tepat karena klarifikasi bersama perwakilan kelompok dapat memastikan informasi yang beredar diperiksa secara lebih objektif dan tidak ditafsirkan sepihak. Langkah ini juga melibatkan pihak-pihak terkait sehingga kesalahpahaman dapat diluruskan sebelum berkembang menjadi konflik yang lebih besar. Oleh karena itu, pilihan ini paling sesuai dengan sila Persatuan Indonesia karena berupaya mencegah perpecahan dengan meluruskan sumber kesalahpahaman dan menjaga hubungan antarkelompok tetap harmonis."
+      },
+      {
+        "teks": "Mengadakan dialog antarkelompok setelah ketegangan muncul untuk memulihkan hubungan yang terganggu.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini juga positif karena dialog antarkelompok memang dapat memperbaiki hubungan yang terganggu. Namun, pilihan ini lebih bersifat pemulihan setelah ketegangan terjadi, bukan pencegahan sejak sumber masalah mulai berkembang."
+      },
+      {
+        "teks": "Menyelenggarakan kegiatan bersama untuk memperkuat kebersamaan setelah situasi mulai terkendali.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena kegiatan bersama dapat memperkuat kebersamaan dan hubungan antarkelompok. Namun, langkah ini lebih efektif dilakukan setelah sumber konflik dan kesalahpahaman diselesaikan terlebih dahulu."
+      }
+    ]
+  },
+  {
+    "soal": "Karena mufakat belum tercapai, pengurus sebuah organisasi sepakat memilih satu program melalui pemungutan suara. Kelompok yang kalah menerima hasilnya meski tetap berbeda pendapat. Penilaian sesuai sila keempat Pancasila adalah ...",
+    "opsi": [
+      {
+        "teks": "Keputusan diambil secara mufakat karena kedua kelompok menerima hasilnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena mencampuradukkan cara pengambilan keputusan dengan sikap terhadap hasilnya. Kesediaan kedua kelompok menerima hasil tidak mengubah pemungutan suara menjadi pengambilan keputusan secara mufakat."
+      },
+      {
+        "teks": "Keputusan tetap berlaku meskipun pandangan pengurus terhadap program berbeda.",
+        "bobot": 5,
+        "pembahasan": "Sila keempat Pancasila menekankan musyawarah, penghargaan terhadap pendapat, dan tanggung jawab dalam menjalankan keputusan bersama. Apabila musyawarah telah diupayakan tetapi mufakat belum tercapai, pemungutan suara dapat digunakan melalui prosedur yang demokratis. Dalam soal, pengurus telah menyepakati cara tersebut sehingga hasilnya menjadi keputusan bersama yang perlu dihormati. Pilihan ini paling tepat karena perbedaan pandangan tidak dengan sendirinya membatalkan keputusan yang diambil secara sah. Kelompok yang kalah tetap dapat menyampaikan kritik dan mengikuti evaluasi, sambil menjalankan keputusan yang telah ditetapkan."
+      },
+      {
+        "teks": "Dukungan terbanyak membuktikan bahwa alasan program terpilih paling benar.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena banyaknya dukungan menunjukkan pilihan mayoritas, bukan membuktikan bahwa alasan program tersebut paling benar."
+      },
+      {
+        "teks": "Keputusan berlaku setelah kelompok yang kalah menyetujui alasan pemenang.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena menyetujui alasan pemenang bukan syarat tambahan untuk memberlakukan hasil pemungutan suara yang telah disepakati. Pengurus dapat menghormati keputusan sambil mempertahankan penilaiannya sendiri."
+      },
+      {
+        "teks": "Kedua program perlu dijalankan agar setiap kelompok tetap terwakili.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena keterwakilan diwujudkan melalui kesempatan berpartisipasi dalam pengambilan keputusan, bukan keharusan menjalankan setiap usulan. Terlebih, pengurus telah sepakat memilih satu program."
+      }
+    ]
+  },
+  {
+    "soal": "Dalam sebuah kegiatan pemuda nasional, peserta berasal dari berbagai daerah dengan kebiasaan dan cara berkomunikasi yang berbeda. Beberapa perbedaan mulai menimbulkan salah paham antarpeserta. Tindakan yang paling mencerminkan nilai toleransi dalam Bhinneka Tunggal Ika adalah ...",
+    "opsi": [
+      {
+        "teks": "Menetapkan satu aturan komunikasi yang sama agar seluruh peserta dapat menyesuaikan diri selama kegiatan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena cenderung menyeragamkan perbedaan."
+      },
+      {
+        "teks": "Membiarkan setiap kelompok menggunakan kebiasaannya masing-masing selama tidak mengganggu kelompok lain.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menghargai kebiasaan masing-masing, tetapi masih minim interaksi dan penyesuaian bersama."
+      },
+      {
+        "teks": "Mengurangi interaksi antarkelompok yang sering mengalami salah paham agar kegiatan tetap berjalan tertib.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena justru menghindari perbedaan."
+      },
+      {
+        "teks": "Memberikan kesempatan kepada setiap kelompok untuk mempertahankan kebiasaannya tanpa perlu menyesuaikan dengan peserta lain.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlalu menekankan kebebasan kelompok tanpa membangun sikap saling menyesuaikan."
+      },
+      {
+        "teks": "Mendorong peserta saling memahami perbedaan kebiasaan dan menyesuaikan cara berinteraksi agar kerja sama tetap terjaga.",
+        "bobot": 5,
+        "pembahasan": "Toleransi dalam Bhinneka Tunggal Ika tidak hanya berkaitan dengan perbedaan agama, tetapi juga mencakup penghormatan terhadap budaya, kebiasaan, cara berkomunikasi, dan latar belakang yang berbeda. Toleransi berarti menerima perbedaan secara wajar tanpa menjadikannya penghalang untuk tetap bekerja sama. Pilihan ini paling tepat karena peserta tidak hanya diminta menerima perbedaan, tetapi juga berusaha saling memahami dan menyesuaikan cara berinteraksi agar kebersamaan tetap terpelihara. Karena itu, pilihan ini paling mencerminkan toleransi yang aktif sekaligus menjaga persatuan dalam keberagaman."
+      }
+    ]
+  },
+  {
+    "soal": "Sebuah organisasi kampus yang beranggotakan mahasiswa dari berbagai daerah akan memilih perwakilan untuk mengikuti forum nasional. Muncul usulan agar calon dari daerah dengan anggota terbanyak diprioritaskan. Keputusan yang paling mencerminkan nilai kesetaraan dalam Bhinneka Tunggal Ika adalah ...",
+    "opsi": [
+      {
+        "teks": "Memilih perwakilan dari setiap kelompok secara bergantian agar seluruh latar belakang mendapat kesempatan yang sama.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat adil, tetapi sistem bergiliran tetap menjadikan identitas kelompok sebagai dasar pemilihan."
+      },
+      {
+        "teks": "Menentukan perwakilan berdasarkan kemampuan dan kriteria yang telah disepakati tanpa membedakan asal daerah maupun latar belakangnya.",
+        "bobot": 5,
+        "pembahasan": "Kesetaraan dalam Bhinneka Tunggal Ika berarti setiap orang memiliki kedudukan dan kesempatan yang sama tanpa dibedakan berdasarkan suku, daerah, maupun latar belakang sosial. Perbedaan identitas tidak boleh menjadi dasar pemberian keistimewaan atau pembatasan kesempatan. Pilihan ini paling tepat karena perwakilan dipilih berdasarkan kemampuan dan kriteria objektif yang telah disepakati, sehingga setiap anggota memiliki peluang yang sama tanpa dipengaruhi asal kelompoknya. Karena itu, pilihan ini paling mencerminkan kesetaraan tanpa diskriminasi dalam keberagaman."
+      },
+      {
+        "teks": "Memilih anggota dari kelompok terbesar dengan tetap memberikan kesempatan kelompok lain menyampaikan masukan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini masih memberikan keutamaan kepada kelompok mayoritas."
+      },
+      {
+        "teks": "Mengutamakan anggota dari kelompok yang selama ini jarang terwakili agar tercipta keseimbangan dalam organisasi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini justru memberi perlakuan khusus berdasarkan latar belakang kelompok."
+      },
+      {
+        "teks": "Menentukan beberapa calon dari latar belakang yang berbeda kemudian memilih berdasarkan dukungan terbanyak.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memberi kesempatan kepada calon yang beragam, tetapi penentuan akhirnya lebih bertumpu pada jumlah dukungan daripada kriteria kemampuan yang objektif."
+      }
+    ]
+  },
+  {
+    "soal": "Setelah Proklamasi, PPKI menetapkan UUD 1945 serta memilih presiden dan wakil presiden. Arti penting keputusan tersebut bagi Indonesia adalah ...",
+    "opsi": [
+      {
+        "teks": "Memberikan dasar hukum dan kepemimpinan bagi negara baru.",
+        "bobot": 5,
+        "pembahasan": "Setelah Proklamasi 17 Agustus 1945, Indonesia telah menyatakan diri sebagai negara merdeka, tetapi negara yang baru berdiri tetap membutuhkan aturan dasar dan pemimpin pemerintahan. Penetapan UUD 1945 memberikan dasar hukum bagi penyelenggaraan negara, sedangkan pemilihan presiden dan wakil presiden memberikan kepemimpinan yang menjalankan pemerintahan. Oleh karena itu, keputusan PPKI penting untuk membuat kemerdekaan yang telah diproklamasikan dapat diwujudkan dalam kehidupan bernegara."
+      },
+      {
+        "teks": "Menyatukan berbagai kelompok perjuangan dalam pemerintahan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena persatuan berbagai kelompok memang diperlukan dalam perjuangan kemerdekaan, tetapi keputusan tersebut tidak terutama ditujukan untuk menyatukan kelompok perjuangan. Fokusnya adalah membentuk perangkat dasar negara."
+      },
+      {
+        "teks": "Memperkuat strategi untuk mempertahankan kemerdekaan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena keberadaan pemerintahan memang membantu Indonesia mempertahankan kemerdekaan. Namun, keputusan PPKI tidak terbatas pada kepentingan pertahanan, melainkan menjadi dasar bagi penyelenggaraan negara secara keseluruhan."
+      },
+      {
+        "teks": "Menegaskan kemerdekaan kepada masyarakat internasional.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena keputusan PPKI dapat menunjukkan bahwa Indonesia telah memiliki pemerintahan. Namun, keputusan tersebut terutama ditujukan untuk menata negara dari dalam, bukan sebagai langkah utama untuk memperoleh pengakuan internasional."
+      },
+      {
+        "teks": "Melanjutkan agenda persiapan yang telah disusun sebelumnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena PPKI memang melanjutkan proses yang telah dipersiapkan sebelum Proklamasi. Akan tetapi, pilihan ini hanya menjelaskan prosesnya dan belum menunjukkan arti penting hasil keputusan tersebut bagi berdirinya negara Indonesia."
+      }
+    ]
+  },
+  {
+    "soal": "Dahulu, Ki Hadjar Dewantara memperluas kesempatan belajar rakyat melalui Taman Siswa. Kini, Pasal 31 ayat (1) UUD 1945 menjamin hak setiap warga negara untuk mendapat pendidikan. Makna utama pendidikan dalam kedua konteks tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Menyiapkan tenaga terampil untuk memenuhi kebutuhan pembangunan dan pertumbuhan ekonomi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan manfaat pendidikan dalam bidang ekonomi, tetapi belum mencakup prinsip kesempatan pendidikan bagi setiap warga."
+      },
+      {
+        "teks": "Membentuk kelompok berprestasi untuk menjadi penggerak kemajuan dalam kehidupan masyarakat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan pembentukan kelompok berprestasi, sedangkan hak pendidikan juga melekat pada warga dengan beragam kemampuan akademik."
+      },
+      {
+        "teks": "Mewariskan kebudayaan nasional untuk mempertahankan jati diri bangsa di tengah perubahan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan fungsi pendidikan dalam pelestarian budaya, tetapi bukan makna utama yang menghubungkan kedua konteks dalam soal."
+      },
+      {
+        "teks": "Memperkuat kesamaan pandangan warga untuk membangun persatuan dalam kehidupan berbangsa.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan kesamaan pandangan, padahal hak pendidikan bertujuan membuka kesempatan belajar dan berkembang, bukan menjadikan pandangan warga seragam."
+      },
+      {
+        "teks": "Membuka kesempatan seluruh warga untuk mengembangkan diri dan turut memajukan bangsa.",
+        "bobot": 5,
+        "pembahasan": "Perjuangan Ki Hadjar Dewantara melalui Taman Siswa menunjukkan pentingnya membuka kesempatan pendidikan bagi rakyat. Semangat tersebut sejalan dengan Pasal 31 ayat (1) UUD 1945 yang menyatakan bahwa setiap warga negara berhak mendapat pendidikan. Titik temu keduanya adalah pendidikan sebagai hak yang memungkinkan masyarakat mengembangkan kemampuan dan berperan dalam kemajuan bangsa. Pilihan ini paling tepat karena mencakup keterbukaan kesempatan bagi seluruh warga sekaligus manfaat pendidikan bagi individu dan kehidupan berbangsa. Dengan demikian, pendidikan memiliki makna mendasar sebagai sarana pengembangan diri yang terbuka bagi setiap warga untuk mendukung kemajuan bangsa."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
