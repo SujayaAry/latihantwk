@@ -303,6 +303,186 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Huruf kapital pada kalimat (5) sudah tepat karena Masehi merupakan nama yang berkaitan dengan sistem penanggalan."
       }
     ]
+  },
+  {
+    "soal": "(1) Transisi menuju model kerja hibrida menuntut perusahaan untuk mendefinisikan ulang indikator produktivitas karyawan secara lebih komprehensif. (2) Selama ini, sebagian besar manajer mengukur kinerja tim semata-mata berdasarkan tingkat kehadiran fisik dan pemenuhan jam kerja di kantor. (3) Padahal, dalam ekosistem kerja yang mengutamakan fleksibilitas, parameter kuantitatif tersebut tidak lagi relevan untuk menilai kualitas <i>output</i> yang dihasilkan secara objektif. (4) Oleh karena itu, pengintegrasian perangkat lunak manajemen proyek berbasis komputasi awan mulai masif dilakukan guna melacak pencapaian target spesifik tiap individu secara <i>real-time</i>. (5) Pergeseran paradigma evaluasi ini pada akhirnya mendorong terciptanya budaya kerja yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran.\n\nGagasan utama paragraf tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Pengintegrasian perangkat lunak manajemen proyek guna melacak pencapaian target karyawan secara <i>real-time</i>.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini merupakan solusi teknis pada kalimat (4) sehingga hanya berfungsi sebagai penjelas."
+      },
+      {
+        "teks": "Pergeseran budaya kerja perusahaan yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran fisik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini merupakan dampak lanjutan pada kalimat (5), bukan gagasan yang menaungi seluruh paragraf."
+      },
+      {
+        "teks": "Urgensi redefinisi indikator produktivitas karyawan oleh perusahaan akibat transisi menuju model kerja hibrida.",
+        "bobot": 5,
+        "pembahasan": "Paragraf tersebut dikembangkan dengan pola deduktif, yaitu gagasan utamanya terletak di awal teks (kalimat 1) yang menyoroti keharusan merumuskan ulang cara menilai produktivitas. Kalimat-kalimat berikutnya secara hierarkis murni berfungsi sebagai penjelas. Kalimat (2) dan (3) menjabarkan alasan mengapa indikator lama (kehadiran fisik) sudah usang, kalimat (4) memaparkan solusi teknis yang diambil (perangkat lunak komputasi awan), dan kalimat (5) memaparkan dampak lanjutan atau efek positif dari gagasan utama tersebut."
+      },
+      {
+        "teks": "Ketidakrelevanan parameter jam kerja dalam mengevaluasi kualitas <i>output</i> karyawan pada ekosistem kerja yang fleksibel.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini merupakan alasan pada kalimat (3) mengapa indikator lama tidak lagi relevan sehingga hanya menjadi gagasan penjelas."
+      },
+      {
+        "teks": "Tuntutan bagi manajer untuk mengukur kinerja tim berdasarkan perpaduan tingkat kehadiran dan kualitas <i>output</i> harian.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tidak sesuai dengan isi paragraf karena tidak ada tuntutan untuk memadukan tingkat kehadiran dengan kualitas <i>output</i> harian."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Ribuan gigabita data interaksi pelanggan setiap harinya terus mengalir membanjiri peladen utama berbagai perusahaan ritel digital. (2) Sayangnya, tumpukan informasi mentah yang sangat masif ini sering kali hanya berujung menjadi beban kapasitas penyimpanan karena mustahil untuk diproses secara manual oleh tim riset pasar. (3) Untuk mengatasi kebuntuan tersebut, pemanfaatan kecerdasan buatan berbasis analitik mahadata (big data) kini menjadi instrumen paling esensial dalam menerjemahkan jejak digital konsumen menjadi strategi bisnis. (4) Algoritma pada sistem ini mampu menelusuri pola belanja yang tersembunyi, memprediksi tren permintaan, hingga mengelompokkan target audiens secara otomatis dalam hitungan detik. (5) Keakuratan proyeksi yang dihasilkan dari proses otomatisasi inilah yang pada akhirnya terbukti ampuh menekan rasio kerugian akibat kampanye pemasaran yang salah sasaran.\n\nKalimat utama paragraf tersebut ditunjukkan pada nomor ...",
+    "opsi": [
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (4) merupakan kalimat penjelas tentang cara kerja algoritma pada solusi yang disebutkan dalam kalimat (3)."
+      },
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (1) merupakan kalimat pengantar yang memaparkan melimpahnya data interaksi pelanggan."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (5) merupakan kalimat penjelas tentang dampak positif solusi, yaitu menekan kerugian."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (2) masih berupa pengantar yang memaparkan masalah, yaitu data yang tidak dapat diproses secara manual."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 5,
+        "pembahasan": "Paragraf tersebut dikembangkan dengan pola ineratif, yaitu paragraf yang meletakkan kalimat utama atau gagasan pokoknya di bagian tengah teks. Kalimat (1) dan (2) murni berfungsi sebagai kalimat pengantar (orientasi) yang memaparkan latar belakang masalah, yakni melimpahnya data yang tidak bisa diproses manual. Kalimat (4) dan (5) merupakan kalimat penjelas yang menjabarkan bagaimana cara kerja solusi tersebut (algoritma memprediksi tren) beserta dampak positifnya (menekan kerugian). Di antara pengantar dan penjelas tersebut, kalimat (3) hadir sebagai satu-satunya kalimat yang memuat solusi inti sekaligus payung informasi yang menaungi seluruh teks, yaitu pentingnya pemanfaatan kecerdasan buatan untuk mengolah data."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Peningkatan literasi keuangan digital di kalangan generasi muda sering kali digadang-gadang sebagai pendorong utama pertumbuhan inklusi finansial nasional. (2) Akses instan terhadap berbagai platform investasi mikro dan layanan pinjaman daring memang terbukti membuat partisipasi kelompok usia ini dalam sektor keuangan meroket tajam. (3) Ironisnya, kemudahan akses tersebut nyatanya tidak diimbangi dengan pemahaman komprehensif mengenai manajemen risiko dan konsekuensi hukum dari jeratan utang berbunga tinggi. (4) Laporan pengaduan konsumen terbaru menunjukkan lonjakan tajam kasus gagal bayar yang didominasi oleh kelompok usia di bawah dua puluh lima tahun akibat perilaku konsumtif impulsif. (5) Tingginya tingkat partisipasi pada instrumen keuangan modern tersebut pada akhirnya justru menciptakan kerentanan ekonomi baru bagi demografi usia produktif.\n\nKesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Generasi muda mendominasi kasus gagal bayar pinjaman daring akibat kurangnya literasi keuangan dan perilaku konsumtif impulsif.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini hanya merangkum fakta gagal bayar pada kalimat (4) sehingga belum menyimpulkan keseluruhan paragraf."
+      },
+      {
+        "teks": "Peningkatan inklusi keuangan melalui kemudahan akses platform digital justru menjadi ancaman fatal bagi stabilitas ekonomi nasional.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlalu luas karena paragraf membahas kerentanan ekonomi generasi muda, bukan ancaman fatal bagi stabilitas ekonomi nasional."
+      },
+      {
+        "teks": "Akses layanan keuangan digital yang tidak dibarengi kecakapan manajemen risiko memicu kerentanan ekonomi pada generasi muda.",
+        "bobot": 5,
+        "pembahasan": "Paragraf tersebut secara utuh memaparkan sebuah paradoks, yaitu adanya kemudahan akses yang meningkatkan inklusi keuangan (kalimat 1 dan 2), tetapi menjadi bumerang berupa kerentanan ekonomi karena minimnya pemahaman risiko (kalimat 3, 4, dan 5). Pilihan ini paling tepat karena menggabungkan premis positif dan negatif tersebut menjadi satu kesimpulan yang utuh."
+      },
+      {
+        "teks": "Literasi keuangan digital yang rendah menyebabkan generasi produktif terjebak dalam utang berbunga tinggi di platform pinjaman daring.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena paragraf menyoroti pemahaman manajemen risiko yang tidak sebanding dengan kemudahan akses, sedangkan pilihan ini hanya menekankan jeratan utang pinjaman daring."
+      },
+      {
+        "teks": "Pertumbuhan inklusi finansial sangat bergantung pada ketegasan otoritas terkait dalam mengawasi ekosistem layanan pinjaman daring.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini tidak didukung teks karena paragraf sama sekali tidak membahas pengawasan oleh otoritas."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Keberhasilan peluncuran <b>merek</b> eksklusif terbaru berdampak sangat positif pada profitabilitas perusahaan secara keseluruhan. (2) Pada kuartal ketiga tahun ini, nilai valuasi pasar anak perusahaan ditargetkan mampu menembus angka belasan <b>miliar</b> rupiah. (3) Meskipun demikian, tim riset tetap diwajibkan untuk melakukan <b>analisa</b> pasar secara berkala guna memantau pergerakan taktis kompetitor. (4) Hasil pemantauan tersebut nantinya akan disajikan dalam bentuk laporan <b>survei</b> yang komprehensif kepada jajaran direksi. (5) Langkah preventif ini dinilai sangat krusial agar <b>fondasi</b> bisnis tetap kokoh di tengah ancaman resesi ekonomi global.\n\nKata bercetak tebal pada teks di atas yang tidak baku adalah ...",
+    "opsi": [
+      {
+        "teks": "Miliar (kalimat 2).",
+        "bobot": 0,
+        "pembahasan": "Kata <i>miliar</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>milyar</i> tidak baku."
+      },
+      {
+        "teks": "Merek (kalimat 1).",
+        "bobot": 0,
+        "pembahasan": "Kata <i>merek</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>merk</i> tidak baku."
+      },
+      {
+        "teks": "Survei (kalimat 4).",
+        "bobot": 0,
+        "pembahasan": "Kata <i>survei</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>survey</i> tidak baku."
+      },
+      {
+        "teks": "Analisa (kalimat 3).",
+        "bobot": 5,
+        "pembahasan": "Jawaban yang tepat adalah <i>analisa</i>. Walaupun sering digunakan dalam percakapan akademik, judul skripsi, hingga rapat direksi, ejaan tersebut tidak baku menurut KBBI. Bentuk bakunya adalah <i>analisis</i> (berakhiran -is), seperti halnya <i>sintesis</i> dan <i>hipotesis</i>."
+      },
+      {
+        "teks": "Fondasi (kalimat 5).",
+        "bobot": 0,
+        "pembahasan": "Kata <i>fondasi</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>pondasi</i> tidak baku."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Menghadapi dinamika pasar yang semakin tidak terprediksi, jajaran manajemen dituntut untuk merumuskan ulang strategi mitigasi risiko secara komprehensif. (2) Ekspansi bisnis ke kawasan timur Indonesia pada awalnya dinilai sangat prospektif karena ketersediaan infrastruktur pendukung yang memadai. (3) Rencana tersebut tidak dibatalkan secara sepihak oleh dewan direksi melainkan ditunda pelaksanaannya hingga kondisi ekonomi global kembali stabil. (4) Meskipun desakan dari para pemegang saham terus berdatangan, perusahaan tetap teguh pada prinsip kehati-hatian finansial. (5) Keputusan strategis ini tidak hanya melindungi aset utama perusahaan, tetapi juga memastikan kesejahteraan ribuan karyawan di lapangan.\n\nKesalahan penggunaan tanda baca koma terdapat pada kalimat nomor ...",
+    "opsi": [
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Penggunaan koma pada kalimat (1) sudah tepat karena memisahkan keterangan di awal kalimat dari induk kalimat."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (2) tidak memerlukan koma sehingga tidak mengandung kesalahan penggunaan tanda koma."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 5,
+        "pembahasan": "Kesalahan pada kalimat (3) terletak pada hilangnya tanda koma (,) sebelum konjungsi melainkan. Berdasarkan pedoman EYD V, tanda koma wajib diletakkan sebelum konjungsi koordinatif yang menyatakan hubungan pertentangan, yaitu kata tetapi, melainkan, dan sedangkan. Agar baku, kalimat tersebut seharusnya berbunyi: \"...dibatalkan secara sepihak oleh dewan direksi, melainkan ditunda pelaksanaannya...\"."
+      },
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Penggunaan koma pada kalimat (4) sudah tepat karena anak kalimat yang diawali <i>meskipun</i> mendahului induk kalimat."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Penggunaan koma pada kalimat (5) sudah tepat karena koma diletakkan sebelum <i>tetapi</i> dalam pasangan <i>tidak hanya ..., tetapi juga</i>."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Menjelang bulan Ramadan, jajaran manajemen Alfaiz tengah merampungkan persiapan acara silaturahmi akbar guna memperkuat jaringan mitra afiliasi pemasaran. (2) Sebagai agenda utama, direktur operasional perusahaan akan menyampaikan pidato sambutan yang memuat cetak biru strategi ekspansi kuartal ini. (3) Untuk memberikan kesan eksklusif, panitia juga menyiapkan ratusan bingkisan yang berisi aneka penganan premium dan manisan jeruk Bali bagi para agen berprestasi. (4) Selain itu, acara ini akan menghadirkan konsultan manajemen risiko yang didatangkan langsung dari Provinsi Jawa Barat. (5) Momentum konsolidasi jaringan ini diyakini mampu mendongkrak loyalitas para mitra sebelum libur hari raya Idulfitri tiba.\n\nKesalahan penggunaan huruf kapital terdapat pada kalimat nomor ...",
+    "opsi": [
+      {
+        "teks": "(3)",
+        "bobot": 5,
+        "pembahasan": "Penulisan <i>jeruk Bali</i> pada kalimat (3) salah dan seharusnya ditulis dengan huruf kecil, yaitu <i>jeruk bali</i>. Menurut EYD, nama geografi yang menjadi bagian dari nama jenis, seperti jeruk bali, kacang bogor, dan bika ambon, tidak ditulis dengan huruf kapital."
+      },
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Huruf kapital pada kalimat (1) sudah tepat, yaitu pada awal kalimat, nama bulan Ramadan, dan nama Alfaiz."
+      },
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Huruf kapital pada kalimat (4) sudah tepat karena Provinsi Jawa Barat merupakan nama geografi yang menunjukkan wilayah."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Huruf kapital pada kalimat (2) sudah tepat. Jabatan <i>direktur operasional</i> ditulis dengan huruf kecil karena tidak diikuti nama orang."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Huruf kapital pada kalimat (5) sudah tepat karena nama hari raya Idulfitri ditulis dengan huruf awal kapital."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
