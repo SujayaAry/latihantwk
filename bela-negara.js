@@ -573,6 +573,186 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Tindakan ini merupakan pengawasan jangka panjang dan belum langsung menangani pelanggaran yang sedang terjadi."
       }
     ]
+  },
+  {
+    "soal": "Indonesia dan Uni Eropa menandatangani IEU-CEPA di Brussels pada 21 November 2026. Perjanjian yang dijadwalkan berlaku mulai 1 Januari 2027 itu membuka peluang tarif preferensial, tetapi pasar Eropa menuntut standar mutu yang ketat. Seorang pengusaha alas kaki hendak menanggapi peluang tersebut. Tindakan warga negara yang paling tepat sebagai bentuk bela negara adalah ...",
+    "opsi": [
+      {
+        "teks": "Menjalin kemitraan dengan pemasok Eropa dan memperluas penjualan produk impor di pasar domestik.",
+        "bobot": 0,
+        "pembahasan": "Memperluas penjualan produk impor tidak memperkuat daya saing produk Indonesia."
+      },
+      {
+        "teks": "Mengikuti sosialisasi pemerintah dan menunda penyesuaian produksi sampai perjanjian mulai berlaku.",
+        "bobot": 0,
+        "pembahasan": "Menunda penyesuaian produksi membuat pengusaha tidak siap ketika perjanjian mulai berlaku."
+      },
+      {
+        "teks": "Memperkuat promosi produk lokal dan mengutamakan pemasaran pada konsumen di dalam negeri.",
+        "bobot": 0,
+        "pembahasan": "Berfokus pada pasar dalam negeri tidak menanggapi peluang ekspor yang dibuka perjanjian tersebut."
+      },
+      {
+        "teks": "Menyesuaikan mutu produk dan menyiapkan dokumen kepatuhan sesuai persyaratan pasar Eropa.",
+        "bobot": 5,
+        "pembahasan": "Kontribusi pelaku usaha terhadap ketahanan ekonomi diwujudkan dengan mempersiapkan daya saing produk Indonesia sesuai persyaratan pasar tujuan."
+      },
+      {
+        "teks": "Menekan biaya produksi dan memperluas promosi harga untuk menghadapi persaingan di Eropa.",
+        "bobot": 0,
+        "pembahasan": "Harga yang kompetitif tidak cukup apabila mutu dan dokumen kepatuhan belum memenuhi persyaratan."
+      }
+    ]
+  },
+  {
+    "soal": "Pada Juli 2026 pemerintah meluncurkan mandatori B50, yaitu campuran 50 persen biodiesel dalam bahan bakar solar, untuk mengurangi impor solar. Potensi sawit Indonesia menjadi modal ketahanan energi ketika pasokan minyak dunia terganggu. Namun, sawit juga dibutuhkan untuk pangan dan ekspor. Usulan generasi muda yang paling strategis untuk menjaga ketahanan energi tanpa mengorbankan pangan adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperluas kebun sawit di kawasan hutan dan meningkatkan kapasitas pengolahan biodiesel dalam negeri.",
+        "bobot": 0,
+        "pembahasan": "Perluasan kebun di kawasan hutan menimbulkan kerusakan lingkungan."
+      },
+      {
+        "teks": "Memprioritaskan sawit untuk energi domestik dan mengurangi alokasi bahan baku bagi industri pangan.",
+        "bobot": 0,
+        "pembahasan": "Mengurangi bahan baku bagi industri pangan berarti mengorbankan pangan."
+      },
+      {
+        "teks": "Mengembangkan bahan baku biodiesel nonpangan dan meningkatkan hasil kebun sawit yang sudah ada.",
+        "bobot": 5,
+        "pembahasan": "Pengembangan bahan baku nonpangan dan peningkatan produktivitas kebun yang ada membantu memenuhi kebutuhan energi tanpa memperbesar persaingan bahan baku pangan atau mendorong pembukaan hutan."
+      },
+      {
+        "teks": "Mendorong penghematan bahan bakar dan meningkatkan efisiensi penggunaan solar pada sektor transportasi.",
+        "bobot": 0,
+        "pembahasan": "Penghematan bahan bakar bermanfaat, tetapi tidak langsung mengatasi keterbatasan pasokan bahan baku biodiesel."
+      },
+      {
+        "teks": "Menyesuaikan target campuran biodiesel dan mengutamakan pasokan sawit untuk pangan saat harga naik.",
+        "bobot": 0,
+        "pembahasan": "Menurunkan target campuran saat harga naik melemahkan upaya mengurangi impor solar."
+      }
+    ]
+  },
+  {
+    "soal": "Tarian anak di ujung perahu pada Pacu Jalur di Kuantan Singingi, Riau, mendunia pada 2025 dan ditiru warganet berbagai negara. Banyak peniru tidak mengetahui asal tradisi itu. Seorang pemuda pembuat konten ingin menanggapinya. Dalam kondisi tersebut, perilaku mencintai NKRI yang paling sesuai adalah ...",
+    "opsi": [
+      {
+        "teks": "Membuat konten berbahasa asing yang menjelaskan asal dan makna tradisi Pacu Jalur.",
+        "bobot": 5,
+        "pembahasan": "Konten yang menjelaskan asal dan makna Pacu Jalur dalam bahasa yang dipahami penonton internasional memanfaatkan popularitas tradisi untuk memperluas pemahaman budaya Indonesia."
+      },
+      {
+        "teks": "Meminta akun asing mencantumkan asal tradisi pada setiap unggahan yang mereka buat.",
+        "bobot": 0,
+        "pembahasan": "Meminta atribusi berguna, tetapi belum memperkenalkan konteks dan makna tradisi kepada masyarakat luas."
+      },
+      {
+        "teks": "Membuat ulang tarian dengan gaya modern agar semakin menarik perhatian penonton asing.",
+        "bobot": 0,
+        "pembahasan": "Membuat ulang tarian dengan gaya modern dapat menarik perhatian, tetapi berisiko makin mengaburkan asal tradisi."
+      },
+      {
+        "teks": "Mengajak kreator lokal mempromosikan festival tanpa membahas versi tarian yang mendunia.",
+        "bobot": 0,
+        "pembahasan": "Promosi tanpa membahas tarian yang viral melewatkan kesempatan untuk menjelaskan asalnya kepada penonton."
+      },
+      {
+        "teks": "Menghimpun video tarian yang viral sebagai dokumentasi popularitas tradisi di luar negeri.",
+        "bobot": 0,
+        "pembahasan": "Menghimpun video hanya mendokumentasikan popularitas, tanpa menambah pemahaman tentang asal tradisi."
+      }
+    ]
+  },
+  {
+    "soal": "Pada Januari 2026 ribuan WNI mendatangi KBRI Phnom Penh setelah keluar dari sindikat penipuan daring di Kamboja. Dalam kasus perekrutan semacam itu, tawaran kerja bergaji tinggi di media sosial dapat menjerat pencari kerja yang tidak memeriksa perekrutnya. Sindikat juga menyasar korban di Indonesia. Penyebab utama tantangan mempertahankan NKRI pada ilustrasi itu adalah ...",
+    "opsi": [
+      {
+        "teks": "Lemahnya penegakan hukum di negara tempat sindikat penipuan tersebut menjalankan kegiatannya.",
+        "bobot": 0,
+        "pembahasan": "Penegakan hukum di negara lain berpengaruh, tetapi ilustrasi menekankan pencari kerja yang tidak memeriksa perekrutnya."
+      },
+      {
+        "teks": "Pesatnya perkembangan teknologi yang memudahkan penipuan dilakukan dari negara mana pun.",
+        "bobot": 0,
+        "pembahasan": "Teknologi hanyalah sarana penipuan, bukan penyebab utama warga terjerat."
+      },
+      {
+        "teks": "Terbatasnya jumlah petugas perwakilan Indonesia yang harus menangani ribuan warga sekaligus.",
+        "bobot": 0,
+        "pembahasan": "Keterbatasan petugas merupakan kendala penanganan setelah masalah terjadi, bukan penyebabnya."
+      },
+      {
+        "teks": "Tingginya minat masyarakat untuk bekerja di luar negeri dengan harapan memperoleh upah besar.",
+        "bobot": 0,
+        "pembahasan": "Minat bekerja di luar negeri bukan ancaman dengan sendirinya."
+      },
+      {
+        "teks": "Kerentanan pencari kerja dalam negeri yang dimanfaatkan jaringan kejahatan lintas negara.",
+        "bobot": 5,
+        "pembahasan": "Ancaman lintas negara menjadi lebih serius ketika memanfaatkan kerentanan pencari kerja dalam negeri, antara lain kurangnya verifikasi terhadap perekrut. Minat bekerja di luar negeri bukan ancaman dengan sendirinya."
+      }
+    ]
+  },
+  {
+    "soal": "Pasal 34 ayat (2) UUD NRI Tahun 1945 mengamanatkan negara mengembangkan sistem jaminan sosial bagi seluruh rakyat. Namun, banyak pekerja harian di usaha kecil belum terlindungi karena tidak didaftarkan pemberi kerjanya. Bentuk perilaku bela negara yang paling tepat sesuai dengan kondisi tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Pemilik percetakan memberikan santunan dari uang pribadinya setiap kali ada pekerjanya yang jatuh sakit.",
+        "bobot": 0,
+        "pembahasan": "Santunan pribadi bersifat sukarela dan tidak menggantikan perlindungan melalui sistem jaminan sosial."
+      },
+      {
+        "teks": "Pemilik percetakan mendaftarkan pekerja tetap dan harian ke program jaminan sosial sesuai ketentuan.",
+        "bobot": 5,
+        "pembahasan": "Pasal 34 ayat (2) mengamanatkan pengembangan sistem jaminan sosial bagi seluruh rakyat. Pemberi kerja mendukungnya dengan mendaftarkan pekerja sesuai ketentuan, termasuk pekerja harian."
+      },
+      {
+        "teks": "Pemilik percetakan menaikkan upah agar para pekerjanya dapat menabung untuk keperluan mendadak.",
+        "bobot": 0,
+        "pembahasan": "Kenaikan upah tidak menggantikan perlindungan melalui sistem jaminan sosial."
+      },
+      {
+        "teks": "Pemilik percetakan mendaftarkan pekerja tetapnya saja karena pekerja hariannya sering berganti.",
+        "bobot": 0,
+        "pembahasan": "Mendaftarkan pekerja tetap saja membuat pekerja harian tetap tidak terlindungi."
+      },
+      {
+        "teks": "Pemilik percetakan menyarankan para pekerjanya membeli asuransi sendiri sesuai dengan kemampuan.",
+        "bobot": 0,
+        "pembahasan": "Menyerahkan urusan asuransi kepada pekerja mengabaikan tanggung jawab pemberi kerja untuk mendaftarkan mereka."
+      }
+    ]
+  },
+  {
+    "soal": "Di sebuah desa, para petani pemilik sawah luas sepakat menyisihkan sebagian panen untuk lumbung desa. Pada musim paceklik, buruh tani dan keluarga miskin dapat membeli beras dari lumbung itu dengan harga wajar. Berdasarkan ilustrasi tersebut, dampak positif dari penerapan sila kelima Pancasila dalam konteks bela negara adalah ...",
+    "opsi": [
+      {
+        "teks": "Pendapatan petani pemilik sawah bertambah karena hasil panennya selalu terserap lumbung desa.",
+        "bobot": 0,
+        "pembahasan": "Pertambahan pendapatan pemilik sawah bukan tujuan lumbung, apalagi beras dijual dengan harga wajar bagi warga rentan."
+      },
+      {
+        "teks": "Hubungan antara pemilik sawah dan buruh tani menjadi lebih akrab dalam kehidupan sehari-hari.",
+        "bobot": 0,
+        "pembahasan": "Keakraban sosial merupakan manfaat lain, tetapi tidak secara langsung menjawab aspek ketahanan pangan."
+      },
+      {
+        "teks": "Pemerintah desa memperoleh sumber pendapatan baru dari pengelolaan lumbung secara bersama.",
+        "bobot": 0,
+        "pembahasan": "Pendapatan desa tidak disebutkan dalam ilustrasi dan bukan inti penerapan keadilan sosial."
+      },
+      {
+        "teks": "Desa tidak mudah goyah ketika harga pangan bergejolak sehingga ketahanan negara ikut terjaga.",
+        "bobot": 5,
+        "pembahasan": "Lumbung desa membantu keluarga rentan memperoleh pangan dengan harga wajar pada musim paceklik. Pemerataan akses pangan tersebut memperkuat ketahanan masyarakat terhadap gejolak harga, sehingga berkontribusi pada ketahanan nasional."
+      },
+      {
+        "teks": "Warga desa terbiasa bermusyawarah setiap kali menentukan harga jual beras di lumbung itu.",
+        "bobot": 0,
+        "pembahasan": "Kebiasaan bermusyawarah lebih berkaitan dengan sila keempat."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
