@@ -363,6 +363,156 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Menurunkan nilai tanpa dasar penilaian juga tidak objektif dan merugikan peserta, sedangkan konflik kepentingannya tetap ada."
       }
     ]
+  },
+  {
+    "soal": "Dalam penerimaan murid baru jalur domisili, tempat tinggal dibuktikan dengan data kependudukan. Seorang ibu tetap mendaftarkan anaknya dengan alamat sebenarnya meskipun kerabat menawarkan penitipan nama pada kartu keluarga di dekat sekolah favorit. Apabila nilai integritas tersebut tidak dimiliki para orang tua, akibat yang paling mungkin terjadi adalah ...",
+    "opsi": [
+      {
+        "teks": "Jalur domisili dapat kehilangan dukungan karena dianggap menyulitkan para orang tua.",
+        "bobot": 0,
+        "pembahasan": "Akibat utama pemalsuan alamat ialah ketidakadilan seleksi, bukan hilangnya dukungan karena jalur dianggap menyulitkan."
+      },
+      {
+        "teks": "Jarak perjalanan sebagian murid dapat meningkat setelah diterima di sekolah pilihannya.",
+        "bobot": 0,
+        "pembahasan": "Jarak perjalanan bukan akibat utama karena penitipan alamat biasanya dilakukan untuk masuk ke sekolah yang diinginkan."
+      },
+      {
+        "teks": "Kuota domisili dapat ditempati calon murid yang memalsukan alamat tempat tinggal.",
+        "bobot": 5,
+        "pembahasan": "Pemalsuan alamat merusak ketepatan penetapan calon murid berdasarkan domisili. Kuota dapat ditempati calon yang tidak memenuhi kondisi domisili sebenarnya, sehingga kesempatan calon lain yang berhak berkurang."
+      },
+      {
+        "teks": "Petugas perlu mengalokasikan waktu tambahan untuk memeriksa keabsahan setiap berkas.",
+        "bobot": 0,
+        "pembahasan": "Tambahan waktu verifikasi merupakan dampak administratif, bukan risiko utama terhadap keadilan seleksi."
+      },
+      {
+        "teks": "Sekolah di wilayah lain berpotensi mengalami penurunan jumlah pendaftar baru.",
+        "bobot": 0,
+        "pembahasan": "Berkurangnya pendaftar di sekolah lain mungkin terjadi, tetapi bukan dampak paling langsung terhadap hak calon murid."
+      }
+    ]
+  },
+  {
+    "soal": "Dalam sidang PPKI pada 18 Agustus 1945, Soekarno menyatakan secara terbuka bahwa undang-undang dasar yang akan disahkan bersifat sementara, bahkan menyebutnya undang-undang dasar kilat. Ia menambahkan bahwa kelak, dalam suasana yang lebih tenteram, Majelis Permusyawaratan Rakyat akan menyusun undang-undang dasar yang lebih lengkap dan sempurna. Nilai integritas yang paling tepat tercermin dalam sikap tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Keberanian mengambil keputusan penting dalam waktu yang sempit.",
+        "bobot": 0,
+        "pembahasan": "Keberanian mengambil keputusan relevan dengan konteks sejarah, tetapi bukan sikap yang secara khusus ditunjukkan dalam pernyataan itu."
+      },
+      {
+        "teks": "Kesetiaan pada kesepakatan yang telah dicapai para perumus.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan tersebut tidak menekankan kesetiaan pada kesepakatan, melainkan perlunya penyempurnaan kelak."
+      },
+      {
+        "teks": "Kedisiplinan menaati tata tertib dan jadwal persidangan.",
+        "bobot": 0,
+        "pembahasan": "Pernyataan tersebut tidak berkaitan dengan kepatuhan terhadap tata tertib atau jadwal sidang."
+      },
+      {
+        "teks": "Kejujuran mengakui keterbatasan hasil kerja di hadapan forum.",
+        "bobot": 5,
+        "pembahasan": "Pernyataan Soekarno mengenai sifat sementara UUD menunjukkan keterbukaan mengakui keterbatasan naskah yang disusun dalam situasi mendesak."
+      },
+      {
+        "teks": "Kepedulian terhadap usul dari golongan yang jumlahnya kecil.",
+        "bobot": 0,
+        "pembahasan": "Ilustrasi tidak menyinggung usul dari golongan yang jumlahnya kecil."
+      }
+    ]
+  },
+  {
+    "soal": "Ketika banjir dan longsor melanda tiga provinsi di Sumatra pada akhir November 2025, banyak komunitas membuka donasi daring. Seorang admin kanal donasi menerima video yang menuduh relawan dari kelompok agama tertentu hanya menyalurkan bantuan kepada umatnya. Sumber dan waktu perekaman video itu tidak jelas, tetapi para donatur mulai membagikannya. Langkah yang paling dapat dipertanggungjawabkan oleh admin tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Menahan unggahan video, menyampaikan bantahan untuk menjaga kerukunan, dan meminta konfirmasi kepada relawan.",
+        "bobot": 0,
+        "pembahasan": "Membantah tuduhan sebelum ada hasil verifikasi berisiko menimbulkan ketidakadilan."
+      },
+      {
+        "teks": "Menghapus video dari kanal, mengingatkan donatur agar berhati-hati, dan menunggu laporan resmi posko.",
+        "bobot": 0,
+        "pembahasan": "Menghapus video dan hanya menunggu laporan bersifat pasif serta tidak memberikan kejelasan kepada donatur."
+      },
+      {
+        "teks": "Meneruskan video secara terbatas, mencantumkan status belum terverifikasi, dan meminta penjelasan kelompok relawan.",
+        "bobot": 0,
+        "pembahasan": "Meneruskan video, meskipun terbatas dan diberi keterangan, tetap menyebarkan informasi yang belum pasti."
+      },
+      {
+        "teks": "Menunda penyaluran melalui kelompok terkait, meminta klarifikasi pengurus, dan menginformasikan penundaan kepada donatur.",
+        "bobot": 0,
+        "pembahasan": "Menunda penyaluran sebelum verifikasi berisiko merugikan korban dan bersikap tidak adil terhadap kelompok yang dituduh."
+      },
+      {
+        "teks": "Menahan penyebaran video, memverifikasi informasi melalui posko, dan menyampaikan hasil pemeriksaan secara terbuka.",
+        "bobot": 5,
+        "pembahasan": "Integritas menuntut pengelola donasi mencegah penyebaran informasi yang belum teruji, memeriksa fakta melalui sumber yang relevan, dan menyampaikan hasil secara transparan."
+      }
+    ]
+  },
+  {
+    "soal": "Rahmah El Yunusiyyah, Pahlawan Nasional yang ditetapkan pada 2025, mendirikan Diniyyah Puteri di Padang Panjang pada 1923. Ketika sekolah itu kekurangan dana, ia menolak subsidi pemerintah Hindia Belanda karena tidak ingin pengelolaan sekolahnya dicampuri. Perilaku berintegritas yang paling tepat ditunjukkan dalam peristiwa tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Memegang teguh prinsip walaupun kehilangan bantuan yang dibutuhkan.",
+        "bobot": 5,
+        "pembahasan": "Penolakan subsidi menunjukkan kemandirian dan keteguhan prinsip Rahmah El Yunusiyyah dalam menjaga pengelolaan sekolah dari campur tangan pemerintah kolonial."
+      },
+      {
+        "teks": "Bekerja keras mengumpulkan dana agar sekolahnya tetap berjalan.",
+        "bobot": 0,
+        "pembahasan": "Kerja keras menggalang dana merupakan sikap positif, tetapi peristiwa ini menyoroti penolakan subsidi demi prinsip."
+      },
+      {
+        "teks": "Berhati-hati menerima bantuan dari pihak yang belum dikenalnya.",
+        "bobot": 0,
+        "pembahasan": "Alasan penolakan bukan karena pemberinya belum dikenal, melainkan agar sekolah tidak dicampuri."
+      },
+      {
+        "teks": "Mengutamakan pendidikan kaum perempuan di atas kepentingan pribadi.",
+        "bobot": 0,
+        "pembahasan": "Pendidikan perempuan merupakan tujuan kiprahnya secara luas, bukan inti peristiwa penolakan subsidi."
+      },
+      {
+        "teks": "Menaati ketentuan yang berlaku bagi sekolah swasta pada masa itu.",
+        "bobot": 0,
+        "pembahasan": "Peristiwa tersebut menunjukkan kemandirian dalam mengelola sekolah, bukan kepatuhan terhadap ketentuan sekolah swasta."
+      }
+    ]
+  },
+  {
+    "soal": "Mahasiswa dari berbagai daerah menjalani kuliah kerja nyata di sebuah desa. Perhatikan perilaku mereka berikut!\n\n(1) melaporkan hasil kerja apa adanya, termasuk andil kelompok dari kampus lain\n(2) menolak menyebarkan kabar tak terverifikasi yang menjelekkan desa tetangga\n(3) menutupi kesalahan rekan sedaerah agar nama kampusnya tetap baik\n(4) mengakui kekeliruan kelompoknya di depan warga, lalu memperbaikinya\n(5) menyetujui keputusan yang diyakini keliru agar tidak dianggap memecah belah\n\nPerilaku berintegritas dalam kerangka nilai persatuan dan kesatuan terdapat pada nomor ...",
+    "opsi": [
+      {
+        "teks": "(1), (2), dan (3).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (3) bukan integritas karena menutupi kesalahan demi menjaga nama kampus."
+      },
+      {
+        "teks": "(1), (2), dan (4).",
+        "bobot": 5,
+        "pembahasan": "Perilaku (1), (2), dan (4) menjaga kejujuran, tanggung jawab, serta kepercayaan antarkelompok."
+      },
+      {
+        "teks": "(1), (3), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (3) dan (5) mengorbankan kejujuran demi citra atau agar terlihat kompak."
+      },
+      {
+        "teks": "(2), (4), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (5) tidak berintegritas karena menyetujui sesuatu yang diyakini keliru."
+      },
+      {
+        "teks": "(3), (4), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (3) dan (5) tidak mencerminkan integritas, meskipun perilaku (4) sudah tepat."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
