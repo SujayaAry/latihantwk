@@ -273,6 +273,96 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini menekankan pemulihan kerugian, tetapi pengembalian tunjangan hanya memperbaiki akibat finansial. Tindakan manipulasi kehadiran tetap perlu ditangani sesuai ketentuan yang berlaku."
       }
     ]
+  },
+  {
+    "soal": "H. Agus Salim dikenal tetap hidup bersahaja meskipun pernah menduduki jabatan penting dalam pemerintahan. Keteladanan tersebut paling tepat diterapkan pejabat masa kini dan sesuai dengan nilai integritas dengan cara ...",
+    "opsi": [
+      {
+        "teks": "Menyampaikan kekayaan secara terbuka agar masyarakat mengetahui kondisi ekonominya.",
+        "bobot": 0,
+        "pembahasan": "Keterbukaan kekayaan berkaitan dengan transparansi. Sikap ini penting bagi pejabat, tetapi belum secara langsung menunjukkan keteladanan hidup sederhana seperti yang dicontohkan H. Agus Salim."
+      },
+      {
+        "teks": "Menjalani hidup secara wajar dan tidak memanfaatkan jabatan untuk memperoleh kemewahan pribadi.",
+        "bobot": 5,
+        "pembahasan": "Keteladanan H. Agus Salim menunjukkan bahwa jabatan penting tidak perlu dijadikan sarana mencari keuntungan atau kemewahan pribadi. Hidup secara wajar dan tidak menyalahgunakan jabatan mencerminkan kejujuran, kesederhanaan, dan tanggung jawab."
+      },
+      {
+        "teks": "Menyisihkan sebagian penghasilan untuk membantu masyarakat yang membutuhkan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan kepedulian sosial, tetapi berbeda dengan inti soal yang menekankan kesederhanaan dan kemampuan menjaga diri dari penyalahgunaan jabatan."
+      },
+      {
+        "teks": "Menggunakan fasilitas negara secara hemat agar anggaran pemerintah lebih efisien.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan efisiensi. Namun, fokusnya pada pengelolaan fasilitas negara, bukan pada sikap pribadi pejabat terhadap kemewahan."
+      },
+      {
+        "teks": "Menjaga kedekatan dengan masyarakat meskipun memiliki kedudukan yang tinggi.",
+        "bobot": 0,
+        "pembahasan": "Kedekatan dengan masyarakat itu baik, tetapi belum secara langsung menunjukkan kesederhanaan dan pengendalian diri dalam menggunakan jabatan."
+      }
+    ]
+  },
+  {
+    "soal": "Baharuddin Lopa dikenal tegas menolak pemberian yang berkaitan dengan jabatannya. Bahkan, ketika seseorang mengisi bensin mobil dinasnya, ia meminta agar pemberian tersebut dikembalikan. Dalam menjalankan tugas, seorang pejabat kemudian mendapat fasilitas gratis dari pihak yang memiliki kepentingan dengan instansinya. Sikap yang paling mencerminkan integritas seperti Baharuddin Lopa adalah ...",
+    "opsi": [
+      {
+        "teks": "Menerima fasilitas tersebut selama tidak memengaruhi keputusan yang dibuat dalam menjalankan tugas.",
+        "bobot": 0,
+        "pembahasan": "Penerimaan fasilitas tetap dapat menimbulkan konflik kepentingan meskipun dianggap tidak memengaruhi keputusan."
+      },
+      {
+        "teks": "Menggunakan fasilitas tersebut seperlunya kemudian menyampaikan penggunaannya secara terbuka kepada instansi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini belum tepat karena fasilitas tetap digunakan terlebih dahulu."
+      },
+      {
+        "teks": "Mengembalikan fasilitas tersebut dan melaporkannya sesuai ketentuan apabila pemberian berkaitan dengan jabatan.",
+        "bobot": 5,
+        "pembahasan": "Baharuddin Lopa meneladankan keteguhan prinsip, kejujuran, dan independensi. Dengan mengembalikan dan melaporkan fasilitas tersebut, pejabat menjaga diri dari keuntungan pribadi, menghindari konflik kepentingan, dan bertindak sesuai ketentuan."
+      },
+      {
+        "teks": "Menyerahkan fasilitas tersebut kepada instansi agar dapat dimanfaatkan untuk kepentingan bersama.",
+        "bobot": 0,
+        "pembahasan": "Manfaatnya memang dialihkan kepada instansi, tetapi persoalan asal pemberian dan potensi konflik kepentingan belum terselesaikan."
+      },
+      {
+        "teks": "Memastikan pihak pemberi tidak meminta keuntungan tertentu sebelum memutuskan menerima fasilitas tersebut.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini terlihat hati-hati, tetapi masih membuka kemungkinan menerima fasilitas jika dianggap tidak disertai permintaan tertentu."
+      }
+    ]
+  },
+  {
+    "soal": "Seorang kepala instansi ikut menilai tender. Setelah memberikan sebagian nilai, ia baru mengetahui bahwa salah satu peserta adalah perusahaan milik kerabat dekatnya. Tindakan yang paling mencerminkan integritas adalah ...",
+    "opsi": [
+      {
+        "teks": "Melanjutkan penilaian karena sebagian nilai sudah diberikan sebelum hubungan tersebut diketahui.",
+        "bobot": 0,
+        "pembahasan": "Nilai yang sudah diberikan tidak menghapus konflik kepentingan. Setelah hubungan tersebut diketahui, melanjutkan penilaian membuat objektivitas proses diragukan."
+      },
+      {
+        "teks": "Mengundurkan diri dari penilaian berikutnya dengan tetap mempertahankan nilai yang sudah diberikan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini hanya mencegah konflik pada tahap berikutnya. Nilai yang sudah diberikan tetap berpotensi dipengaruhi kepentingan pribadi."
+      },
+      {
+        "teks": "Menyelesaikan penilaian lalu menjelaskan hubungan tersebut ketika pemenang tender diumumkan.",
+        "bobot": 0,
+        "pembahasan": "Pengungkapan ini terlambat karena pejabat tetap ikut memengaruhi hasil saat memiliki konflik kepentingan."
+      },
+      {
+        "teks": "Mengungkapkan hubungan tersebut, mundur dari penilaian, dan meminta nilainya ditinjau pejabat lain.",
+        "bobot": 5,
+        "pembahasan": "Integritas menuntut keterbukaan dan objektivitas. Pejabat mengungkapkan hubungannya, menarik diri dari proses, dan memastikan nilai yang telanjur diberikan diperiksa oleh pihak yang tidak berkepentingan."
+      },
+      {
+        "teks": "Mengubah nilai perusahaan kerabatnya menjadi lebih rendah agar tidak terkesan memihak.",
+        "bobot": 0,
+        "pembahasan": "Menurunkan nilai tanpa dasar penilaian juga tidak objektif dan merugikan peserta, sedangkan konflik kepentingannya tetap ada."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
