@@ -1083,6 +1083,276 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini lebih menitikberatkan pengelolaan kerja sama agar tetap tertib."
       }
     ]
+  },
+  {
+    "soal": "Gunungan sampah di TPST Bantargebang, Bekasi, longsor pada 8 Maret 2026. Peristiwa itu mengingatkan pentingnya pengelolaan sampah sejak dari rumah. Misalnya, sebagian warga menganggap urusan sampah selesai begitu diangkut petugas. Tantangan yang paling berpotensi menghambat aktualisasi nilai-nilai Pancasila pada kondisi tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Anggapan bahwa tanggung jawab berakhir setelah beban dialihkan kepada pihak lain.",
+        "bobot": 5,
+        "pembahasan": "Tantangan aktualisasi Pancasila terletak pada cara pandang bahwa tanggung jawab warga berakhir setelah sampah diangkut. Sikap tersebut mengabaikan tanggung jawab bersama terhadap dampak lingkungan dan keselamatan orang lain."
+      },
+      {
+        "teks": "Keterbatasan kapasitas lahan untuk menampung dan mengolah sampah dari permukiman warga.",
+        "bobot": 0,
+        "pembahasan": "Keterbatasan lahan merupakan kendala teknis, bukan hambatan utama dalam pengamalan nilai Pancasila."
+      },
+      {
+        "teks": "Ketergantungan pengelolaan sampah rumah tangga pada layanan pengangkutan pemerintah.",
+        "bobot": 0,
+        "pembahasan": "Ketergantungan pada layanan pengangkutan belum tentu menunjukkan pengabaian tanggung jawab apabila warga tetap mengelola sampah dengan tepat."
+      },
+      {
+        "teks": "Perbedaan kemampuan warga dalam memenuhi kewajiban membayar retribusi kebersihan.",
+        "bobot": 0,
+        "pembahasan": "Perbedaan kemampuan membayar retribusi merupakan persoalan ekonomi yang tidak langsung menggambarkan sikap warga dalam ilustrasi."
+      },
+      {
+        "teks": "Lemahnya pengawasan terhadap kepatuhan warga dalam memilah sampah rumah tangga.",
+        "bobot": 0,
+        "pembahasan": "Lemahnya pengawasan merupakan faktor luar, sedangkan persoalan pada ilustrasi terletak pada cara pandang warga."
+      }
+    ]
+  },
+  {
+    "soal": "Seorang pegawai baru saja dipindahtugaskan ke provinsi lain. Perhatikan perilakunya berikut!\n\n(1) meminta rekan-rekannya tidak berbahasa daerah ketika berbincang santai di dekatnya\n(2) meminta izin sebelum memotret kegiatan adat yang baru pertama kali dilihatnya\n(3) mempelajari sapaan dan tata krama setempat sebelum mulai melayani warga\n(4) menganggap semua adat pada dasarnya sama sehingga tidak perlu dipelajari\n(5) menghadiri undangan upacara adat tetangga dan mengikuti aturan busananya\n\nPerilaku yang sesuai dengan konsep Bhinneka Tunggal Ika adalah ...",
+    "opsi": [
+      {
+        "teks": "(1), (2), dan (3).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (1) tidak sesuai karena meminta rekan meninggalkan bahasa daerah merupakan bentuk penyeragaman."
+      },
+      {
+        "teks": "(1), (3), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (1) tidak menghargai penggunaan bahasa daerah dalam percakapan santai, meskipun perilaku (3) dan (5) sudah tepat."
+      },
+      {
+        "teks": "(2), (3), dan (4).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (4) tidak sesuai karena menganggap semua adat sama berarti mengabaikan keberagaman."
+      },
+      {
+        "teks": "(2), (3), dan (5).",
+        "bobot": 5,
+        "pembahasan": "Perilaku (2), (3), dan (5) mengakui perbedaan adat dan menunjukkan kesediaan menghormatinya."
+      },
+      {
+        "teks": "(3), (4), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (4) tidak mencerminkan penghargaan terhadap perbedaan adat, meskipun perilaku (3) dan (5) sudah tepat."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan perilaku pengurus karang taruna berikut!\n\n(1) meminta pendapat anggota yang jarang berbicara sebelum rapat ditutup\n(2) melaksanakan hasil rapat walaupun usulnya sendiri tidak diterima\n(3) menyampaikan keberatan di dalam rapat, bukan di luar setelah keputusan diambil\n(4) menyerahkan keputusan kepada ketua sebelum seluruh pendapat anggota didengar\n(5) menggalang iuran sukarela untuk anggota yang sedang sakit\n\nPerilaku yang mencerminkan upaya melestarikan nilai Pancasila sila keempat adalah ...",
+    "opsi": [
+      {
+        "teks": "(1), (2), dan (3).",
+        "bobot": 5,
+        "pembahasan": "Perilaku (1), (2), dan (3) mencerminkan keterlibatan anggota, penghormatan terhadap hasil musyawarah, dan penyampaian pendapat sebelum keputusan ditetapkan."
+      },
+      {
+        "teks": "(1), (3), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (5) lebih mencerminkan kepedulian kemanusiaan daripada musyawarah."
+      },
+      {
+        "teks": "(2), (3), dan (4).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (4) mengurangi partisipasi karena keputusan diserahkan sebelum seluruh pendapat didengar."
+      },
+      {
+        "teks": "(2), (3), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (5) lebih berkaitan dengan kepedulian sosial daripada musyawarah, meskipun perilaku (2) dan (3) sudah tepat."
+      },
+      {
+        "teks": "(3), (4), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Perilaku (4) dan (5) tidak mencerminkan proses musyawarah, meskipun perilaku (3) sudah tepat."
+      }
+    ]
+  },
+  {
+    "soal": "Menindaklanjuti surat edaran tentang pembatasan gawai pada 2026, sebuah SMP menyusun tata tertib melalui musyawarah guru, orang tua, dan wakil murid. Para guru pun menyimpan gawainya selama mengajar. Murid mematuhi aturan itu walaupun tidak diawasi secara ketat. Dari ilustrasi tersebut, faktor yang paling mendukung aktualisasi Pancasila sebagai pandangan hidup adalah ...",
+    "opsi": [
+      {
+        "teks": "Sanksi tegas yang membuat para murid takut membawa gawainya ke lingkungan sekolah.",
+        "bobot": 0,
+        "pembahasan": "Sanksi yang menimbulkan rasa takut tidak menumbuhkan kesadaran untuk mengamalkan nilai."
+      },
+      {
+        "teks": "Surat edaran pemerintah yang menjadi dasar hukum bagi tata tertib sekolah.",
+        "bobot": 0,
+        "pembahasan": "Surat edaran dapat menjadi pedoman, tetapi tidak dengan sendirinya membuat nilai dijalankan secara sadar."
+      },
+      {
+        "teks": "Tersedianya tempat penyimpanan gawai yang aman di setiap ruang kelas.",
+        "bobot": 0,
+        "pembahasan": "Tempat penyimpanan gawai hanya mendukung pelaksanaan secara teknis."
+      },
+      {
+        "teks": "Pengawasan orang tua yang memeriksa gawai anaknya setiap pulang sekolah.",
+        "bobot": 0,
+        "pembahasan": "Pengawasan orang tua membuat kepatuhan bergantung pada pemeriksaan, padahal murid patuh tanpa diawasi secara ketat."
+      },
+      {
+        "teks": "Keteladanan guru dan kesepakatan bersama sehingga aturan dijalani dengan sadar.",
+        "bobot": 5,
+        "pembahasan": "Keteladanan guru dan aturan yang disepakati bersama menumbuhkan penghayatan nilai serta kepatuhan yang tidak bergantung pada pengawasan."
+      }
+    ]
+  },
+  {
+    "soal": "Program Cek Kesehatan Gratis terbuka bagi berbagai kelompok umur tanpa melihat kemampuan membayar. Pada 2026 tindak lanjut hasil pemeriksaan diperkuat melalui pengobatan atau rujukan sesuai kebutuhan. Kebijakan itu merupakan penerapan Pancasila sebagai dasar negara. Adapun tujuan penerapannya dalam kehidupan bernegara adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperluas pemenuhan hak kesehatan secara adil bagi semua lapisan masyarakat.",
+        "bobot": 5,
+        "pembahasan": "Pancasila sebagai dasar negara mengarahkan kebijakan kesehatan pada pemenuhan hak dan keadilan sosial. Akses pemeriksaan dan tindak lanjut sesuai kebutuhan memperluas kesempatan memperoleh pelayanan tanpa bergantung pada kemampuan membayar."
+      },
+      {
+        "teks": "Menekan pengeluaran negara untuk pengobatan penyakit berat pada masa mendatang.",
+        "bobot": 0,
+        "pembahasan": "Penghematan pengeluaran negara merupakan manfaat potensial, bukan tujuan nilai yang utama."
+      },
+      {
+        "teks": "Meningkatkan produktivitas tenaga kerja agar pertumbuhan ekonomi makin tinggi.",
+        "bobot": 0,
+        "pembahasan": "Produktivitas dan pertumbuhan ekonomi merupakan manfaat potensial, bukan tujuan nilai yang utama."
+      },
+      {
+        "teks": "Menghimpun data kesehatan penduduk sebagai bahan perencanaan program berikutnya.",
+        "bobot": 0,
+        "pembahasan": "Penghimpunan data dapat membantu perencanaan, tetapi bukan tujuan utama penerapan Pancasila dalam kebijakan ini."
+      },
+      {
+        "teks": "Membiasakan warga memeriksakan diri sebelum merasakan gejala suatu penyakit.",
+        "bobot": 0,
+        "pembahasan": "Kebiasaan memeriksakan diri sejak dini bermanfaat, tetapi belum mencakup pemenuhan hak dan keadilan bagi semua."
+      }
+    ]
+  },
+  {
+    "soal": "Menjelang Idulfitri 2026, sebuah perusahaan tidak membayar tunjangan hari raya para pekerjanya sampai batas waktu yang ditetapkan. Hal itu tidak sejalan dengan Pasal 28D ayat (2) UUD NRI Tahun 1945 tentang hak atas imbalan dan perlakuan yang adil dan layak dalam hubungan kerja. Perilaku yang paling sesuai dengan ketentuan UUD NRI Tahun 1945 untuk menghadapi peristiwa tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Menerima pembayaran separuhnya agar hubungan baik dengan pihak perusahaan tetap terjaga.",
+        "bobot": 0,
+        "pembahasan": "Menerima pembayaran separuh berarti membiarkan hak pekerja tidak terpenuhi."
+      },
+      {
+        "teks": "Menghentikan pekerjaan bersama-sama saat itu juga sampai tunjangan tersebut dibayar penuh.",
+        "bobot": 0,
+        "pembahasan": "Menghentikan pekerjaan seketika tidak mendahulukan perundingan dan mekanisme pengaduan resmi."
+      },
+      {
+        "teks": "Merundingkannya, lalu mengadukannya ke pengawas ketenagakerjaan apabila tetap tidak dibayar.",
+        "bobot": 5,
+        "pembahasan": "Pasal 28D ayat (2) menjamin imbalan dan perlakuan yang adil dan layak dalam hubungan kerja. Pekerja dapat meminta pembayaran THR yang menjadi haknya dan mengadukan pelanggaran kepada pengawas ketenagakerjaan."
+      },
+      {
+        "teks": "Mengumumkan nama pimpinan perusahaan di media sosial agar mendapat tekanan dari masyarakat luas.",
+        "bobot": 0,
+        "pembahasan": "Mengumumkan nama pimpinan di media sosial bukan mekanisme penyelesaian yang resmi dan berisiko menimbulkan masalah hukum."
+      },
+      {
+        "teks": "Mengundurkan diri, lalu mencari perusahaan lain yang lebih menghargai hak para pekerjanya.",
+        "bobot": 0,
+        "pembahasan": "Mengundurkan diri tidak menyelesaikan pelanggaran atas hak THR."
+      }
+    ]
+  },
+  {
+    "soal": "Pasal 29 ayat (2) UUD NRI Tahun 1945 menyatakan bahwa negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya dan beribadat menurut agamanya. Mulai musim haji 2026, penyelenggaraan ibadah haji dialihkan dari Kementerian Agama kepada Kementerian Haji dan Umrah yang dibentuk khusus untuk itu. Kebijakan tersebut bertujuan ...",
+    "opsi": [
+      {
+        "teks": "Menambah kuota jemaah haji Indonesia melalui perundingan langsung dengan pemerintah Arab Saudi.",
+        "bobot": 0,
+        "pembahasan": "Penambahan kuota tidak otomatis terjadi karena perubahan kelembagaan."
+      },
+      {
+        "teks": "Meringankan beban Kementerian Agama agar dapat memusatkan perhatian pada pendidikan.",
+        "bobot": 0,
+        "pembahasan": "Meringankan beban Kementerian Agama bukan tujuan yang berkaitan langsung dengan jaminan beribadat."
+      },
+      {
+        "teks": "Menekan biaya perjalanan haji sehingga terjangkau oleh lebih banyak calon jemaah.",
+        "bobot": 0,
+        "pembahasan": "Penurunan biaya haji tidak otomatis terjadi karena perubahan kelembagaan."
+      },
+      {
+        "teks": "Mewujudkan jaminan beribadat melalui pelayanan yang lebih terfokus dan bertanggung jawab.",
+        "bobot": 5,
+        "pembahasan": "Pasal 29 ayat (2) menjamin kebebasan penduduk untuk memeluk agama dan beribadat. Penataan kelembagaan penyelenggaraan haji mendukung pelaksanaan jaminan tersebut melalui pelayanan yang terarah dan akuntabel."
+      },
+      {
+        "teks": "Memberi negara kewenangan yang lebih besar untuk mengatur tata cara ibadah warganya.",
+        "bobot": 0,
+        "pembahasan": "Pasal 29 ayat (2) menjamin kebebasan beribadat, bukan memperbesar kewenangan negara untuk mengatur tata cara ibadah."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan kondisi dalam masyarakat berikut!\n\n(1) maraknya akun anonim yang mengadu domba pendukung daerah berbeda\n(2) perbedaan tanggal perayaan hari besar antarkelompok umat\n(3) julukan yang merendahkan warga daerah tertentu dianggap lumrah\n(4) makin banyaknya pekerja yang berpindah antarpulau\n(5) kebiasaan hanya mempercayai kabar dari kelompok sendiri\n\nTiga tantangan atau hambatan dalam memperkuat persatuan dan kesatuan bangsa berdasarkan kondisi tersebut terdapat pada nomor ...",
+    "opsi": [
+      {
+        "teks": "(1), (2), dan (3).",
+        "bobot": 0,
+        "pembahasan": "Butir (2) merupakan keadaan netral yang tidak dengan sendirinya menghambat persatuan."
+      },
+      {
+        "teks": "(1), (3), dan (5).",
+        "bobot": 5,
+        "pembahasan": "Butir (1), (3), dan (5) menumbuhkan permusuhan, prasangka, dan keterasingan antarkelompok."
+      },
+      {
+        "teks": "(2), (3), dan (4).",
+        "bobot": 0,
+        "pembahasan": "Butir (2) dan (4) merupakan keadaan netral sehingga kombinasi ini tidak tepat."
+      },
+      {
+        "teks": "(2), (3), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Butir (2) tidak dengan sendirinya menjadi hambatan persatuan, meskipun butir (3) dan (5) sudah tepat."
+      },
+      {
+        "teks": "(3), (4), dan (5).",
+        "bobot": 0,
+        "pembahasan": "Butir (4), yaitu perpindahan pekerja antarpulau, merupakan keadaan netral."
+      }
+    ]
+  },
+  {
+    "soal": "Pada 11 Desember 2026, MPR menyelenggarakan sidang paripurna untuk mengisi jabatan Wakil Presiden setelah pengunduran diri pejabat sebelumnya. Hubungan antarlembaga dalam pengisian jabatan tersebut menurut UUD NRI Tahun 1945 adalah ...",
+    "opsi": [
+      {
+        "teks": "DPR memilih Wakil Presiden dari dua calon yang diusulkan Presiden.",
+        "bobot": 0,
+        "pembahasan": "DPR tidak berwenang memilih Wakil Presiden untuk mengisi jabatan yang kosong."
+      },
+      {
+        "teks": "Presiden mengangkat Wakil Presiden setelah mendapat persetujuan DPR.",
+        "bobot": 0,
+        "pembahasan": "Presiden tidak mengangkat Wakil Presiden, melainkan hanya mengusulkan dua calon kepada MPR."
+      },
+      {
+        "teks": "MPR memilih Wakil Presiden dari dua calon yang diusulkan Presiden.",
+        "bobot": 5,
+        "pembahasan": "Pasal 8 ayat (2) UUD NRI Tahun 1945 mengatur bahwa jika jabatan Wakil Presiden kosong, MPR menyelenggarakan sidang paling lambat dalam waktu 60 hari untuk memilih Wakil Presiden dari dua calon yang diusulkan Presiden."
+      },
+      {
+        "teks": "MPR memilih Wakil Presiden dari calon usulan partai politik pengusung.",
+        "bobot": 0,
+        "pembahasan": "Calon dari partai politik pengusung berlaku pada keadaan dalam Pasal 8 ayat (3), yaitu ketika Presiden dan Wakil Presiden berhalangan tetap secara bersamaan."
+      },
+      {
+        "teks": "KPU menyelenggarakan pemilihan Wakil Presiden yang hasilnya ditetapkan MPR.",
+        "bobot": 0,
+        "pembahasan": "KPU tidak menyelenggarakan pemilihan ulang untuk mengisi kekosongan jabatan Wakil Presiden."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
