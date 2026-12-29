@@ -933,6 +933,126 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Saling menghargai itu penting, tetapi belum cukup untuk mengatasi salah paham yang sudah muncul."
       }
     ]
+  },
+  {
+    "soal": "Pasal 31 ayat (2) UUD NRI Tahun 1945 mewajibkan pemerintah membiayai pendidikan dasar. Sejak tahun ajaran 2025/2026 pemerintah membuka Sekolah Rakyat, yaitu sekolah berasrama tanpa biaya bagi anak dari keluarga miskin dan miskin ekstrem. Daya tampungnya masih terbatas. Walau demikian, kebijakan tersebut memiliki arti penting dalam memperkuat nasionalisme karena ...",
+    "opsi": [
+      {
+        "teks": "Angka putus sekolah menurun sehingga mutu tenaga kerja Indonesia pada masa mendatang makin meningkat.",
+        "bobot": 0,
+        "pembahasan": "Penurunan angka putus sekolah dan peningkatan mutu tenaga kerja merupakan manfaat penting, tetapi tidak langsung menjelaskan tumbuhnya rasa kebangsaan."
+      },
+      {
+        "teks": "Anak dari keluarga miskin merasakan kehadiran negara sehingga tumbuh rasa memiliki terhadap bangsanya.",
+        "bobot": 5,
+        "pembahasan": "Sekolah Rakyat memperluas kesempatan pendidikan bagi kelompok yang mengalami hambatan ekonomi. Kehadiran negara secara nyata dapat menumbuhkan rasa diakui dan memiliki bangsa."
+      },
+      {
+        "teks": "Beban biaya hidup keluarga miskin berkurang sehingga penghasilannya dapat dipakai untuk berbagai kebutuhan lain.",
+        "bobot": 0,
+        "pembahasan": "Berkurangnya beban biaya hidup merupakan manfaat ekonomi yang tidak langsung berkaitan dengan nasionalisme."
+      },
+      {
+        "teks": "Murid tinggal di asrama sehingga terbiasa hidup tertib, disiplin, dan mandiri sejak usia sekolah.",
+        "bobot": 0,
+        "pembahasan": "Kehidupan asrama dapat melatih kedisiplinan dan kemandirian, tetapi belum menjelaskan hubungan kebijakan dengan rasa memiliki bangsa."
+      },
+      {
+        "teks": "Pemerintah daerah terdorong menyediakan lahan dan guru sehingga pembangunan pendidikan lebih merata.",
+        "bobot": 0,
+        "pembahasan": "Pemerataan fasilitas dan guru penting, tetapi tidak secara langsung menjelaskan penguatan nasionalisme."
+      }
+    ]
+  },
+  {
+    "soal": "Sejak 1 Januari 2026 Indonesia memegang keketuaan D-8, organisasi kerja sama ekonomi negara-negara berkembang, untuk periode 2026–2027. Sebagai ketua, Indonesia menetapkan agenda bersama, antara lain perdagangan, ekonomi halal, dan kerja sama digital. Dampak positif langsung dari peran tersebut terhadap penguatan nasionalisme warga negara Indonesia adalah ...",
+    "opsi": [
+      {
+        "teks": "Terbukanya pasar baru bagi produk halal Indonesia di negara-negara anggota organisasi tersebut.",
+        "bobot": 0,
+        "pembahasan": "Terbukanya pasar baru merupakan dampak ekonomi, bukan dampak langsung terhadap nasionalisme warga."
+      },
+      {
+        "teks": "Bertambahnya kunjungan delegasi asing yang menggerakkan usaha perhotelan dan pariwisata.",
+        "bobot": 0,
+        "pembahasan": "Meningkatnya usaha perhotelan dan pariwisata merupakan manfaat ekonomi yang tidak langsung berkaitan dengan nasionalisme."
+      },
+      {
+        "teks": "Tumbuhnya kebanggaan karena bangsanya dipercaya mengarahkan agenda bersama negara berkembang.",
+        "bobot": 5,
+        "pembahasan": "Kepercayaan untuk memimpin kerja sama antarnegara berkembang dapat memperkuat kebanggaan warga terhadap kemampuan bangsanya."
+      },
+      {
+        "teks": "Meningkatnya minat pelajar Indonesia untuk mempelajari bahasa dan budaya negara anggota.",
+        "bobot": 0,
+        "pembahasan": "Minat mempelajari bahasa dan budaya negara anggota lebih berkaitan dengan wawasan internasional."
+      },
+      {
+        "teks": "Menguatnya posisi tawar Indonesia dalam perundingan dagang dengan negara-negara maju.",
+        "bobot": 0,
+        "pembahasan": "Menguatnya posisi tawar bernilai positif bagi diplomasi, tetapi kaitannya dengan rasa kebangsaan warga tidak langsung."
+      }
+    ]
+  },
+  {
+    "soal": "Menjelang Hari Raya Nyepi pada 19 Maret 2026, pemuka lintas agama dan pemerintah daerah di Bali menyepakati pengaturan apabila malam takbiran bertepatan dengan Nyepi. Takbiran dapat dilakukan di masjid terdekat dengan berjalan kaki dan tanpa pengeras suara. Perilaku nasionalisme yang selaras dengan nilai-nilai kebinekaan dalam menghadapi fenomena tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengusulkan pembatasan takbiran hanya di rumah demi menjaga ketenangan selama Nyepi berlangsung.",
+        "bobot": 0,
+        "pembahasan": "Membatasi takbiran hanya di rumah menghilangkan ruang ibadah yang sudah diakomodasi dalam kesepakatan."
+      },
+      {
+        "teks": "Mengikuti takbiran di luar Bali agar tetap dapat menjalankan tradisi seperti biasanya.",
+        "bobot": 0,
+        "pembahasan": "Pergi ke luar Bali menghindari persoalan dan tidak mencerminkan upaya hidup rukun dalam kebinekaan."
+      },
+      {
+        "teks": "Mengajak warga menerapkan pembatasan serupa pada setiap hari besar keagamaan berikutnya.",
+        "bobot": 0,
+        "pembahasan": "Kesepakatan tersebut dibuat untuk keadaan khusus sehingga tidak tepat diterapkan pada setiap hari besar berikutnya."
+      },
+      {
+        "teks": "Mengusulkan perubahan kesepakatan agar pelaksanaan takbiran mengikuti kebiasaan di daerah masing-masing.",
+        "bobot": 0,
+        "pembahasan": "Mengusulkan perubahan melalui forum yang sah tidak selalu keliru, tetapi tidak diperlukan karena kesepakatan sudah menjaga keseimbangan."
+      },
+      {
+        "teks": "Menjalankan ibadah sesuai kesepakatan bersama dan mengajak anggota keluarga menghormati pelaksanaannya.",
+        "bobot": 5,
+        "pembahasan": "Kesepakatan mengakomodasi pelaksanaan takbiran sekaligus menghormati kesunyian Nyepi apabila keduanya bertepatan. Menjalankan kesepakatan dan mengajak keluarga menghormatinya menjaga hak beribadah dan kerukunan."
+      }
+    ]
+  },
+  {
+    "soal": "Sensus Ekonomi 2026 mendata kegiatan usaha nonpertanian sebagai dasar perencanaan pembangunan. Kerahasiaan data individu dijamin undang-undang. Dalam suatu wilayah, sebagian pelaku usaha enggan menjawab dengan benar karena menganggap urusan negara bukan urusannya dan khawatir datanya dipakai untuk menagih pajak. Strategi yang paling tepat untuk mengatasi kondisi tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Menjelaskan kewajiban mengikuti sensus dan mengingatkan sanksi melalui pengurus komunitas usaha.",
+        "bobot": 0,
+        "pembahasan": "Mengingatkan kewajiban dan sanksi belum menjawab kekhawatiran mengenai penggunaan data."
+      },
+      {
+        "teks": "Menjelaskan jaminan kerahasiaan dan manfaat data sensus melalui komunitas usaha tepercaya.",
+        "bobot": 5,
+        "pembahasan": "Keraguan pelaku usaha berasal dari rendahnya pemahaman manfaat sensus dan kekhawatiran terhadap kerahasiaan data. Komunikasi melalui komunitas tepercaya dapat menjawab keduanya."
+      },
+      {
+        "teks": "Menyampaikan manfaat sensus dan memberikan penghargaan bagi usaha yang merespons lengkap.",
+        "bobot": 0,
+        "pembahasan": "Penghargaan dapat mendorong partisipasi, tetapi belum menghilangkan kekhawatiran bahwa data dipakai untuk menagih pajak."
+      },
+      {
+        "teks": "Memanfaatkan data administratif yang tersedia dan menyederhanakan daftar pertanyaan untuk pelaku usaha.",
+        "bobot": 0,
+        "pembahasan": "Data administratif dan pertanyaan yang sederhana mengurangi beban responden, tetapi tidak mengatasi ketidakpercayaan."
+      },
+      {
+        "teks": "Menambah petugas dan menyesuaikan jadwal pendataan dengan kesibukan para pelaku usaha.",
+        "bobot": 0,
+        "pembahasan": "Menambah petugas dan menyesuaikan jadwal hanya mengatasi kendala waktu, bukan keraguan pelaku usaha."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
