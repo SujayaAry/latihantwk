@@ -483,6 +483,96 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini menunjukkan kemampuan membangun semangat juang pasukan. Sikap ini penting dalam kepemimpinan karena dapat menjaga keteguhan anggota dalam perjuangan, tetapi fokusnya berada pada pengaruh terhadap pasukan, bukan pada pengorbanan diri demi kepentingan bangsa."
       }
     ]
+  },
+  {
+    "soal": "Pada Agresi Militer Belanda II tahun 1948, Yogyakarta diduduki dan para pemimpin Republik ditangkap. Namun, pemerintahan Indonesia tetap dilanjutkan melalui Pemerintahan Darurat Republik Indonesia (PDRI). Makna peristiwa tersebut dalam konteks bela negara adalah ...",
+    "opsi": [
+      {
+        "teks": "Pentingnya mempertahankan keberlangsungan negara ketika kedaulatan menghadapi ancaman.",
+        "bobot": 5,
+        "pembahasan": "Pembentukan PDRI menunjukkan bahwa bela negara tidak hanya dilakukan melalui perlawanan bersenjata, tetapi juga dengan menjaga keberlangsungan pemerintahan dan eksistensi negara ketika kedaulatan terancam. Meskipun Yogyakarta diduduki dan para pemimpin Republik ditangkap, pemerintahan tetap berjalan sehingga keberadaan Republik Indonesia dapat dipertahankan."
+      },
+      {
+        "teks": "Pentingnya membangun pemerintahan daerah untuk membantu pemerintah pusat menghadapi keadaan darurat.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini kurang tepat karena PDRI bukan sekadar pemerintahan daerah yang membantu pusat, melainkan penerus jalannya pemerintahan Republik Indonesia dalam keadaan darurat."
+      },
+      {
+        "teks": "Pentingnya perjuangan diplomasi untuk memperoleh dukungan internasional terhadap kemerdekaan Indonesia.",
+        "bobot": 0,
+        "pembahasan": "Perjuangan diplomasi memang bagian penting perjuangan Indonesia, tetapi bukan makna utama pembentukan PDRI."
+      },
+      {
+        "teks": "Pentingnya menjaga hubungan antara pemerintah dan masyarakat dalam mempertahankan semangat perjuangan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan semangat perjuangan, tetapi belum menunjukkan makna utama PDRI, yaitu menjaga keberlangsungan negara."
+      },
+      {
+        "teks": "Pentingnya membentuk kepemimpinan alternatif agar pelayanan pemerintahan tetap berjalan pada masa konflik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih menekankan pelayanan pemerintahan, bukan upaya mempertahankan keberadaan dan kedaulatan negara."
+      }
+    ]
+  },
+  {
+    "soal": "Di media sosial beredar informasi provokatif yang menyudutkan kelompok masyarakat dari daerah tertentu dan mulai memicu permusuhan antarkelompok. Tindakan yang paling tepat sebagai bentuk bela negara untuk menjaga keutuhan NKRI adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengajak masyarakat memperkuat kegiatan kebangsaan.",
+        "bobot": 0,
+        "pembahasan": "Kegiatan kebangsaan dapat memperkuat rasa cinta tanah air, tetapi tidak langsung menghentikan informasi provokatif yang sedang beredar."
+      },
+      {
+        "teks": "Mengadakan dialog untuk memperkuat pemahaman antarkelompok.",
+        "bobot": 0,
+        "pembahasan": "Dialog dapat membantu memperbaiki hubungan dan mengurangi salah paham antarkelompok. Namun, penyebaran informasi provokatif perlu dikendalikan terlebih dahulu agar konflik tidak meluas."
+      },
+      {
+        "teks": "Memastikan kebenaran, menghentikan penyebaran, dan melaporkan konten.",
+        "bobot": 5,
+        "pembahasan": "Bela negara juga diwujudkan dengan menghadapi ancaman nonmiliter terhadap persatuan. Memeriksa kebenaran mencegah penyebaran informasi yang belum jelas, menghentikan penyebaran membatasi dampaknya, dan melaporkan konten mencegah provokasi terus berkembang. Tindakan ini langsung menangani sumber ancaman."
+      },
+      {
+        "teks": "Membagikan konten positif tentang persatuan di ruang digital.",
+        "bobot": 0,
+        "pembahasan": "Konten positif tentang persatuan dapat memperkuat narasi kebangsaan, tetapi belum secara langsung menghentikan konten provokatif yang menjadi sumber ancaman."
+      },
+      {
+        "teks": "Mengingatkan masyarakat agar tidak mudah terpancing informasi.",
+        "bobot": 0,
+        "pembahasan": "Mengingatkan masyarakat merupakan bentuk kewaspadaan. Akan tetapi, tindakan ini masih sebatas pencegahan umum dan belum menangani informasi yang sudah memicu permusuhan."
+      }
+    ]
+  },
+  {
+    "soal": "Nelayan menemukan kapal asing melakukan penangkapan ikan tanpa izin di perairan Indonesia. Sebagian warga ingin mengambil tindakan sendiri terhadap kapal tersebut. Sikap yang paling tepat sebagai upaya bela negara dalam menjaga kedaulatan Indonesia adalah ...",
+    "opsi": [
+      {
+        "teks": "Mengawasi aktivitas kapal tersebut agar masyarakat memperoleh informasi mengenai pelanggaran yang terjadi.",
+        "bobot": 0,
+        "pembahasan": "Tindakan ini hanya sebatas mengawasi sehingga belum menghasilkan tindak lanjut."
+      },
+      {
+        "teks": "Mengajak nelayan lain menjaga wilayah perairan secara bersama agar kapal asing tidak kembali memasuki wilayah tersebut.",
+        "bobot": 0,
+        "pembahasan": "Tindakan ini menunjukkan kepedulian, tetapi berpotensi mendorong masyarakat mengambil peran yang menjadi kewenangan aparat."
+      },
+      {
+        "teks": "Mendokumentasikan aktivitas kapal lalu melaporkannya kepada aparat yang berwenang untuk ditindak sesuai hukum.",
+        "bobot": 5,
+        "pembahasan": "Warga tetap berperan aktif menjaga kedaulatan dengan cara yang bertanggung jawab dan sesuai hukum. Dokumentasi dan laporan menjadi dasar penanganan oleh aparat tanpa menimbulkan risiko konflik atau tindakan di luar kewenangan."
+      },
+      {
+        "teks": "Menyampaikan kejadian tersebut kepada masyarakat agar kesadaran menjaga kekayaan laut Indonesia semakin meningkat.",
+        "bobot": 0,
+        "pembahasan": "Tindakan ini lebih bersifat membangun kesadaran dan belum menangani pelanggaran yang terjadi."
+      },
+      {
+        "teks": "Membentuk kelompok pengawasan masyarakat untuk membantu menjaga sumber daya laut di wilayah perbatasan.",
+        "bobot": 0,
+        "pembahasan": "Tindakan ini merupakan pengawasan jangka panjang dan belum langsung menangani pelanggaran yang sedang terjadi."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
