@@ -483,6 +483,186 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Huruf kapital pada kalimat (5) sudah tepat karena nama hari raya Idulfitri ditulis dengan huruf awal kapital."
       }
     ]
+  },
+  {
+    "soal": "(1) Fenomena kebakaran hutan dan lahan gambut yang berulang setiap musim kemarau di Indonesia bukan semata-mata dipicu oleh anomali iklim global. (2) Praktik pembukaan lahan berskala masif dengan metode tebas-bakar masih menjadi jalan pintas berbiaya rendah bagi sejumlah pihak di sekitar kawasan konsesi. (3) Selain melenyapkan keanekaragaman hayati dan melepaskan emisi karbon masif ke atmosfer, kabut asap lintas batas yang ditimbulkan melumpuhkan denyut perekonomian serta memicu krisis kesehatan respirasi masyarakat. (4) Di lapangan, operasi pemadaman fisik melalui pengeboman air dan rekayasa cuaca kerap menemui jalan buntu saat api telah membakar lapisan dalam kubah gambut yang kering. (5) Lemahnya konsistensi penegakan hukum serta tumpang tindih tata kelola perizinan lahan turut melanggengkan impunitas bagi para perusak lingkungan. (6) Oleh sebab itu, resolusi krisis kebakaran hutan menuntut pergeseran paradigma dari sekadar tanggap darurat yang reaktif menuju pembenahan tata kelola hidrologis lahan gambut dan ketegasan sanksi hukum.\n\nGagasan utama paragraf di atas adalah ...",
+    "opsi": [
+      {
+        "teks": "Kompleksitas pemicu kebakaran hutan yang melibatkan anomali iklim dan praktik pembukaan lahan konsesi.",
+        "bobot": 0,
+        "pembahasan": "Anomali iklim dan pembukaan lahan hanya membahas pemicu pada kalimat (1) dan (2), bukan gagasan pokok seluruh paragraf."
+      },
+      {
+        "teks": "Dampak multidimensi kebakaran hutan dan lahan gambut terhadap stabilitas ekonomi serta kesehatan respirasi publik.",
+        "bobot": 0,
+        "pembahasan": "Dampak ekonomi dan kesehatan hanya merupakan rincian pada kalimat (3)."
+      },
+      {
+        "teks": "Desakan pergeseran paradigma dari tindakan pemadaman reaktif menuju perbaikan tata kelola lahan gambut dan penegakan hukum.",
+        "bobot": 5,
+        "pembahasan": "Paragraf ini berpola induktif: masalah diuraikan terlebih dahulu, lalu inti gagasan dinyatakan pada kalimat (6) yang diawali penanda simpulan \"Oleh sebab itu\". Kalimat tersebut merangkum persoalan teknis dan hukum, lalu menegaskan perlunya pergeseran dari tanggap darurat yang reaktif menuju pembenahan tata kelola hidrologis gambut dan penegakan hukum yang tegas."
+      },
+      {
+        "teks": "Ketidakefektifan strategi penanggulangan tanggap darurat fisik dalam mengatasi pembakaran lapisan kubah gambut.",
+        "bobot": 0,
+        "pembahasan": "Kebuntuan pemadaman fisik hanya merupakan rincian pada kalimat (4)."
+      },
+      {
+        "teks": "Hambatan penanggulangan kebakaran hutan akibat tumpang tindih regulasi perizinan dan kelemahan sanksi hukum.",
+        "bobot": 0,
+        "pembahasan": "Tumpang tindih perizinan dan lemahnya penegakan hukum hanya merupakan rincian pada kalimat (5)."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Laju abrasi di sepanjang garis pesisir utara kian menggerus tambak produktif dan permukiman warga setempat. (2) Hantaman gelombang pasang tanpa penghalang alami mempercepat proses pengikisan daratan di berbagai titik rawan bencana. (3) Program restorasi sabuk hijau mangrove memegang peran krusial sebagai benteng pertahanan ekologis sekaligus peredam energi gelombang laut. (4) Penanaman bibit bakau berakar tunjang memperkokoh ikatan partikel endapan lumpur agar tidak mudah larut terbawa arus pasang surut. (5) Perluasan tutupan vegetasi pantai tersebut secara bertahap memulihkan area pemijahan ikan serta kepiting bakau.\n\nKalimat utama pada paragraf di atas ditandai dengan nomor ...",
+    "opsi": [
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (4) merupakan penjelas yang merinci fungsi perakaran bakau dalam memperkuat endapan lumpur."
+      },
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (1) merupakan pengantar yang memaparkan latar belakang masalah, yaitu ancaman abrasi."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (2) merupakan pengantar yang menjelaskan hantaman gelombang sebagai penyebab pengikisan daratan."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (5) merupakan penjelas mengenai dampak positif berupa pemulihan habitat satwa pesisir."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 5,
+        "pembahasan": "Paragraf berpola ineratif, yaitu gagasan utama berada di tengah. Kalimat (3) menyatakan peran penting restorasi mangrove, menjembatani latar belakang pada kalimat (1) dan (2) dengan rincian pada kalimat (4) dan (5)."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Suplementasi rumput laut merah (Asparagopsis taxiformis) pada pakan sapi terbukti memangkas produksi gas metana enterik hingga delapan puluh persen. (2) Senyawa bromoform di dalam alga ini bekerja aktif menghambat enzim spesifik mikroba rumen yang bertanggung jawab atas pembentukan gas rumah kaca tersebut. (3) Di sisi lain, residu bromoform berpotensi terakumulasi dalam susu dan daging sehingga memicu risiko karsinogenik bagi kesehatan manusia bila dikonsumsi jangka panjang. (4) Pengeringan biomassa alga ini dalam skala industri juga melepaskan emisi senyawa halogen yang dapat merusak lapisan ozon. (5) Formulasi takaran pakan yang ada saat ini belum mampu mempertahankan penurunan emisi gas buang ternak tanpa menyisakan dampak negatif pada rantai konsumsi pangan serta kelestarian atmosfer.\n\nKesimpulan yang paling tepat dari paragraf di atas adalah ...",
+    "opsi": [
+      {
+        "teks": "Efektivitas rumput laut merah dalam menekan emisi metana ternak belum diimbangi oleh jaminan keamanan produk pangan dan kelestarian lingkungan dalam rantai penerapannya.",
+        "bobot": 5,
+        "pembahasan": "Simpulan yang tepat menggabungkan seluruh informasi penting: penurunan emisi metana hingga delapan puluh persen (kalimat 1–2), risiko residu karsinogenik pada pangan (kalimat 3), serta dampak terhadap ozon dan atmosfer (kalimat 4–5)."
+      },
+      {
+        "teks": "Pemanfaatan rumput laut merah sebagai suplemen pakan baru dapat mereduksi gas metana secara maksimal apabila residu bromoform pada daging dan susu berhasil dieliminasi.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini hanya mensyaratkan penghilangan residu pada daging dan susu, tetapi mengabaikan emisi halogen yang dapat merusak lapisan ozon."
+      },
+      {
+        "teks": "Potensi alga merah sebagai solusi iklim sektor peternakan terhambat oleh ketidakmampuan enzim mikroba rumen dalam mengurai senyawa halogen perusak lapisan ozon.",
+        "bobot": 0,
+        "pembahasan": "Teks tidak menyatakan bahwa mikroba rumen bertugas mengurai senyawa halogen. Hubungan sebab-akibat ini keliru."
+      },
+      {
+        "teks": "Ancaman karsinogenik pada produk hewani dan pelepasan senyawa halogen membuktikan bahwa rumput laut merah gagal memangkas emisi gas buang peternakan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini bertentangan dengan teks karena rumput laut merah justru terbukti memangkas emisi metana."
+      },
+      {
+        "teks": "Ketidakberhasilan formulasi takaran pakan aditif disebabkan oleh ketidakstabilan senyawa bromoform dalam mempertahankan fungsi penghambatan gas rumah kaca.",
+        "bobot": 0,
+        "pembahasan": "Teks tidak menyebutkan bahwa bromoform tidak stabil dalam menghambat pembentukan gas rumah kaca."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Penyelidikan forensik digital terhadap insiden kebocoran data perbankan berfokus pada pembuktian apakah rekaman log server tersebut benar-benar <b>autentik</b>. (2) Pemeriksaan dilakukan secara bertahap dengan memetakan struktur <b>hierarkis</b> hak akses pengguna pada sistem komputasi internal. (3) Tim investigator berupaya mengumpulkan bukti <b>konkret</b> perihal celah keamanan yang dieksploitasi oleh peretas. (4) Proses isolasi berkas berbahaya tersebut memerlukan integrasi <b>piranti</b> pemindai yang mampu membaca anomali kode biner secara mendalam. (5) Temuan teknis di lapangan selanjutnya dirangkum ke dalam bentuk <b>sintesis</b> komprehensif untuk menentukan langkah mitigasi berikutnya.\n\nPenggunaan kata bercetak tebal yang salah pada paragraf di atas adalah ...",
+    "opsi": [
+      {
+        "teks": "Autentik (kalimat 1)",
+        "bobot": 0,
+        "pembahasan": "Kata <i>autentik</i> sudah baku menurut KBBI."
+      },
+      {
+        "teks": "Hierarkis (kalimat 2)",
+        "bobot": 0,
+        "pembahasan": "Kata <i>hierarkis</i> sudah baku menurut KBBI."
+      },
+      {
+        "teks": "Konkret (kalimat 3)",
+        "bobot": 0,
+        "pembahasan": "Kata <i>konkret</i> sudah baku menurut KBBI."
+      },
+      {
+        "teks": "Piranti (kalimat 4)",
+        "bobot": 5,
+        "pembahasan": "Kata <i>piranti</i> tidak baku. Menurut KBBI, bentuk bakunya adalah <i>peranti</i> (dengan huruf <i>e</i>, bukan <i>i</i>), yang berarti alat, perkakas, atau perlengkapan, seperti pada istilah peranti lunak."
+      },
+      {
+        "teks": "Sintesis (kalimat 5)",
+        "bobot": 0,
+        "pembahasan": "Kata <i>sintesis</i> sudah baku menurut KBBI."
+      }
+    ]
+  },
+  {
+    "soal": "Manakah kalimat di bawah ini yang tidak efektif?",
+    "opsi": [
+      {
+        "teks": "Pemerintah daerah mengalokasikan dana darurat guna memitigasi dampak banjir bandang di sepanjang daerah aliran sungai.",
+        "bobot": 0,
+        "pembahasan": "Kalimat ini efektif karena memiliki subjek (pemerintah daerah), predikat (mengalokasikan), dan objek (dana darurat) yang jelas."
+      },
+      {
+        "teks": "Tingginya kadar salinitas air laut memengaruhi daya tahan material beton pada pilar jembatan antarpulau.",
+        "bobot": 0,
+        "pembahasan": "Kalimat ini efektif karena subjek (tingginya kadar salinitas air laut), predikat (memengaruhi), dan objeknya jelas."
+      },
+      {
+        "teks": "Setelah mengkaji dokumen kelayakan lingkungan secara menyeluruh, dinas terkait menerbitkan izin operasional fasilitas pengolahan limbah.",
+        "bobot": 0,
+        "pembahasan": "Kalimat ini efektif karena memiliki keterangan waktu yang diikuti subjek (dinas terkait), predikat (menerbitkan), dan objek yang jelas."
+      },
+      {
+        "teks": "Dalam kurun waktu lima tahun terakhir, tingkat literasi digital generasi muda perkotaan menunjukkan kenaikan yang konsisten.",
+        "bobot": 0,
+        "pembahasan": "Kalimat ini efektif karena memiliki keterangan, subjek (tingkat literasi digital generasi muda perkotaan), predikat (menunjukkan), dan objek yang jelas."
+      },
+      {
+        "teks": "Berdasarkan laporan investigasi komite keselamatan transportasi menunjukkan bahwa kerusakan sistem hidraulis memicu insiden anjloknya kereta cepat.",
+        "bobot": 5,
+        "pembahasan": "Kalimat ini tidak efektif karena kehilangan subjek. Frasa yang diawali <i>berdasarkan</i> berfungsi sebagai keterangan dan langsung diikuti predikat <i>menunjukkan</i>. Agar efektif, kata <i>berdasarkan</i> dihilangkan sehingga <i>laporan investigasi komite keselamatan transportasi</i> menjadi subjek."
+      }
+    ]
+  },
+  {
+    "soal": "(1) Penerapan sistem transmisi listrik pintar di kawasan industri terbukti meminimalkan risiko lonjakan daya secara signifikan. (2) Sensor berbasis komputasi awan memantau beban jaringan, fluktuasi voltase, dan distribusi energi secara seketika. (3) Operator pusat kendali menyatakan, bahwa integrasi pembangkit energi terbarukan kini berjalan jauh lebih stabil tanpa gangguan teknis. (4) Kendati kapasitas beban puncak mengalami kenaikan drastis, keandalan pasokan listrik cadangan tetap terjaga dengan baik. (5) Oleh sebab itu, modernisasi gardu induk digital akan terus diperluas ke berbagai wilayah penyangga.\n\nKesalahan penggunaan tanda baca pada paragraf di atas terdapat pada kalimat bernomor ...",
+    "opsi": [
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Tanda baca pada kalimat (1) sudah tepat karena hanya memerlukan titik di akhir kalimat."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Tanda koma pada kalimat (2) sudah tepat karena memisahkan unsur-unsur dalam perincian."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 5,
+        "pembahasan": "Tanda koma sebelum konjungsi <i>bahwa</i> tidak tepat. Menurut EYD V, anak kalimat pengganti objek yang diawali <i>bahwa</i> tidak dipisahkan dengan koma dari induk kalimatnya."
+      },
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Tanda koma pada kalimat (4) sudah tepat karena memisahkan anak kalimat yang mendahului induk kalimat."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Tanda koma pada kalimat (5) sudah tepat karena mengikuti ungkapan penghubung antarkalimat <i>oleh sebab itu</i>."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
