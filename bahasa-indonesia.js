@@ -663,6 +663,186 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Tanda koma pada kalimat (5) sudah tepat karena mengikuti ungkapan penghubung antarkalimat <i>oleh sebab itu</i>."
       }
     ]
+  },
+  {
+    "soal": "Perhatikan kalimat berikut ini!\n\nUntuk memulihkan ekosistem, balai taman nasional menutup semua jalur pendakian gunung Rinjani pada Januari s.d. Maret sehingga ratusan pemandu se-Lombok beralih sementara ke usaha nonwisata.\n\nKesalahan ejaan dalam kalimat tersebut terdapat pada ...",
+    "opsi": [
+      {
+        "teks": "Penggunaan tanda koma (,) setelah ekosistem.",
+        "bobot": 0,
+        "pembahasan": "Tanda koma setelah ekosistem sudah benar karena keterangan tujuan mendahului induk kalimat."
+      },
+      {
+        "teks": "Penulisan singkatan s.d. di antara nama bulan.",
+        "bobot": 0,
+        "pembahasan": "Singkatan s.d. (sampai dengan) sudah benar karena ditulis dengan dua tanda titik."
+      },
+      {
+        "teks": "Penulisan bentuk se-Lombok.",
+        "bobot": 0,
+        "pembahasan": "Penulisan se-Lombok sudah benar karena bentuk se- yang diikuti kata berhuruf awal kapital dirangkaikan dengan tanda hubung."
+      },
+      {
+        "teks": "Penulisan huruf awal gunung Rinjani.",
+        "bobot": 5,
+        "pembahasan": "Unsur nama geografi yang diikuti nama diri ditulis dengan huruf awal kapital. Karena diikuti nama diri Rinjani, kata gunung merupakan bagian dari nama sehingga penulisan yang benar adalah Gunung Rinjani."
+      },
+      {
+        "teks": "Penulisan kata nonwisata.",
+        "bobot": 0,
+        "pembahasan": "Penulisan nonwisata sudah benar karena bentuk terikat non- ditulis serangkai dengan kata dasar yang mengikutinya."
+      }
+    ]
+  },
+  {
+    "soal": "Bacalah teks berikut ini!\n\nPemerintah menunda pertemuan puncak itu karena khawatir terhadap eskalasi konflik di kawasan.\n\nMakna kata eskalasi pada kalimat tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Perluasan ke wilayah lain.",
+        "bobot": 0,
+        "pembahasan": "Perluasan ke wilayah lain merupakan makna kata ekspansi, bukan eskalasi."
+      },
+      {
+        "teks": "Pertambahan atau peningkatan.",
+        "bobot": 5,
+        "pembahasan": "Kata eskalasi berarti kenaikan atau pertambahan, misalnya dalam jumlah, volume, atau tingkat. Dalam kalimat itu, yang dikhawatirkan adalah konflik yang makin meningkat sehingga pertemuan puncak ditunda."
+      },
+      {
+        "teks": "Penyelesaian secara bertahap.",
+        "bobot": 0,
+        "pembahasan": "Penyelesaian secara bertahap justru berlawanan dengan makna eskalasi."
+      },
+      {
+        "teks": "Puncak dari ketegangan.",
+        "bobot": 0,
+        "pembahasan": "Puncak ketegangan disebut klimaks, sedangkan eskalasi merupakan proses naiknya, bukan titik tertingginya."
+      },
+      {
+        "teks": "Perpanjangan masa berlaku.",
+        "bobot": 0,
+        "pembahasan": "Perpanjangan masa berlaku tidak berkaitan dengan konflik yang dibicarakan dalam kalimat."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan paragraf berikut ini!\n\nLampu jalan bertenaga surya di jalur pedesaan akan menyala sepanjang malam ... panelnya menerima cukup sinar matahari pada siang hari. ..., lampu itu meredup sebelum tengah malam ketika panelnya tertutup debu atau dedaunan. ..., panel perlu dibersihkan secara berkala.\n\nKata hubung yang tepat untuk melengkapi bagian rumpang pada paragraf tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "jika, akibatnya, jadi",
+        "bobot": 0,
+        "pembahasan": "Kata akibatnya tidak tepat karena lampu yang meredup bukan akibat dari kalimat pertama."
+      },
+      {
+        "teks": "meskipun, sebaliknya, jadi",
+        "bobot": 0,
+        "pembahasan": "Kata meskipun mengubah syarat menjadi perlawanan sehingga kalimat pertama tidak logis."
+      },
+      {
+        "teks": "jika, sebaliknya, padahal",
+        "bobot": 0,
+        "pembahasan": "Kata padahal menyatakan pertentangan, sedangkan kalimat ketiga berisi simpulan."
+      },
+      {
+        "teks": "karena, selanjutnya, namun",
+        "bobot": 0,
+        "pembahasan": "Kata selanjutnya menyatakan urutan, padahal kalimat kedua tidak melanjutkan kalimat pertama. Kata karena dan namun juga tidak menghasilkan hubungan antarkalimat yang tepat."
+      },
+      {
+        "teks": "jika, sebaliknya, jadi",
+        "bobot": 5,
+        "pembahasan": "Rumpang pertama menyatakan syarat agar lampu menyala sepanjang malam sehingga diisi jika. Kalimat kedua berisi keadaan yang berlawanan dengan kalimat pertama, yaitu lampu meredup ketika panel tertutup, sehingga diawali sebaliknya. Kalimat ketiga merupakan simpulan dari dua kalimat sebelumnya sehingga diawali jadi."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan paragraf berikut ini!\n\n(1) Perahu pustaka singgah di kampung-kampung tepi sungai setiap akhir pekan. (2) Anak-anak sudah menunggu di dermaga sejak pagi dengan membawa buku yang mereka pinjam pada pekan sebelumnya. (3) Seorang relawan mencatat pengembalian buku, sedangkan relawan lain membacakan cerita di geladak. (4) Buku bergambar tentang hewan dan cerita rakyat paling sering dipinjam. (5) Sebelum berangkat, relawan menitipkan buku baru kepada ketua kampung yang masih terbungkus plastik.\n\nKalimat tidak efektif dalam paragraf tersebut terdapat pada kalimat nomor ...",
+    "opsi": [
+      {
+        "teks": "(1)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (1) sudah efektif karena subjek, predikat, dan keterangannya jelas."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (2) memang panjang, tetapi subjek, predikat, dan keterangannya jelas."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (3) sudah efektif karena kata sedangkan dipakai dengan tepat untuk membandingkan dua kegiatan."
+      },
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (4) sudah efektif, dengan dua jenis buku sebagai subjek dan paling sering dipinjam sebagai predikat."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 5,
+        "pembahasan": "Kalimat (5) tidak efektif karena tidak logis. Keterangan yang masih terbungkus plastik diletakkan setelah ketua kampung sehingga seolah-olah ketua kampunglah yang terbungkus plastik. Keterangan itu harus didekatkan dengan kata yang diterangkannya. Perbaikannya: \"Sebelum berangkat, relawan menitipkan buku baru yang masih terbungkus plastik kepada ketua kampung.\""
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan paragraf berikut ini!\n\n(1) Ketepatan prakiraan cuaca bergantung pada rapatnya jaringan pengamatan di darat, di laut, dan di udara. (2) Stasiun di darat mencatat suhu, tekanan, dan kelembapan udara setiap jam. (3) Pelampung di laut mengirimkan data suhu permukaan air yang memengaruhi pembentukan awan hujan. (4) Balon cuaca yang dilepas dua kali sehari mengukur keadaan udara sampai ketinggian puluhan kilometer. (5) Bahkan, pesawat komersial kini ikut melaporkan arah dan kecepatan angin di sepanjang rute penerbangannya.\n\nKalimat utama pada paragraf tersebut adalah kalimat nomor ...",
+    "opsi": [
+      {
+        "teks": "(1)",
+        "bobot": 5,
+        "pembahasan": "Kalimat (1) merupakan kalimat utama karena memuat gagasan yang paling umum: ketepatan prakiraan cuaca bergantung pada jaringan pengamatan di darat, di laut, dan di udara. Kalimat (2) memerinci pengamatan di darat, kalimat (3) pengamatan di laut, sedangkan kalimat (4) dan (5) pengamatan di udara."
+      },
+      {
+        "teks": "(4)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (4) merupakan kalimat penjelas yang memerinci pengamatan di udara."
+      },
+      {
+        "teks": "(2)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (2) merupakan kalimat penjelas yang memerinci pengamatan di darat."
+      },
+      {
+        "teks": "(5)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (5) diawali kata bahkan sehingga terasa seperti penegasan, tetapi isinya hanya menambah contoh pengamatan di udara dan tidak merangkum kalimat lain."
+      },
+      {
+        "teks": "(3)",
+        "bobot": 0,
+        "pembahasan": "Kalimat (3) merupakan kalimat penjelas yang memerinci pengamatan di laut."
+      }
+    ]
+  },
+  {
+    "soal": "Bacalah paragraf berikut ini!\n\nSejumlah pemerintah daerah membangun ulang pasar tradisional menjadi gedung bertingkat agar pembeli kembali datang. Pada bulan-bulan pertama pengunjung memang ramai. Namun, pendataan menunjukkan bahwa sebagian besar pengunjung hanya melihat-lihat, lalu berbelanja pada pedagang yang berjualan di tepi jalan. Para pembeli menyebut lantai atas yang sulit dijangkau dan tempat parkir yang jauh sebagai alasan mereka enggan masuk. Pasar yang hanya memperbaiki saluran air, penerangan, dan lorong di lantai dasar justru mencatat kenaikan jumlah pembeli tetap. Sementara itu, sewa kios di gedung baru yang lebih mahal mendorong pedagang kecil pindah ke tepi jalan. Kios kosong di lantai atas pada akhirnya makin mengurangi minat pembeli untuk naik.\n\nSimpulan paragraf tersebut adalah ...",
+    "opsi": [
+      {
+        "teks": "Pembangunan gedung baru dapat menarik pengunjung pasar, sedangkan perbaikan sarana di setiap lantai menjadi faktor utama untuk meningkatkan jumlah pembeli tetap.",
+        "bobot": 0,
+        "pembahasan": "Bacaan justru menunjukkan kenaikan pembeli tetap pada pasar yang hanya memperbaiki sarana di lantai dasar, bukan di setiap lantai."
+      },
+      {
+        "teks": "Perbedaan harga barang di dalam kios dan di tepi jalan memengaruhi minat pembeli, sehingga pengendalian sewa kios perlu menjadi prioritas pengelola.",
+        "bobot": 0,
+        "pembahasan": "Bacaan tidak menyebut perbedaan harga barang di dalam kios dan di tepi jalan sebagai penyebab."
+      },
+      {
+        "teks": "Pembangunan gedung baru saja belum cukup memulihkan pasar tradisional karena kemudahan akses belanja dan keterjangkauan sewa kios turut menentukan keberlangsungan kegiatan perdagangan.",
+        "bobot": 5,
+        "pembahasan": "Perbandingan pasar menunjukkan bahwa pembangunan gedung baru belum tentu memulihkan kegiatan perdagangan. Akses belanja yang mudah dan sewa kios yang terjangkau sama-sama berperan dalam menjaga keberadaan pedagang dan minat pembeli."
+      },
+      {
+        "teks": "Perbaikan fasilitas di lantai dasar lebih efektif daripada pembangunan gedung bertingkat karena pembeli mengutamakan kenyamanan berbelanja daripada keberagaman jenis barang yang tersedia.",
+        "bobot": 0,
+        "pembahasan": "Bacaan tidak membandingkan kenyamanan berbelanja dengan keberagaman jenis barang."
+      },
+      {
+        "teks": "Penataan pasar perlu mengutamakan kemudahan akses pembeli ke seluruh lantai, sedangkan penyesuaian biaya sewa kios merupakan urusan tersendiri bagi para pedagang.",
+        "bobot": 0,
+        "pembahasan": "Sewa kios tidak dapat dianggap urusan tersendiri karena sewa yang mahal turut mendorong pedagang pindah dan mengurangi minat pembeli."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
