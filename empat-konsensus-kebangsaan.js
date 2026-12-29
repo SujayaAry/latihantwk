@@ -843,6 +843,246 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Perjuangan Ki Hadjar Dewantara melalui Taman Siswa menunjukkan pentingnya membuka kesempatan pendidikan bagi rakyat. Semangat tersebut sejalan dengan Pasal 31 ayat (1) UUD 1945 yang menyatakan bahwa setiap warga negara berhak mendapat pendidikan. Titik temu keduanya adalah pendidikan sebagai hak yang memungkinkan masyarakat mengembangkan kemampuan dan berperan dalam kemajuan bangsa. Pilihan ini paling tepat karena mencakup keterbukaan kesempatan bagi seluruh warga sekaligus manfaat pendidikan bagi individu dan kehidupan berbangsa. Dengan demikian, pendidikan memiliki makna mendasar sebagai sarana pengembangan diri yang terbuka bagi setiap warga untuk mendukung kemajuan bangsa."
       }
     ]
+  },
+  {
+    "soal": "Pemerintah daerah membuka forum warga sebelum menentukan lokasi fasilitas publik. Namun, keputusan tetap mengikuti rencana awal tanpa mempertimbangkan masukan warga. Sikap tersebut bertentangan dengan sila keempat karena ...",
+    "opsi": [
+      {
+        "teks": "Membuka aspirasi tanpa menjadikannya pertimbangan keputusan.",
+        "bobot": 5,
+        "pembahasan": "Sila keempat menekankan bahwa musyawarah tidak cukup hanya dengan membuka forum. Aspirasi harus benar-benar dipertimbangkan dalam pengambilan keputusan. Karena keputusan tetap mengikuti rencana awal tanpa mempertimbangkan masukan, forum tersebut hanya menjadi formalitas."
+      },
+      {
+        "teks": "Menetapkan keputusan setelah warga menyampaikan pendapat.",
+        "bobot": 0,
+        "pembahasan": "Memberi kesempatan warga menyampaikan pendapat justru bagian dari musyawarah. Pilihan ini tidak menjelaskan letak pelanggarannya, yaitu pendapat warga yang diabaikan."
+      },
+      {
+        "teks": "Menggunakan kewenangan meski terdapat perbedaan pandangan.",
+        "bobot": 0,
+        "pembahasan": "Pemerintah tetap berwenang menetapkan keputusan. Perbedaan pandangan tidak berarti sila keempat dilanggar selama berbagai pendapat sudah dipertimbangkan secara adil."
+      },
+      {
+        "teks": "Mengutamakan efektivitas dibanding menyatukan pendapat.",
+        "bobot": 0,
+        "pembahasan": "Efektivitas dapat menjadi salah satu pertimbangan kebijakan. Masalahnya bukan keinginan bertindak efektif, melainkan masukan warga yang tidak dipertimbangkan."
+      },
+      {
+        "teks": "Memakai rencana pemerintah tanpa menyerahkan keputusan kepada warga.",
+        "bobot": 0,
+        "pembahasan": "Sila keempat tidak mengharuskan keputusan diserahkan sepenuhnya kepada warga. Musyawarah dapat berakhir pada keputusan pemerintah asalkan aspirasi dipertimbangkan."
+      }
+    ]
+  },
+  {
+    "soal": "Warga ingin merayakan hari jadi kampung secara terpisah menurut asal daerah. Ketua RW mengajak mereka menyiapkan satu acara bersama yang tetap menampilkan tradisi masing-masing. Nilai Pancasila yang paling jelas tercermin adalah ...",
+    "opsi": [
+      {
+        "teks": "Memperlakukan warga secara manusiawi dengan menghormati martabat setiap orang.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan sila kedua, tetapi belum menjelaskan tindakan mempertemukan kelompok-kelompok warga dalam kegiatan bersama."
+      },
+      {
+        "teks": "Menentukan keputusan melalui musyawarah dengan mendengarkan pendapat setiap kelompok.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan sila keempat, tetapi soal tidak menyebutkan pembahasan pendapat atau pengambilan keputusan melalui musyawarah. Mengajak warga menyiapkan acara bersama tidak otomatis menunjukkan proses musyawarah."
+      },
+      {
+        "teks": "Memberikan kebebasan kepada warga untuk beribadah sesuai keyakinan masing-masing.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan sila pertama, sedangkan soal tidak membahas ibadah atau kebebasan beragama."
+      },
+      {
+        "teks": "Membagi tugas dan biaya kegiatan secara adil kepada setiap kelompok.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini berkaitan dengan sila kelima, tetapi pembagian tugas dan biaya tidak dijelaskan dalam soal."
+      },
+      {
+        "teks": "Membangun kebersamaan antarwarga dengan tetap menghargai perbedaan budaya mereka.",
+        "bobot": 5,
+        "pembahasan": "Sila ketiga, Persatuan Indonesia, mengajarkan kebersamaan di tengah keberagaman. Ketua RW mengajak warga menyiapkan satu acara bersama dan tetap memberi ruang bagi tradisi masing-masing. Keduanya menunjukkan persatuan yang menghargai keberagaman."
+      }
+    ]
+  },
+  {
+    "soal": "Sebuah instansi menggunakan AI untuk menentukan prioritas pengaduan masyarakat. Sistem beberapa kali menempatkan laporan mendesak pada urutan rendah karena informasi yang ditulis warga sangat singkat. Dalam kondisi tersebut, penggunaan AI yang paling sesuai dengan nilai kemanusiaan Pancasila ditunjukkan dengan ...",
+    "opsi": [
+      {
+        "teks": "Menjelaskan kepada masyarakat bahwa AI digunakan untuk membantu mempercepat proses pelayanan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan transparansi, tetapi belum mengatasi risiko kesalahan dalam menentukan prioritas."
+      },
+      {
+        "teks": "Memperbarui sistem menggunakan data pengaduan sebelumnya agar hasil penilaian lebih konsisten.",
+        "bobot": 0,
+        "pembahasan": "Pembaruan sistem dapat meningkatkan konsistensi, tetapi data sebelumnya belum tentu mampu menggambarkan konteks setiap pengaduan."
+      },
+      {
+        "teks": "Memeriksa kembali kondisi warga sebelum menjadikan rekomendasi AI sebagai dasar keputusan akhir.",
+        "bobot": 5,
+        "pembahasan": "Nilai Kemanusiaan yang Adil dan Beradab menempatkan manusia sebagai pertimbangan utama. Pedoman etika kecerdasan artifisial pemerintah juga menempatkan AI sebagai pendukung aktivitas manusia, bukan penentu keputusan yang menyangkut kemanusiaan. Dengan memeriksa kondisi warga, keterbatasan sistem tidak langsung merugikan mereka."
+      },
+      {
+        "teks": "Menggunakan AI pada pengaduan yang memiliki informasi lengkap agar hasil penilaian lebih akurat.",
+        "bobot": 0,
+        "pembahasan": "Pembatasan ini mengurangi risiko kesalahan, tetapi belum menyelesaikan persoalan ketika laporan penting memiliki informasi terbatas."
+      },
+      {
+        "teks": "Memberikan kesempatan kepada warga untuk melengkapi laporan ketika hasil penilaian sistem kurang sesuai.",
+        "bobot": 0,
+        "pembahasan": "Ini langkah yang baik, tetapi koreksi baru dilakukan setelah sistem menghasilkan penilaian yang kurang sesuai."
+      }
+    ]
+  },
+  {
+    "soal": "Mahkamah Konstitusi membatalkan suatu pasal karena bertentangan dengan UUD 1945. Masyarakat meminta lembaga tersebut sekaligus menetapkan undang-undang penggantinya. Tindak lanjut melalui perubahan undang-undang yang sesuai kewenangan adalah ...",
+    "opsi": [
+      {
+        "teks": "Mahkamah Konstitusi menetapkan undang-undang pengganti setelah memperoleh persetujuan dari Presiden.",
+        "bobot": 0,
+        "pembahasan": "Persetujuan Presiden tidak memberi Mahkamah Konstitusi kewenangan untuk menetapkan undang-undang pengganti."
+      },
+      {
+        "teks": "Dewan Perwakilan Rakyat membahas perubahan undang-undang bersama Presiden sesuai putusan.",
+        "bobot": 5,
+        "pembahasan": "Berdasarkan Pasal 24C ayat (1) UUD 1945, Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Sementara itu, Pasal 20 ayat (1) dan (2) mengatur bahwa DPR memegang kekuasaan membentuk undang-undang dengan pembahasan bersama Presiden. Jadi, perubahan undang-undang dilakukan melalui proses legislasi tersebut. Putusan Mahkamah Konstitusi tetap mengikat; pembahasan perubahan bukan proses meminta persetujuan atas putusan itu."
+      },
+      {
+        "teks": "Presiden mengubah pasal yang dibatalkan melalui peraturan pemerintah sebagai pelaksanaan putusan.",
+        "bobot": 0,
+        "pembahasan": "Peraturan pemerintah berfungsi menjalankan undang-undang sehingga tidak dapat digunakan untuk mengubah pasalnya."
+      },
+      {
+        "teks": "Mahkamah Agung menyusun pasal pengganti sebagai pedoman pelaksanaan putusan Mahkamah Konstitusi.",
+        "bobot": 0,
+        "pembahasan": "Mahkamah Agung tidak berwenang membentuk pasal undang-undang pengganti. Kewenangan ujinya menyangkut peraturan di bawah undang-undang terhadap undang-undang."
+      },
+      {
+        "teks": "Majelis Permusyawaratan Rakyat menetapkan perubahan undang-undang melalui pembahasan dalam sidang paripurna.",
+        "bobot": 0,
+        "pembahasan": "Majelis Permusyawaratan Rakyat berwenang mengubah dan menetapkan UUD, bukan perubahan undang-undang biasa."
+      }
+    ]
+  },
+  {
+    "soal": "Perhatikan tindakan berikut!\n1) Memberikan jaminan sosial kepada warga yang membutuhkan.\n2) Memberikan perlindungan kepada warga dari ancaman ketakutan.\n3) Membantu seseorang keluar dari situasi yang langsung membahayakan nyawanya.\n4) Menyediakan pelayanan kesehatan yang layak bagi masyarakat.\n5) Menyelamatkan korban bencana yang terjebak agar dapat bertahan hidup.\n6) Mengevakuasi warga dari kebocoran gas yang mengancam nyawa.\n\nPasal 28A UUD NRI Tahun 1945 memuat salah satu jaminan HAM yang berkaitan dengan keberlangsungan hidup manusia. Tindakan yang paling langsung mencerminkan jaminan tersebut ditunjukkan oleh nomor ...",
+    "opsi": [
+      {
+        "teks": "1, 3, dan 4.",
+        "bobot": 0,
+        "pembahasan": "Tindakan 3 tepat, tetapi tindakan 1 berkaitan dengan jaminan sosial (Pasal 28H ayat (3)) dan tindakan 4 dengan pelayanan kesehatan (Pasal 28H ayat (1))."
+      },
+      {
+        "teks": "2, 4, dan 6.",
+        "bobot": 0,
+        "pembahasan": "Tindakan 6 tepat, tetapi tindakan 2 berkaitan dengan hak atas rasa aman (Pasal 28G ayat (1)) dan tindakan 4 dengan pelayanan kesehatan (Pasal 28H ayat (1))."
+      },
+      {
+        "teks": "1, 2, dan 5.",
+        "bobot": 0,
+        "pembahasan": "Tindakan 5 tepat, tetapi tindakan 1 berkaitan dengan jaminan sosial (Pasal 28H ayat (3)) dan tindakan 2 dengan hak atas rasa aman (Pasal 28G ayat (1))."
+      },
+      {
+        "teks": "3, 5, dan 6.",
+        "bobot": 5,
+        "pembahasan": "Pasal 28A menegaskan hak untuk hidup serta mempertahankan hidup dan kehidupan. Tindakan 3, 5, dan 6 paling langsung melindungi seseorang dari ancaman nyata terhadap nyawanya, yaitu menyelamatkan orang dalam bahaya, menolong korban bencana yang terjebak, dan mengevakuasi warga dari kebocoran gas."
+      },
+      {
+        "teks": "2, 3, dan 4.",
+        "bobot": 0,
+        "pembahasan": "Tindakan 3 tepat, tetapi tindakan 2 berkaitan dengan hak atas rasa aman (Pasal 28G ayat (1)) dan tindakan 4 dengan pelayanan kesehatan (Pasal 28H ayat (1))."
+      }
+    ]
+  },
+  {
+    "soal": "Sebuah undang-undang memerlukan aturan teknis untuk pelaksanaannya. DPR mengusulkan agar rancangan Peraturan Pemerintah disetujui bersama sebelum ditetapkan. Berdasarkan Pasal 5 ayat (2) UUD NRI Tahun 1945, tindakan yang tepat adalah ...",
+    "opsi": [
+      {
+        "teks": "DPR menyusun Peraturan Pemerintah kemudian menyerahkannya kepada Presiden.",
+        "bobot": 0,
+        "pembahasan": "DPR bukan lembaga yang menyusun Peraturan Pemerintah lalu menyerahkannya kepada Presiden untuk ditetapkan."
+      },
+      {
+        "teks": "Presiden menetapkan Peraturan Pemerintah dengan mengacu pada undang-undang yang berlaku.",
+        "bobot": 5,
+        "pembahasan": "Pasal 5 ayat (2) UUD NRI Tahun 1945 menegaskan bahwa Presiden menetapkan Peraturan Pemerintah untuk menjalankan undang-undang sebagaimana mestinya. Peraturan Pemerintah merupakan aturan pelaksana, dan persetujuan DPR bukan syarat penetapannya."
+      },
+      {
+        "teks": "Presiden dan DPR menyetujui Peraturan Pemerintah sebelum diberlakukan.",
+        "bobot": 0,
+        "pembahasan": "Peraturan Pemerintah tidak dibentuk melalui persetujuan bersama Presiden dan DPR. Persetujuan bersama berlaku pada pembentukan undang-undang."
+      },
+      {
+        "teks": "Presiden menetapkan Peraturan Pemerintah setelah memperoleh persetujuan DPR.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini keliru karena menjadikan persetujuan DPR sebagai syarat, padahal UUD memberikan kewenangan tersebut langsung kepada Presiden."
+      },
+      {
+        "teks": "DPR menetapkan materi pelaksanaan kemudian Presiden menyempurnakan aturannya.",
+        "bobot": 0,
+        "pembahasan": "DPR tidak menetapkan materi pelaksanaan undang-undang untuk kemudian disempurnakan Presiden."
+      }
+    ]
+  },
+  {
+    "soal": "Dua kelompok pemuda dari lingkungan berbeda terlibat tawuran setelah saling membalas provokasi di media sosial. Setelah situasi mereda, berbagai upaya dilakukan untuk mencegah konflik serupa terulang. Tindakan berikut mencerminkan Bhinneka Tunggal Ika sekaligus sila ke-3 Pancasila, kecuali ...",
+    "opsi": [
+      {
+        "teks": "Mempertemukan para pemuda untuk menyelesaikan persoalan melalui dialog bersama.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini mencerminkan penyelesaian konflik melalui dialog bersama sehingga bukan jawaban pengecualian."
+      },
+      {
+        "teks": "Mengadakan kegiatan lintas lingkungan untuk membangun kembali hubungan antarpemuda.",
+        "bobot": 0,
+        "pembahasan": "Kegiatan lintas lingkungan membangun kembali hubungan antarpemuda sehingga sesuai dengan persatuan."
+      },
+      {
+        "teks": "Mengembangkan kegiatan sesuai karakter tiap lingkungan agar hubungan tetap terkendali.",
+        "bobot": 5,
+        "pembahasan": "Inilah pengecualiannya. Kegiatan sesuai karakter tiap lingkungan terdengar positif, tetapi masih memisahkan kegiatan berdasarkan lingkungan dan belum membangun kembali kebersamaan lintas kelompok setelah konflik."
+      },
+      {
+        "teks": "Membuat kesepakatan bersama untuk mencegah provokasi yang dapat memicu permusuhan.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menunjukkan komitmen bersama untuk mencegah provokasi sehingga sesuai dengan persatuan."
+      },
+      {
+        "teks": "Membangun komunikasi antarpemuda agar perbedaan tidak kembali berkembang menjadi konflik.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini memperkuat komunikasi agar perbedaan tidak kembali menjadi konflik sehingga sesuai dengan persatuan."
+      }
+    ]
+  },
+  {
+    "soal": "Warga lokal dan relawan dari berbagai daerah bekerja sama menangani kebakaran hutan. Perbedaan kebiasaan dan cara kerja sempat menimbulkan ketidaksepahaman, tetapi mereka tetap menyesuaikan peran untuk menyelesaikan tugas bersama. Makna Bhinneka Tunggal Ika yang paling tercermin adalah ...",
+    "opsi": [
+      {
+        "teks": "Perbedaan latar belakang dapat diterima selama setiap pihak tetap menjalankan tanggung jawabnya.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini menekankan penerimaan perbedaan dan tanggung jawab masing-masing, tetapi belum menunjukkan bagaimana perbedaan dipadukan dalam kebersamaan."
+      },
+      {
+        "teks": "Perbedaan cara kerja perlu diselaraskan agar koordinasi berlangsung lebih efektif.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih berfokus pada penyelarasan cara kerja agar koordinasi efektif."
+      },
+      {
+        "teks": "Perbedaan kemampuan dapat dimanfaatkan melalui pembagian peran yang sesuai.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini hanya menekankan pembagian peran berdasarkan kemampuan."
+      },
+      {
+        "teks": "Perbedaan yang ada dapat saling melengkapi ketika diarahkan pada tujuan bersama.",
+        "bobot": 5,
+        "pembahasan": "Bhinneka Tunggal Ika berarti keberagaman tidak menghalangi persatuan. Perbedaan tidak hanya diterima, tetapi juga saling melengkapi ketika diarahkan pada tujuan bersama, tanpa harus dihilangkan."
+      },
+      {
+        "teks": "Perbedaan peran dapat dikelola agar kerja sama tetap berjalan secara tertib.",
+        "bobot": 0,
+        "pembahasan": "Pilihan ini lebih menitikberatkan pengelolaan kerja sama agar tetap tertib."
+      }
+    ]
   }
 ];
   baru.forEach(function (q) { g.soal.push(q); });
