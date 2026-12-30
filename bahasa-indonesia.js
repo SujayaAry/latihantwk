@@ -1,4 +1,4 @@
-// Bank soal TWK: Bahasa Indonesia (sumber: Try Out SKD CASN 2027 Part 7)
+// Bank soal TWK: Bahasa Indonesia (sumber: JLC - Latihan Soal SKD CPNS Kedinasan 2026)
 // Bisa dimuat bersama file lain: soal ditambahkan ke kelompok 'bahasa-indonesia'.
 window.BANK_SOAL = window.BANK_SOAL || {};
 (function () {
@@ -8,27 +8,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     "soal": "Guru yang berkompeten dan fasilitas yang memadai sangat penting untuk menciptakan lingkungan belajar yang kondusif, sehingga siswa dapat mencapai potensi maksimal mereka dan siap menghadapi tantangan masa depan.\n\nKalimat tersebut akan menjadi lebih baik bila diperbaiki dengan cara ...",
     "opsi": [
       {
-        "teks": "Menghilangkan tanda koma (,) sebelum kata sehingga.",
+        "teks": "Menghilangkan tanda koma (,) sebelum kata <i>sehingga</i>",
         "bobot": 5,
-        "pembahasan": "Menurut kaidah bahasa Indonesia, konjungsi sehingga di tengah kalimat tidak didahului tanda koma. Oleh karena itu, kalimat tersebut menjadi lebih tepat dengan menghilangkan tanda koma sebelum kata sehingga."
+        "pembahasan": "Penulisan konjungsi sehingga tidak menggunakan tanda koma dalam aturan penulisan bahasa Indonesia. Oleh karena itu, kalimat akan jadi lebih benar dengan menghilangkan tanda koma sebelum kata sehingga."
       },
       {
-        "teks": "Mengganti kata sangat dengan amat.",
+        "teks": "Mengganti kata <i>sangat</i> dengan <i>amat</i>",
         "bobot": 0,
         "pembahasan": "Sangat dan amat bersinonim dan keduanya baku, sehingga penggantian ini tidak memperbaiki kesalahan kalimat."
       },
       {
-        "teks": "Menambahkan kata adalah sebelum kata penting.",
+        "teks": "Menambahkan kata <i>adalah</i> sebelum kata <i>penting</i>",
         "bobot": 0,
         "pembahasan": "Kata penting sudah berfungsi sebagai predikat sehingga kata adalah tidak diperlukan. Penambahan itu justru membuat kalimat bertele-tele."
       },
       {
-        "teks": "Menghilangkan kata kondusif.",
+        "teks": "Menghilangkan kata <i>kondusif</i>",
         "bobot": 0,
         "pembahasan": "Kata kondusif sudah tepat dan melengkapi makna lingkungan belajar, sehingga menghilangkannya tidak memperbaiki kesalahan kalimat."
       },
       {
-        "teks": "Mengganti kata mencapai dengan meraih.",
+        "teks": "Mengganti kata <i>mencapai</i> dengan <i>meraih</i>",
         "bobot": 0,
         "pembahasan": "Mencapai dan meraih bermakna sama, sehingga penggantian ini tidak memperbaiki kesalahan penulisan pada kalimat."
       }
@@ -75,7 +75,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Ketimpangan akses teknologi dalam sistem pendidikan Indonesia.",
         "bobot": 5,
-        "pembahasan": "Gagasan utama pada paragraf di atas terletak pada kalimat “Namun, tantangan muncul karena tidak semua daerah memiliki infrastruktur yang mendukung akses internet dan perangkat teknologi.” Dengan kata lain, paragraf ini membahas ketimpangan akses teknologi dalam pendidikan di Indonesia."
+        "pembahasan": "Gagasan utama pada paragraf di atas terletak pada kalimat “Namun, tantangan muncul karena tidak semua daerah memiliki infrastruktur yang mendukung akses internet dan perangkat teknologi.” Dengan kata lain, paragraf ini sedang membahas tentang ketimpangan akses teknologi dalam pendidikan di Indonesia."
       },
       {
         "teks": "Perbedaan fasilitas pendidikan antara daerah perkotaan dan pedesaan.",
@@ -115,7 +115,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Praktik penimbunan minyak tanah oleh oknum.",
         "bobot": 5,
-        "pembahasan": "Paragraf di atas membahas praktik penimbunan minyak tanah yang dilakukan oleh para oknum yang tidak bertanggung jawab. Hal ini dinyatakan pada kalimat “Namun, yang paling memprihatinkan adalah adanya praktik penimbunan oleh oknum-oknum yang tidak bertanggung jawab”, yang kemudian dijelaskan lagi pada kalimat-kalimat setelahnya."
+        "pembahasan": "Paragraf di atas sedang membahas tentang praktik penimbunan minyak tanah yang dilakukan oleh para oknum yang tidak bertanggung jawab. Hal ini dinyatakan pada kalimat “Namun, yang paling memprihatinkan adalah praktik penimbunan oleh oknum-oknum yang tidak bertanggung jawab” yang kemudian dijelaskan lagi pada kalimat-kalimat setelahnya."
       },
       {
         "teks": "Pemerintah berupaya memperbaiki sistem distribusi minyak tanah.",
@@ -125,7 +125,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Transformasi metode evaluasi kinerja dari pendekatan kuantitatif murni menuju penilaian berbasis kompetensi kualitatif mulai diadopsi oleh banyak perusahaan modern. (2) Pendekatan baru ini memungkinkan manajer untuk mengukur kemampuan adaptasi dan kolaborasi karyawan, bukan sekadar menghitung pencapaian target penjualan harian. (3) Walaupun model evaluasi ini memberikan gambaran yang lebih utuh mengenai potensi SDM, pelaksanaannya membutuhkan waktu observasi dan analisis yang jauh lebih panjang. (4) Para penyelia di lapangan sering kali kewalahan menyeimbangkan antara penyelesaian tugas operasional harian dan kewajiban menyusun laporan naratif untuk setiap anggota timnya. (5) Ketidaksiapan infrastruktur pendampingan serta beban kerja yang berlebihan ini berisiko memunculkan bias penilaian subjektif yang justru merugikan talenta-talenta potensial.\nKesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "soal": "(1) Transformasi metode evaluasi kinerja dari pendekatan kuantitatif murni menuju penilaian berbasis kompetensi kualitatif mulai diadopsi oleh banyak perusahaan modern. (2) Pendekatan baru ini memungkinkan manajer untuk mengukur kemampuan adaptasi dan kolaborasi karyawan, bukan sekadar menghitung pencapaian target penjualan harian. (3) Walaupun model evaluasi ini memberikan gambaran yang lebih utuh mengenai potensi SDM, pelaksanaannya membutuhkan waktu observasi dan analisis yang jauh lebih panjang. (4) Para penyelia di lapangan sering kali kewalahan menyeimbangkan antara penyelesaian tugas operasional harian dan kewajiban menyusun laporan naratif untuk setiap anggota timnya. (5) Ketidaksiapan infrastruktur pendampingan serta beban kerja yang berlebihan ini berisiko memunculkan bias penilaian subjektif yang justru merugikan talenta-talenta potensial.\n\nKesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
     "opsi": [
       {
         "teks": "Pelaksanaan evaluasi kinerja berbasis kompetensi kualitatif mutlak menuntut kesiapan infrastruktur pendampingan agar tidak menimbulkan bias yang merugikan SDM.",
@@ -155,7 +155,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Integrasi kecerdasan buatan dalam sistem rantai pasok global kini menjadi keharusan absolut bagi perusahaan multinasional untuk memitigasi risiko gangguan operasional berskala besar. (2) Teknologi prediktif ini memungkinkan manajemen untuk memetakan potensi krisis distribusi bahkan sebelum anomali cuaca atau gejolak geopolitik benar-benar terjadi di lapangan. (3) Sebagai contoh, algoritma pemelajaran mesin dapat secara otomatis merekomendasikan rute pengiriman alternatif secara <i>real-time</i> saat pelabuhan transit utama mengalami penumpukan kargo. (4) Tanpa sistem pertahanan digital yang proaktif semacam ini, fluktuasi harga bahan baku yang terjadi mendadak dapat langsung menggerus margin keuntungan perusahaan secara signifikan. (5) Keberhasilan efisiensi biaya logistik pada akhirnya sangat ditentukan oleh seberapa cepat jajaran eksekutif mampu mengadopsi inovasi teknologi tersebut.\nManakah di bawah ini yang merupakan pokok pikiran paragraf tersebut ...",
+    "soal": "(1) Integrasi kecerdasan buatan dalam sistem rantai pasok global kini menjadi keharusan absolut bagi perusahaan multinasional untuk memitigasi risiko gangguan operasional berskala besar. (2) Teknologi prediktif ini memungkinkan manajemen untuk memetakan potensi krisis distribusi bahkan sebelum anomali cuaca atau gejolak geopolitik benar-benar terjadi di lapangan. (3) Sebagai contoh, algoritma pemelajaran mesin dapat secara otomatis merekomendasikan rute pengiriman alternatif secara <i>real-time</i> saat pelabuhan transit utama mengalami penumpukan kargo. (4) Tanpa sistem pertahanan digital yang proaktif semacam ini, fluktuasi harga bahan baku yang terjadi mendadak dapat langsung menggerus margin keuntungan perusahaan secara signifikan. (5) Keberhasilan efisiensi biaya logistik pada akhirnya sangat ditentukan oleh seberapa cepat jajaran eksekutif mampu mengadopsi inovasi teknologi tersebut.\n\nManakah di bawah ini yang merupakan pokok pikiran paragraf tersebut?",
     "opsi": [
       {
         "teks": "Penentu keberhasilan efisiensi biaya logistik melalui kecepatan adopsi inovasi teknologi oleh jajaran eksekutif.",
@@ -185,12 +185,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Kapasitas seorang <i>chief operating officer</i> dalam menyelaraskan visi strategis dengan eksekusi taktis di lapangan merupakan penentu utama daya tahan perusahaan saat menghadapi disrupsi pasar. (2) Di tengah pergeseran pola konsumsi yang masif, kepemimpinan operasional masa kini tidak lagi sekadar berfokus pada efisiensi biaya, tetapi juga menuntut agilitas tim dalam merespons tren. (3) Sebagai contoh, integrasi teknologi otomatisasi pada lini distribusi membutuhkan pengawasan manajerial yang ketat agar transisi tersebut tidak mengganggu kualitas layanan pelanggan. (4) Selain itu, inisiatif kolaborasi lintas divisi harus terus didorong guna mencegah hambatan komunikasi internal yang sering kali memperlambat jadwal peluncuran produk baru. (5) Kelincahan adaptasi operasional ini pada akhirnya akan menciptakan keunggulan kompetitif jangka panjang yang sangat sulit direplikasi oleh para kompetitor di industri sejenis.\nKalimat utama paragraf tersebut paling tepat dinyatakan pada nomor ...",
+    "soal": "(1) Kapasitas seorang <i>chief operating officer</i> dalam menyelaraskan visi strategis dengan eksekusi taktis di lapangan merupakan penentu utama daya tahan perusahaan saat menghadapi disrupsi pasar. (2) Di tengah pergeseran pola konsumsi yang masif, kepemimpinan operasional masa kini tidak lagi sekadar berfokus pada efisiensi biaya, tetapi juga menuntut agilitas tim dalam merespons tren. (3) Sebagai contoh, integrasi teknologi otomatisasi pada lini distribusi membutuhkan pengawasan manajerial yang ketat agar transisi tersebut tidak mengganggu kualitas layanan pelanggan. (4) Selain itu, inisiatif kolaborasi lintas divisi harus terus didorong guna mencegah hambatan komunikasi internal yang sering kali memperlambat jadwal peluncuran produk baru. (5) Kelincahan adaptasi operasional ini pada akhirnya akan menciptakan keunggulan kompetitif jangka panjang yang sangat sulit direplikasi oleh para kompetitor di industri sejenis.\n\nKalimat utama paragraf tersebut paling tepat dinyatakan pada nomor ...",
     "opsi": [
       {
         "teks": "(1)",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena paragraf tersebut dikembangkan dengan pola deduktif yang meletakkan pokok pikiran utamanya di awal teks. Kalimat (1) memuat gagasan utama mengenai peran krusial seorang pemimpin operasional dalam menjaga daya tahan perusahaan, yang kemudian dijabarkan secara spesifik melalui kalimat (2) tentang agilitas tim, kalimat (3) tentang pengawasan teknologi distribusi, dan kalimat (4) tentang dorongan kolaborasi lintas divisi."
+        "pembahasan": "Jawaban yang paling tepat adalah kalimat (1) karena paragraf tersebut dikembangkan dengan pola deduktif yang meletakkan pokok pikiran utamanya di awal teks. Kalimat (1) memuat gagasan utama mengenai peran krusial seorang pemimpin operasional dalam menjaga daya tahan perusahaan, yang kemudian dijabarkan secara spesifik melalui kalimat (2) tentang agilitas tim, kalimat (3) tentang pengawasan teknologi distribusi, dan kalimat (4) tentang dorongan kolaborasi lintas divisi."
       },
       {
         "teks": "(2)",
@@ -210,12 +210,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(5)",
         "bobot": 0,
-        "pembahasan": "Pilihan ini yang merujuk pada kalimat (5) merupakan jebakan karena strukturnya sangat menyerupai sebuah kesimpulan akhir."
+        "pembahasan": "Kalimat (5) merupakan jebakan karena strukturnya sangat menyerupai sebuah kesimpulan akhir."
       }
     ]
   },
   {
-    "soal": "(1) Untuk menjaga stabilitas <b>omzet</b> bulanan di tengah dinamika pasar, tim pemasaran harus rutin mengevaluasi efektivitas kampanye yang telah berjalan. (2) Pengumpulan umpan balik dari para pelanggan dilakukan melalui penyebaran <b>kuesioner</b> digital setiap penutupan kuartal. (3) Sayangnya, <b>respon</b> masyarakat terhadap program promosi terbaru ternyata belum mencapai target yang diharapkan oleh jajaran manajemen. (4) Padahal, perusahaan telah mengalokasikan <b>bujet</b> yang sangat besar untuk mendukung distribusi suvenir kepada para mitra afiliasi. (5) Kondisi ini mengharuskan para eksekutif untuk segera meninjau ulang jenjang <b>karier</b> dan skema bonus agar agen lapangan kembali termotivasi.\nManakah kata bercetak tebal pada teks di atas yang merupakan kata tidak baku ...",
+    "soal": "(1) Untuk menjaga stabilitas <b>omzet</b> bulanan di tengah dinamika pasar, tim pemasaran harus rutin mengevaluasi efektivitas kampanye yang telah berjalan. (2) Pengumpulan umpan balik dari para pelanggan dilakukan melalui penyebaran <b>kuesioner</b> digital setiap penutupan kuartal. (3) Sayangnya, <b>respon</b> masyarakat terhadap program promosi terbaru ternyata belum mencapai target yang diharapkan oleh jajaran manajemen. (4) Padahal, perusahaan telah mengalokasikan <b>bujet</b> yang sangat besar untuk mendukung distribusi suvenir kepada para mitra afiliasi. (5) Kondisi ini mengharuskan para eksekutif untuk segera meninjau ulang jenjang <b>karier</b> dan skema bonus agar agen lapangan kembali termotivasi.\n\nManakah kata bercetak tebal pada teks di atas yang merupakan kata tidak baku ...",
     "opsi": [
       {
         "teks": "Omzet (kalimat 1)",
@@ -235,7 +235,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Respon (kalimat 3)",
         "bobot": 5,
-        "pembahasan": "Respon merupakan bentuk tidak baku. Menurut Kamus Besar Bahasa Indonesia (KBBI), bentuk serapan yang baku adalah respons, dengan akhiran \"s\" sesuai dengan kata asalnya dalam bahasa Inggris, <i>response</i>."
+        "pembahasan": "Jawaban yang paling tepat adalah respon. Berdasarkan Kamus Besar Bahasa Indonesia (KBBI), kata tersebut adalah tidak baku; bentuk ejaan serapan yang diakui secara resmi adalah respons (menggunakan akhiran 's' sesuai dengan kata asalnya dalam bahasa Inggris, response)."
       },
       {
         "teks": "Karier (kalimat 5)",
@@ -245,7 +245,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "Manakah kalimat di bawah ini yang menggunakan tanda baca secara salah ...",
+    "soal": "Manakah kalimat di bawah ini yang menggunakan tanda baca secara salah?",
     "opsi": [
       {
         "teks": "Seluruh draf kesepakatan telah ditandatangani oleh pemangku kepentingan; dengan demikian, tahap eksekusi proyek resmi dimulai hari ini.",
@@ -255,7 +255,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Ketua dewan komite evaluasi menegaskan, bahwa standar penilaian kinerja tahun ini akan lebih berfokus pada kualitas kepuasan pelanggan.",
         "bobot": 5,
-        "pembahasan": "Kesalahan terletak pada tanda koma (,) sebelum konjungsi bahwa. Konjungsi bahwa mengawali anak kalimat yang menjadi objek dari predikat menegaskan. Oleh karena itu, predikat dan objeknya tidak boleh dipisahkan dengan tanda koma."
+        "pembahasan": "Kesalahan pada kalimat tersebut terletak pada penggunaan tanda koma (,) sebelum konjungsi bahwa. Berdasarkan kaidah tata bahasa yang baku, bahwa adalah konjungsi penerang yang berfungsi mengubah sebuah klausa menjadi objek (anak kalimat pengganti objek) dari predikat menegaskan. Oleh karena itu, menyisipkan koma di antara predikat dan objeknya adalah kesalahan."
       },
       {
         "teks": "Karena target penjualan kuartal pertama tidak tercapai, tim manajerial terpaksa merombak ulang seluruh skema insentif agen di lapangan.",
@@ -275,7 +275,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Dalam rangka memperluas pangsa pasar di kawasan Asia Tenggara, perusahaan telah meresmikan kantor cabang baru di Singapura. (2) Ekspansi bisnis tersebut dipimpin langsung oleh seorang wakil direktur utama yang memiliki rekam jejak gemilang di industri ritel. (3) Untuk mendukung kelancaran komunikasi lintas negara, manajemen turut mendatangkan sejumlah ahli bahasa Inggris guna melatih para staf lokal. (4) Semua prosedur perizinan administrasi wajib diselesaikan sesuai dengan ketentuan dalam Undang-undang Perdagangan yang berlaku. (5) Keputusan strategis ini diyakini mampu mendongkrak margin keuntungan secara signifikan sebelum memasuki akhir tahun Masehi.\nPenggunaan huruf kapital yang salah terdapat pada kalimat nomor ...",
+    "soal": "(1) Dalam rangka memperluas pangsa pasar di kawasan Asia Tenggara, perusahaan telah meresmikan kantor cabang baru di Singapura. (2) Ekspansi bisnis tersebut dipimpin langsung oleh seorang wakil direktur utama yang memiliki rekam jejak gemilang di industri ritel. (3) Untuk mendukung kelancaran komunikasi lintas negara, manajemen turut mendatangkan sejumlah ahli bahasa Inggris guna melatih para staf lokal. (4) Semua prosedur perizinan administrasi wajib diselesaikan sesuai dengan ketentuan dalam Undang-undang Perdagangan yang berlaku. (5) Keputusan strategis ini diyakini mampu mendongkrak margin keuntungan secara signifikan sebelum memasuki akhir tahun Masehi.\n\nPenggunaan huruf kapital yang salah terdapat pada kalimat nomor ...",
     "opsi": [
       {
         "teks": "(1)",
@@ -295,7 +295,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(4)",
         "bobot": 5,
-        "pembahasan": "Penulisan \"Undang-undang Perdagangan\" pada kalimat (4) seharusnya \"Undang-Undang Perdagangan\". Menurut EYD V, huruf kapital dipakai pada huruf pertama setiap unsur kata ulang utuh yang menjadi bagian dari nama lembaga, badan, dokumen resmi negara, atau judul karangan."
+        "pembahasan": "Jawaban yang paling tepat adalah kalimat (4) karena penulisan Undang-undang Perdagangan seharusnya adalah Undang-Undang Perdagangan. Berdasarkan kaidah EYD V, huruf kapital wajib dipakai sebagai huruf pertama pada setiap unsur kata ulang utuh yang menjadi bagian dari nama lembaga, badan, dokumen resmi negara, atau judul karangan."
       },
       {
         "teks": "(5)",
@@ -305,7 +305,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Transisi menuju model kerja hibrida menuntut perusahaan untuk mendefinisikan ulang indikator produktivitas karyawan secara lebih komprehensif. (2) Selama ini, sebagian besar manajer mengukur kinerja tim semata-mata berdasarkan tingkat kehadiran fisik dan pemenuhan jam kerja di kantor. (3) Padahal, dalam ekosistem kerja yang mengutamakan fleksibilitas, parameter kuantitatif tersebut tidak lagi relevan untuk menilai kualitas <i>output</i> yang dihasilkan secara objektif. (4) Oleh karena itu, pengintegrasian perangkat lunak manajemen proyek berbasis komputasi awan mulai masif dilakukan guna melacak pencapaian target spesifik tiap individu secara <i>real-time</i>. (5) Pergeseran paradigma evaluasi ini pada akhirnya mendorong terciptanya budaya kerja yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran.\n\nManakah kalimat di bawah ini yang merupakan gagasan utama paragraf tersebut ...",
+    "soal": "(1) Transisi menuju model kerja hibrida menuntut perusahaan untuk mendefinisikan ulang indikator produktivitas karyawan secara lebih komprehensif. (2) Selama ini, sebagian besar manajer mengukur kinerja tim semata-mata berdasarkan tingkat kehadiran fisik dan pemenuhan jam kerja di kantor. (3) Padahal, dalam ekosistem kerja yang mengutamakan fleksibilitas, parameter kuantitatif tersebut tidak lagi relevan untuk menilai kualitas <i>output</i> yang dihasilkan secara objektif. (4) Oleh karena itu, pengintegrasian perangkat lunak manajemen proyek berbasis komputasi awan mulai masif dilakukan guna melacak pencapaian target spesifik tiap individu secara <i>real-time</i>. (5) Pergeseran paradigma evaluasi ini pada akhirnya mendorong terciptanya budaya kerja yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran.\n\nManakah kalimat di bawah ini yang merupakan gagasan utama paragraf tersebut?",
     "opsi": [
       {
         "teks": "Pengintegrasian perangkat lunak manajemen proyek guna melacak pencapaian target karyawan secara <i>real-time</i>.",
@@ -320,7 +320,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Urgensi redefinisi indikator produktivitas karyawan oleh perusahaan akibat transisi menuju model kerja hibrida.",
         "bobot": 5,
-        "pembahasan": "Paragraf tersebut dikembangkan dengan pola deduktif, yaitu gagasan utamanya terletak di awal teks (kalimat 1) yang menyoroti keharusan merumuskan ulang cara menilai produktivitas. Kalimat-kalimat berikutnya secara hierarkis murni berfungsi sebagai penjelas. Kalimat (2) dan (3) menjabarkan alasan mengapa indikator lama (kehadiran fisik) sudah usang, kalimat (4) memaparkan solusi teknis yang diambil (perangkat lunak komputasi awan), dan kalimat (5) memaparkan dampak lanjutan atau efek positif dari gagasan utama tersebut."
+        "pembahasan": "Paragraf tersebut dikembangkan dengan pola deduktif di mana gagasan utamanya terletak di awal teks (kalimat 1) yang menyoroti keharusan merumuskan ulang cara menilai produktivitas. Kalimat-kalimat berikutnya secara hierarkis berfungsi murni sebagai penjelas; kalimat (2) dan (3) menjabarkan alasan mengapa indikator lama (kehadiran fisik) sudah usang, kalimat (4) memaparkan solusi teknis yang diambil (perangkat lunak komputasi awan), dan kalimat (5) memaparkan dampak lanjutan atau efek positif dari gagasan utama tersebut."
       },
       {
         "teks": "Ketidakrelevanan parameter jam kerja dalam mengevaluasi kualitas <i>output</i> karyawan pada ekosistem kerja yang fleksibel.",
@@ -360,7 +360,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Paragraf tersebut dikembangkan dengan pola ineratif, yaitu paragraf yang meletakkan kalimat utama atau gagasan pokoknya di bagian tengah teks. Kalimat (1) dan (2) murni berfungsi sebagai kalimat pengantar (orientasi) yang memaparkan latar belakang masalah, yakni melimpahnya data yang tidak bisa diproses manual. Kalimat (4) dan (5) merupakan kalimat penjelas yang menjabarkan bagaimana cara kerja solusi tersebut (algoritma memprediksi tren) beserta dampak positifnya (menekan kerugian). Di antara pengantar dan penjelas tersebut, kalimat (3) hadir sebagai satu-satunya kalimat yang memuat solusi inti sekaligus payung informasi yang menaungi seluruh teks, yaitu pentingnya pemanfaatan kecerdasan buatan untuk mengolah data."
+        "pembahasan": "Paragraf tersebut dikembangkan dengan pola ineratif, yakni paragraf yang meletakkan kalimat utama atau gagasan pokoknya di bagian tengah teks. Kalimat (1) dan (2) murni berfungsi sebagai kalimat pengantar (orientasi) yang memaparkan latar belakang masalah, yakni melimpahnya data yang tidak bisa diproses manual. Kalimat (4) dan (5) merupakan kalimat penjelas yang menjabarkan bagaimana cara kerja solusi tersebut (algoritma memprediksi tren) beserta dampak positifnya (menekan kerugian). Di antara pengantar dan penjelas tersebut, kalimat (3) hadir sebagai satu-satunya kalimat yang memuat solusi inti sekaligus payung informasi yang menaungi seluruh teks, yaitu pentingnya pemanfaatan kecerdasan buatan untuk mengolah data."
       }
     ]
   },
@@ -395,30 +395,30 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Keberhasilan peluncuran <b>merek</b> eksklusif terbaru berdampak sangat positif pada profitabilitas perusahaan secara keseluruhan. (2) Pada kuartal ketiga tahun ini, nilai valuasi pasar anak perusahaan ditargetkan mampu menembus angka belasan <b>miliar</b> rupiah. (3) Meskipun demikian, tim riset tetap diwajibkan untuk melakukan <b>analisa</b> pasar secara berkala guna memantau pergerakan taktis kompetitor. (4) Hasil pemantauan tersebut nantinya akan disajikan dalam bentuk laporan <b>survei</b> yang komprehensif kepada jajaran direksi. (5) Langkah preventif ini dinilai sangat krusial agar <b>fondasi</b> bisnis tetap kokoh di tengah ancaman resesi ekonomi global.\n\nManakah kata bercetak tebal pada teks di atas yang merupakan kata tidak baku ...",
+    "soal": "(1) Keberhasilan peluncuran <b>merek</b> eksklusif terbaru berdampak sangat positif pada profitabilitas perusahaan secara keseluruhan. (2) Pada kuartal ketiga tahun ini, nilai valuasi pasar anak perusahaan ditargetkan mampu menembus angka belasan <b>miliar</b> rupiah. (3) Meskipun demikian, tim riset tetap diwajibkan untuk melakukan <b>analisa</b> pasar secara berkala guna memantau pergerakan taktis kompetitor. (4) Hasil pemantauan tersebut nantinya akan disajikan dalam bentuk laporan <b>survei</b> yang komprehensif kepada jajaran direksi. (5) Langkah preventif ini dinilai sangat krusial agar <b>fondasi</b> bisnis tetap kokoh di tengah ancaman resesi ekonomi global.\n\nManakah kata bercetak tebal pada teks di atas yang merupakan kata tidak baku?",
     "opsi": [
       {
-        "teks": "Miliar (kalimat 2).",
+        "teks": "Miliar (kalimat 2)",
         "bobot": 0,
         "pembahasan": "Kata <i>miliar</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>milyar</i> tidak baku."
       },
       {
-        "teks": "Merek (kalimat 1).",
+        "teks": "Merek (kalimat 1)",
         "bobot": 0,
         "pembahasan": "Kata <i>merek</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>merk</i> tidak baku."
       },
       {
-        "teks": "Survei (kalimat 4).",
+        "teks": "Survei (kalimat 4)",
         "bobot": 0,
         "pembahasan": "Kata <i>survei</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>survey</i> tidak baku."
       },
       {
-        "teks": "Analisa (kalimat 3).",
+        "teks": "Analisa (kalimat 3)",
         "bobot": 5,
-        "pembahasan": "Jawaban yang tepat adalah <i>analisa</i>. Walaupun sering digunakan dalam percakapan akademik, judul skripsi, hingga rapat direksi, ejaan tersebut tidak baku menurut KBBI. Bentuk bakunya adalah <i>analisis</i> (berakhiran -is), seperti halnya <i>sintesis</i> dan <i>hipotesis</i>."
+        "pembahasan": "Jawaban yang paling tepat adalah analisa. Walaupun kata ini hampir selalu digunakan dalam percakapan akademik, judul skripsi, hingga rapat direksi, bentuk ejaan tersebut berstatus tidak baku menurut KBBI; bentuk serapan resmi yang diakui adalah analisis (berakhiran -is, selaras dengan bentuk serapan lain yang bermakna sama seperti sintesis dan hipotesis)."
       },
       {
-        "teks": "Fondasi (kalimat 5).",
+        "teks": "Fondasi (kalimat 5)",
         "bobot": 0,
         "pembahasan": "Kata <i>fondasi</i> merupakan bentuk baku menurut KBBI, sedangkan bentuk <i>pondasi</i> tidak baku."
       }
@@ -440,7 +440,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Kesalahan pada kalimat (3) terletak pada hilangnya tanda koma (,) sebelum konjungsi melainkan. Berdasarkan pedoman EYD V, tanda koma wajib diletakkan sebelum konjungsi koordinatif yang menyatakan hubungan pertentangan, yaitu kata tetapi, melainkan, dan sedangkan. Agar baku, kalimat tersebut seharusnya berbunyi: \"...dibatalkan secara sepihak oleh dewan direksi, melainkan ditunda pelaksanaannya...\"."
+        "pembahasan": "Kesalahan mekanis pada kalimat tersebut terletak pada hilangnya tanda koma (,) sebelum konjungsi melainkan. Berdasarkan pedoman EYD V, tanda koma wajib diletakkan sebelum konjungsi koordinatif yang menyatakan hubungan pertentangan, yaitu kata tetapi, melainkan, dan sedangkan. Agar kalimat (3) menjadi baku secara struktur, seharusnya berbunyi: \"...dibatalkan secara sepihak oleh dewan direksi, melainkan ditunda pelaksanaannya...\"."
       },
       {
         "teks": "(4)",
@@ -455,17 +455,17 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Menjelang bulan Ramadan, jajaran manajemen Alfaiz tengah merampungkan persiapan acara silaturahmi akbar guna memperkuat jaringan mitra afiliasi pemasaran. (2) Sebagai agenda utama, direktur operasional perusahaan akan menyampaikan pidato sambutan yang memuat cetak biru strategi ekspansi kuartal ini. (3) Untuk memberikan kesan eksklusif, panitia juga menyiapkan ratusan bingkisan yang berisi aneka penganan premium dan manisan jeruk Bali bagi para agen berprestasi. (4) Selain itu, acara ini akan menghadirkan konsultan manajemen risiko yang didatangkan langsung dari Provinsi Jawa Barat. (5) Momentum konsolidasi jaringan ini diyakini mampu mendongkrak loyalitas para mitra sebelum libur hari raya Idulfitri tiba.\n\nKesalahan penggunaan huruf kapital terdapat pada kalimat nomor ...",
+    "soal": "(1) Menjelang bulan Ramadan, jajaran manajemen JLC tengah merampungkan persiapan acara silaturahmi akbar guna memperkuat jaringan mitra afiliasi pemasaran. (2) Sebagai agenda utama, direktur operasional perusahaan akan menyampaikan pidato sambutan yang memuat cetak biru strategi ekspansi kuartal ini. (3) Untuk memberikan kesan eksklusif, panitia juga menyiapkan ratusan bingkisan yang berisi aneka penganan premium dan manisan jeruk Bali bagi para agen berprestasi. (4) Selain itu, acara ini akan menghadirkan konsultan manajemen risiko yang didatangkan langsung dari Provinsi Jawa Barat. (5) Momentum konsolidasi jaringan ini diyakini mampu mendongkrak loyalitas para mitra sebelum libur hari raya Idulfitri tiba.\n\nKesalahan penggunaan huruf kapital terdapat pada kalimat nomor ...",
     "opsi": [
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena penulisan <i>jeruk Bali</i> pada kalimat tersebut salah dan seharusnya ditulis menggunakan huruf kecil sepenuhnya menjadi <i>jeruk bali</i>. Berdasarkan kaidah EYD V, nama geografi yang difungsikan sebagai penunjuk nama jenis biologi/makanan (seperti <i>jeruk bali</i>, kacang bogor, bika ambon) tidak boleh ditulis dengan awalan kapital pada unsur geografinya."
+        "pembahasan": "Jawaban yang paling tepat adalah kalimat (3) karena penulisan jeruk Bali pada kalimat tersebut salah dan seharusnya ditulis menggunakan huruf kecil sepenuhnya menjadi jeruk bali. Berdasarkan kaidah EYD V, nama geografi yang difungsikan sebagai penunjuk nama jenis biologi/makanan (seperti jeruk bali, kacang bogor, bika ambon) tidak boleh ditulis dengan awalan kapital pada unsur geografinya."
       },
       {
         "teks": "(1)",
         "bobot": 0,
-        "pembahasan": "Huruf kapital pada kalimat (1) sudah tepat, yaitu pada awal kalimat, nama bulan Ramadan, dan nama Alfaiz."
+        "pembahasan": "Huruf kapital pada kalimat (1) sudah tepat, yaitu pada awal kalimat, nama bulan Ramadan, dan nama JLC."
       },
       {
         "teks": "(4)",
@@ -500,7 +500,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Desakan pergeseran paradigma dari tindakan pemadaman reaktif menuju perbaikan tata kelola lahan gambut dan penegakan hukum.",
         "bobot": 5,
-        "pembahasan": "Paragraf ini berpola induktif: masalah diuraikan terlebih dahulu, lalu inti gagasan dinyatakan pada kalimat (6) yang diawali penanda simpulan \"Oleh sebab itu\". Kalimat tersebut merangkum persoalan teknis dan hukum, lalu menegaskan perlunya pergeseran dari tanggap darurat yang reaktif menuju pembenahan tata kelola hidrologis gambut dan penegakan hukum yang tegas."
+        "pembahasan": "Paragraf di atas dibangun dengan pola penulisan induktif yang membedah masalah utama di awal paragraf sebelum menyatakan pernyataan intinya pada kalimat akhir. Pada kalimat (6), diawali konjungsi antarkalimat penanda kesimpulan (Oleh sebab itu). Kalimat ini merangkum seluruh persoalan teknis dan hukum sebelumnya, lalu menetapkan bahwa penanganan kebakaran hutan harus mengubah fokus dari penanganan darurat yang reaktif menuju tata kelola hidrologis gambut dan penegakan hukum yang tegas."
       },
       {
         "teks": "Ketidakefektifan strategi penanggulangan tanggap darurat fisik dalam mengatasi pembakaran lapisan kubah gambut.",
@@ -540,7 +540,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Paragraf berpola ineratif, yaitu gagasan utama berada di tengah. Kalimat (3) menyatakan peran penting restorasi mangrove, menjembatani latar belakang pada kalimat (1) dan (2) dengan rincian pada kalimat (4) dan (5)."
+        "pembahasan": "Kalimat utama paragraf tersebut terletak pada nomor (3) karena paragraf ini disusun dengan pola penalaran ineratif, yakni meletakkan gagasan utama di posisi tengah sebagai jembatan yang menyatukan seluruh alur bacaan. Kalimat (1) dan (2) berperan sebagai pengantar yang membeberkan latar belakang masalah berupa ancaman abrasi dan terjangan ombak, lalu kalimat (3) sebagai kalimat utama yang menyatakan esensi peran restorasi sabuk hijau mangrove sebagai tameng pertahanan lingkungan. Pernyataan umum di kalimat (3) tersebut kemudian diperinci oleh kalimat (4) mengenai fungsi mekanis penguatan lumpur oleh perakaran serta kalimat (5) mengenai dampak positif pemulihan habitat satwa pesisir."
       }
     ]
   },
@@ -575,7 +575,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Penyelidikan forensik digital terhadap insiden kebocoran data perbankan berfokus pada pembuktian apakah rekaman log server tersebut benar-benar <b>autentik</b>. (2) Pemeriksaan dilakukan secara bertahap dengan memetakan struktur <b>hierarkis</b> hak akses pengguna pada sistem komputasi internal. (3) Tim investigator berupaya mengumpulkan bukti <b>konkret</b> perihal celah keamanan yang dieksploitasi oleh peretas. (4) Proses isolasi berkas berbahaya tersebut memerlukan integrasi <b>piranti</b> pemindai yang mampu membaca anomali kode biner secara mendalam. (5) Temuan teknis di lapangan selanjutnya dirangkum ke dalam bentuk <b>sintesis</b> komprehensif untuk menentukan langkah mitigasi berikutnya.\n\nPenggunaan kata bercetak tebal yang salah pada paragraf di atas adalah ...",
+    "soal": "(1) Penyelidikan forensik digital terhadap insiden kebocoran data perbankan berfokus pada pembuktian apakah rekaman log server tersebut benar-benar <b>autentik.</b> (2) Pemeriksaan dilakukan secara bertahap dengan memetakan struktur <b>hierarkis</b> hak akses pengguna pada sistem komputasi internal. (3) Tim investigator berupaya mengumpulkan bukti <b>konkret</b> perihal celah keamanan yang dieksploitasi oleh peretas. (4) Proses isolasi berkas berbahaya tersebut memerlukan integrasi <b>piranti</b> pemindai yang mampu membaca anomali kode biner secara mendalam. (5) Temuan teknis di lapangan selanjutnya dirangkum ke dalam bentuk <b>sintesis</b> komprehensif untuk menentukan langkah mitigasi berikutnya.\n\nPenggunaan kata bercetak tebal yang salah pada paragraf di atas adalah ...",
     "opsi": [
       {
         "teks": "Autentik (kalimat 1)",
@@ -595,7 +595,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Piranti (kalimat 4)",
         "bobot": 5,
-        "pembahasan": "Kata <i>piranti</i> tidak baku. Menurut KBBI, bentuk bakunya adalah <i>peranti</i> (dengan huruf <i>e</i>, bukan <i>i</i>), yang berarti alat, perkakas, atau perlengkapan, seperti pada istilah peranti lunak."
+        "pembahasan": "Kata bercetak tebal yang penulisannya salah terdapat pada kalimat nomor (4), yaitu kata piranti. Berdasarkan Kamus Besar Bahasa Indonesia (KBBI), bentuk baku yang tepat adalah peranti (menggunakan huruf vokal 'e', bukan 'i'), yang bermakna alat, perkakas, sarana, atau perlengkapan (seperti pada istilah baku peranti lunak untuk software)."
       },
       {
         "teks": "Sintesis (kalimat 5)",
@@ -605,7 +605,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "Manakah kalimat di bawah ini yang merupakan kalimat tidak efektif ...",
+    "soal": "Manakah kalimat di bawah ini yang merupakan kalimat tidak efektif?",
     "opsi": [
       {
         "teks": "Pemerintah daerah mengalokasikan dana darurat guna memitigasi dampak banjir bandang di sepanjang daerah aliran sungai.",
@@ -630,7 +630,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Berdasarkan laporan investigasi komite keselamatan transportasi menunjukkan bahwa kerusakan sistem hidraulis memicu insiden anjloknya kereta cepat.",
         "bobot": 5,
-        "pembahasan": "Kalimat ini tidak efektif karena kehilangan subjek. Frasa yang diawali <i>berdasarkan</i> berfungsi sebagai keterangan dan langsung diikuti predikat <i>menunjukkan</i>. Agar efektif, kata <i>berdasarkan</i> dihilangkan sehingga <i>laporan investigasi komite keselamatan transportasi</i> menjadi subjek."
+        "pembahasan": "Kalimat ini tidak efektif karena kehilangan fungsi Subjek (S) akibat penggunaan preposisi di awal kalimat. Frasa Berdasarkan laporan investigasi komite keselamatan transportasi berkedudukan sebagai Keterangan (K), yang langsung diikuti verba transitif menunjukkan sebagai Predikat (P) dan klausa bahwa kerusakan ... sebagai Objek/Pelengkap. Kalimat ini menjadi buntu (berpola K-P-O) tanpa memiliki unsur penanggung jawab aksi/subjek. Agar efektif, kata Berdasarkan harus dihilangkan sehingga frasa Laporan investigasi komite keselamatan transportasi sah menduduki fungsi Subjek (S-P-O)."
       }
     ]
   },
@@ -650,7 +650,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Tanda koma sebelum konjungsi <i>bahwa</i> tidak tepat. Menurut EYD V, anak kalimat pengganti objek yang diawali <i>bahwa</i> tidak dipisahkan dengan koma dari induk kalimatnya."
+        "pembahasan": "Kesalahan penggunaan tanda baca koma (,) terdapat pada kalimat nomor (3), yaitu tepat sebelum konjungsi bahwa (...menyatakan, bahwa...). Dalam kaidah EYD V, tanda koma tidak boleh digunakan untuk memisahkan induk kalimat dengan anak kalimat pengganti objek yang diawali oleh konjungsi subordinatif perluasan isi (bahwa)."
       },
       {
         "teks": "(4)",
@@ -668,57 +668,57 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     "soal": "Perhatikan kalimat berikut ini!\n\nUntuk memulihkan ekosistem, balai taman nasional menutup semua jalur pendakian gunung Rinjani pada Januari s.d. Maret sehingga ratusan pemandu se-Lombok beralih sementara ke usaha nonwisata.\n\nKesalahan ejaan dalam kalimat tersebut terdapat pada ...",
     "opsi": [
       {
-        "teks": "Penggunaan tanda koma (,) setelah ekosistem.",
+        "teks": "penggunaan tanda koma (,) setelah <i>ekosistem</i>",
         "bobot": 0,
         "pembahasan": "Tanda koma setelah ekosistem sudah benar karena keterangan tujuan mendahului induk kalimat."
       },
       {
-        "teks": "Penulisan singkatan s.d. di antara nama bulan.",
+        "teks": "penulisan singkatan <i>s.d.</i> di antara nama bulan",
         "bobot": 0,
         "pembahasan": "Singkatan s.d. (sampai dengan) sudah benar karena ditulis dengan dua tanda titik."
       },
       {
-        "teks": "Penulisan bentuk se-Lombok.",
+        "teks": "penulisan bentuk <i>se-Lombok</i>",
         "bobot": 0,
         "pembahasan": "Penulisan se-Lombok sudah benar karena bentuk se- yang diikuti kata berhuruf awal kapital dirangkaikan dengan tanda hubung."
       },
       {
-        "teks": "Penulisan huruf awal gunung Rinjani.",
+        "teks": "penulisan huruf awal <i>gunung Rinjani</i>",
         "bobot": 5,
         "pembahasan": "Unsur nama geografi yang diikuti nama diri ditulis dengan huruf awal kapital. Karena diikuti nama diri Rinjani, kata gunung merupakan bagian dari nama sehingga penulisan yang benar adalah Gunung Rinjani."
       },
       {
-        "teks": "Penulisan kata nonwisata.",
+        "teks": "penulisan kata <i>nonwisata</i>",
         "bobot": 0,
         "pembahasan": "Penulisan nonwisata sudah benar karena bentuk terikat non- ditulis serangkai dengan kata dasar yang mengikutinya."
       }
     ]
   },
   {
-    "soal": "Bacalah teks berikut ini!\n\nPemerintah menunda pertemuan puncak itu karena khawatir terhadap eskalasi konflik di kawasan.\n\nMakna kata eskalasi pada kalimat tersebut adalah ...",
+    "soal": "Bacalah teks berikut ini!\n\nPemerintah menunda pertemuan puncak itu karena khawatir terhadap eskalasi konflik di kawasan.\n\nMakna kata <i>eskalasi</i> pada kalimat tersebut adalah ...",
     "opsi": [
       {
-        "teks": "Perluasan ke wilayah lain.",
+        "teks": "perluasan ke wilayah lain",
         "bobot": 0,
         "pembahasan": "Perluasan ke wilayah lain merupakan makna kata ekspansi, bukan eskalasi."
       },
       {
-        "teks": "Pertambahan atau peningkatan.",
+        "teks": "pertambahan atau peningkatan",
         "bobot": 5,
         "pembahasan": "Kata eskalasi berarti kenaikan atau pertambahan, misalnya dalam jumlah, volume, atau tingkat. Dalam kalimat itu, yang dikhawatirkan adalah konflik yang makin meningkat sehingga pertemuan puncak ditunda."
       },
       {
-        "teks": "Penyelesaian secara bertahap.",
+        "teks": "penyelesaian secara bertahap",
         "bobot": 0,
         "pembahasan": "Penyelesaian secara bertahap justru berlawanan dengan makna eskalasi."
       },
       {
-        "teks": "Puncak dari ketegangan.",
+        "teks": "puncak dari ketegangan",
         "bobot": 0,
         "pembahasan": "Puncak ketegangan disebut klimaks, sedangkan eskalasi merupakan proses naiknya, bukan titik tertingginya."
       },
       {
-        "teks": "Perpanjangan masa berlaku.",
+        "teks": "perpanjangan masa berlaku",
         "bobot": 0,
         "pembahasan": "Perpanjangan masa berlaku tidak berkaitan dengan konflik yang dibicarakan dalam kalimat."
       }
