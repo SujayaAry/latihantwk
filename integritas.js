@@ -25,12 +25,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengajukan pengembalian kelebihan pembayaran meskipun belum diminta oleh bagian keuangan.",
         "bobot": 5,
-        "pembahasan": "Kisah yang dimuat KPK menunjukkan bahwa Hatta meminta sisa uang pengobatannya dikembalikan kepada pemerintah. Nilai integritasnya terletak pada kesadaran bahwa uang yang sudah diterima belum tentu menjadi hak pribadi seluruhnya. Pilihan ini paling tepat karena pegawai mengambil langkah untuk mengembalikan kelebihan pembayaran tanpa menunggu pihak lain memintanya. Tindakan tersebut menunjukkan kejujuran dalam menjaga batas antara uang yang diterima dan uang yang memang menjadi haknya. Semua pilihan mendukung pengelolaan keuangan yang baik, tetapi pilihan ini paling langsung menerapkan kejujuran yang ditunjukkan Hatta."
+        "pembahasan": "Kisah yang dimuat KPK menunjukkan bahwa Hatta meminta sisa uang pengobatannya dikembalikan kepada pemerintah. Nilai integritasnya terletak pada kesadaran bahwa uang yang sudah diterima belum tentu menjadi hak pribadi seluruhnya. Pilihan ini paling tepat karena pegawai mengambil langkah untuk mengembalikan kelebihan pembayaran tanpa menunggu pihak lain memintanya. Tindakan tersebut menunjukkan kejujuran dalam menjaga batas antara uang yang diterima dan uang yang memang menjadi haknya."
       },
       {
         "teks": "Memeriksa kelengkapan bukti pembayaran agar laporan keuangan sesuai dengan transaksi.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mendukung ketelitian laporan, tetapi bukti pembayaran yang lengkap tidak dengan sendirinya membuktikan bahwa seluruh jumlah yang dibayarkan merupakan hak pegawai."
+        "pembahasan": "Pilihan ini mendukung ketelitian laporan, tetapi bukti pembayaran yang lengkap tidak dengan sendirinya membuktikan bahwa seluruh jumlah yang dibayarkan merupakan hak pegawai. Semua pilihan mendukung pengelolaan keuangan yang baik, tetapi pilihan ini paling langsung menerapkan kejujuran yang ditunjukkan Hatta."
       }
     ]
   },
@@ -45,7 +45,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengungkapkan hubungan keluarga dan meminta penggantian untuk menilai peserta tersebut.",
         "bobot": 5,
-        "pembahasan": "Integritas dalam penilaian menuntut kejujuran sekaligus kesediaan menjaga keputusan dari pengaruh kepentingan pribadi. Hubungan keluarga tidak membuktikan bahwa seseorang akan berlaku curang, tetapi menimbulkan konflik kepentingan yang perlu dikelola. Pilihan ini paling tepat karena penilai mengungkapkan hubungan tersebut dan menggunakan kesempatan penggantian yang telah tersedia. Langkah ini menjaga hak peserta untuk dinilai secara adil tanpa harus mengeluarkan adiknya dari perlombaan. Pembeda utamanya adalah kesediaan membatasi keterlibatan pribadi demi menjaga keadilan proses, bukan sekadar meyakinkan orang lain bahwa dirinya dapat bersikap objektif."
+        "pembahasan": "Integritas dalam penilaian menuntut kejujuran sekaligus kesediaan menjaga keputusan dari pengaruh kepentingan pribadi. Hubungan keluarga tidak membuktikan bahwa seseorang akan berlaku curang, tetapi menimbulkan konflik kepentingan yang perlu dikelola. Pilihan ini paling tepat karena penilai mengungkapkan hubungan tersebut dan menggunakan kesempatan penggantian yang telah tersedia. Langkah ini menjaga hak peserta untuk dinilai secara adil tanpa harus mengeluarkan adiknya dari perlombaan."
       },
       {
         "teks": "Meminta penilai lain memeriksa kembali nilai yang diberikan kepada adiknya.",
@@ -60,7 +60,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Membuka hasil penilaiannya kepada seluruh panitia agar dapat diperiksa bersama.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mendukung transparansi, tetapi membuka hasil penilaian tidak menghilangkan konflik kepentingan saat nilai ditentukan."
+        "pembahasan": "Pilihan ini mendukung transparansi, tetapi membuka hasil penilaian tidak menghilangkan konflik kepentingan saat nilai ditentukan. Pembeda utamanya adalah kesediaan membatasi keterlibatan pribadi demi menjaga keadilan proses, bukan sekadar meyakinkan orang lain bahwa dirinya dapat bersikap objektif."
       }
     ]
   },
@@ -85,7 +85,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengajukan cuti atau izin untuk menangani masalah pribadinya sehingga bisa kembali bekerja dengan fokus penuh.",
         "bobot": 5,
-        "pembahasan": "Seorang karyawan yang mengalami masalah pribadi yang mengganggu fokus dan kinerjanya harus mengambil langkah yang tepat untuk mempertahankan komitmen dan integritasnya di tempat kerja. Dengan mengajukan cuti atau izin, karyawan tersebut dapat menyelesaikan masalah pribadinya terlebih dahulu tanpa mengorbankan kualitas pekerjaannya. Langkah ini menunjukkan tanggung jawab dan komitmen karyawan terhadap pekerjaan dan timnya. Meminta cuti juga memberikan kesempatan bagi karyawan untuk kembali bekerja dengan fokus penuh dan mempertahankan standar kualitas yang diharapkan. Ini adalah tindakan yang bertanggung jawab karena karyawan tidak hanya menjaga integritas pekerjaannya tetapi juga menjaga hubungan baik dengan rekan kerja dan atasan, serta memastikan bahwa pekerjaan tetap berjalan dengan baik selama dia tidak hadir."
+        "pembahasan": "Seorang karyawan yang mengalami masalah pribadi yang mengganggu fokus dan kinerjanya harus mengambil langkah yang tepat untuk mempertahankan komitmen dan integritasnya di tempat kerja. Dengan mengajukan cuti atau izin, karyawan tersebut dapat menyelesaikan masalah pribadinya terlebih dahulu tanpa mengorbankan kualitas pekerjaannya. Langkah ini menunjukkan tanggung jawab dan komitmen karyawan terhadap pekerjaan dan timnya. Meminta cuti juga memberikan kesempatan bagi karyawan untuk kembali bekerja dengan fokus penuh dan mempertahankan standar kualitas yang diharapkan. Ini adalah tindakan yang bertanggung jawab karena karyawan tidak hanya menjaga integritas pekerjaannya, tetapi juga menjaga hubungan baik dengan rekan kerja dan atasan, serta memastikan bahwa pekerjaan tetap berjalan dengan baik selama dia tidak hadir."
       },
       {
         "teks": "Meminta bantuan rekan kerja untuk memastikan pekerjaannya memenuhi standar kualitas yang diharapkan.",
@@ -130,7 +130,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menentukan prioritas tugas sesuai kondisi yang dihadapi.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih menekankan kemampuan menentukan prioritas, belum pada keteguhan menuntaskan tanggung jawab."
+        "pembahasan": "Pilihan ini lebih menekankan kemampuan menentukan prioritas."
       },
       {
         "teks": "Menjalankan tugas berdasarkan keputusan yang telah ditetapkan.",
@@ -150,7 +150,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memastikan anggota melaksanakan tugas sesuai perannya.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih menekankan fungsi pengawasan terhadap anggota, bukan integritas pemimpin dalam menjalankan tanggung jawabnya sendiri."
+        "pembahasan": "Pilihan ini lebih menekankan fungsi pengawasan terhadap anggota bukan pada integritas pemimpin dalam menjalankan tanggung jawabnya sendiri."
       }
     ]
   },
@@ -160,7 +160,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Berani, karena berani menyampaikan kritik terhadap sistem kolonial yang sedang berkuasa.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini juga relevan karena menentang kolonialisme membutuhkan keberanian. Namun, keberanian lebih menyoroti cara menyuarakan sikap, bukan kesetaraan antargolongan."
+        "pembahasan": "Pilihan ini juga relevan karena menentang kolonialisme membutuhkan keberanian, tetapi keberanian lebih menunjukkan keberanian menyuarakan sikap."
       },
       {
         "teks": "Adil, karena memperjuangkan kesetaraan tanpa membedakan masyarakat berdasarkan ras dan golongan.",
@@ -280,12 +280,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyampaikan kekayaan secara terbuka agar masyarakat mengetahui kondisi ekonominya.",
         "bobot": 0,
-        "pembahasan": "Keterbukaan kekayaan berkaitan dengan transparansi. Sikap ini penting bagi pejabat, tetapi belum secara langsung menunjukkan keteladanan hidup sederhana seperti yang dicontohkan H. Agus Salim."
+        "pembahasan": "Pilihan ini berkaitan dengan transparansi, sikap ini penting bagi pejabat, tetapi belum secara langsung menunjukkan keteladanan hidup sederhana seperti yang dicontohkan H. Agus Salim."
       },
       {
         "teks": "Menjalani hidup secara wajar dan tidak memanfaatkan jabatan untuk memperoleh kemewahan pribadi.",
         "bobot": 5,
-        "pembahasan": "Keteladanan H. Agus Salim menunjukkan bahwa jabatan penting tidak perlu dijadikan sarana mencari keuntungan atau kemewahan pribadi. Hidup secara wajar dan tidak menyalahgunakan jabatan mencerminkan kejujuran, kesederhanaan, dan tanggung jawab."
+        "pembahasan": "Keteladanan H. Agus Salim menunjukkan bahwa seseorang tetap dapat memegang jabatan penting tanpa menjadikan kedudukan sebagai sarana mencari keuntungan atau kemewahan pribadi. Sikap hidup bersahaja mencerminkan integritas, karena pejabat mampu menjaga perilakunya tetap sesuai dengan nilai kejujuran, kesederhanaan, dan tanggung jawab meskipun memiliki akses terhadap kekuasaan dan fasilitas. Pilihan ini paling tepat karena menunjukkan dua hal yang sesuai dengan inti keteladanan tokoh, yaitu hidup secara wajar dan tidak menggunakan jabatan untuk memperoleh keuntungan pribadi. Sikap ini memperlihatkan bahwa kekuasaan tidak mengubah cara hidup maupun digunakan untuk memenuhi kepentingan pribadi. Semua sikap tersebut positif, tetapi pilihan ini langsung menggambarkan integritas melalui kesederhanaan dan tidak menyalahgunakan jabatan."
       },
       {
         "teks": "Menyisihkan sebagian penghasilan untuk membantu masyarakat yang membutuhkan.",
@@ -295,12 +295,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menggunakan fasilitas negara secara hemat agar anggaran pemerintah lebih efisien.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mencerminkan efisiensi. Namun, fokusnya pada pengelolaan fasilitas negara, bukan pada sikap pribadi pejabat terhadap kemewahan."
+        "pembahasan": "Pilihan ini mencerminkan efisiensi penggunaan fasilitas negara. Namun, fokusnya lebih pada pengelolaan fasilitas negara bukan pada sikap pribadi pejabat terhadap kemewahan dan kepentingan pribadi."
       },
       {
         "teks": "Menjaga kedekatan dengan masyarakat meskipun memiliki kedudukan yang tinggi.",
         "bobot": 0,
-        "pembahasan": "Kedekatan dengan masyarakat itu baik, tetapi belum secara langsung menunjukkan kesederhanaan dan pengendalian diri dalam menggunakan jabatan."
+        "pembahasan": "Sedangkan pilihan ini lebih menunjukkan kedekatan dengan masyarakat. Meskipun baik, hal tersebut belum secara langsung menunjukkan kesederhanaan dan pengendalian diri dalam menggunakan jabatan."
       }
     ]
   },
@@ -310,27 +310,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menerima fasilitas tersebut selama tidak memengaruhi keputusan yang dibuat dalam menjalankan tugas.",
         "bobot": 0,
-        "pembahasan": "Penerimaan fasilitas tetap dapat menimbulkan konflik kepentingan meskipun dianggap tidak memengaruhi keputusan."
+        "pembahasan": "Pilihan ini kurang tepat karena penerimaan fasilitas tetap dapat menimbulkan konflik kepentingan meskipun dianggap tidak memengaruhi keputusan."
       },
       {
         "teks": "Menggunakan fasilitas tersebut seperlunya kemudian menyampaikan penggunaannya secara terbuka kepada instansi.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini belum tepat karena fasilitas tetap digunakan terlebih dahulu."
+        "pembahasan": "Pilihan ini juga belum tepat karena fasilitas tetap digunakan terlebih dahulu."
       },
       {
         "teks": "Mengembalikan fasilitas tersebut dan melaporkannya sesuai ketentuan apabila pemberian berkaitan dengan jabatan.",
         "bobot": 5,
-        "pembahasan": "Baharuddin Lopa meneladankan keteguhan prinsip, kejujuran, dan independensi. Dengan mengembalikan dan melaporkan fasilitas tersebut, pejabat menjaga diri dari keuntungan pribadi, menghindari konflik kepentingan, dan bertindak sesuai ketentuan."
+        "pembahasan": "Keteladanan Baharuddin Lopa menunjukkan nilai integritas berupa keteguhan prinsip, kejujuran, dan sikap menjaga independensi dalam menjalankan jabatan. Pemberian dari pihak yang memiliki kepentingan dengan instansi dapat menimbulkan konflik kepentingan atau kesan adanya perlakuan khusus sehingga perlu ditangani secara hati-hati. Pilihan ini paling tepat karena pejabat mengembalikan fasilitas tersebut sekaligus melaporkannya sesuai ketentuan. Tindakan ini menunjukkan bahwa pejabat menjaga dirinya dari keuntungan pribadi yang berkaitan dengan jabatan dan tetap menjalankan prosedur yang berlaku. Oleh karena itu, pilihan ini paling mencerminkan integritas seperti keteladanan Baharuddin Lopa karena menjaga independensi, menghindari konflik kepentingan, dan bertindak sesuai ketentuan."
       },
       {
         "teks": "Menyerahkan fasilitas tersebut kepada instansi agar dapat dimanfaatkan untuk kepentingan bersama.",
         "bobot": 0,
-        "pembahasan": "Manfaatnya memang dialihkan kepada instansi, tetapi persoalan asal pemberian dan potensi konflik kepentingan belum terselesaikan."
+        "pembahasan": "Pilihan ini memang mengalihkan manfaat kepada instansi, tetapi belum menyelesaikan persoalan mengenai asal pemberian dan potensi konflik kepentingan."
       },
       {
         "teks": "Memastikan pihak pemberi tidak meminta keuntungan tertentu sebelum memutuskan menerima fasilitas tersebut.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini terlihat hati-hati, tetapi masih membuka kemungkinan menerima fasilitas jika dianggap tidak disertai permintaan tertentu."
+        "pembahasan": "Pilihan ini terlihat hati-hati, tetapi masih membuka kemungkinan menerima fasilitas apabila dianggap tidak disertai permintaan tertentu."
       }
     ]
   },
@@ -340,27 +340,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Melanjutkan penilaian karena sebagian nilai sudah diberikan sebelum hubungan tersebut diketahui.",
         "bobot": 0,
-        "pembahasan": "Nilai yang sudah diberikan tidak menghapus konflik kepentingan. Setelah hubungan tersebut diketahui, melanjutkan penilaian membuat objektivitas proses diragukan."
+        "pembahasan": "Pilihan ini masih membiarkan pejabat yang memiliki konflik kepentingan terlibat dalam penilaian."
       },
       {
         "teks": "Mengundurkan diri dari penilaian berikutnya dengan tetap mempertahankan nilai yang sudah diberikan.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini hanya mencegah konflik pada tahap berikutnya. Nilai yang sudah diberikan tetap berpotensi dipengaruhi kepentingan pribadi."
+        "pembahasan": "Pilihan ini hanya menambah proses penilaian tanpa menghilangkan konflik kepentingan."
       },
       {
         "teks": "Menyelesaikan penilaian lalu menjelaskan hubungan tersebut ketika pemenang tender diumumkan.",
         "bobot": 0,
-        "pembahasan": "Pengungkapan ini terlambat karena pejabat tetap ikut memengaruhi hasil saat memiliki konflik kepentingan."
+        "pembahasan": "Pilihan ini masih membiarkan pejabat yang memiliki konflik kepentingan terlibat dalam penilaian."
       },
       {
         "teks": "Mengungkapkan hubungan tersebut, mundur dari penilaian, dan meminta nilainya ditinjau pejabat lain.",
         "bobot": 5,
-        "pembahasan": "Integritas menuntut keterbukaan dan objektivitas. Pejabat mengungkapkan hubungannya, menarik diri dari proses, dan memastikan nilai yang telanjur diberikan diperiksa oleh pihak yang tidak berkepentingan."
+        "pembahasan": "Integritas pejabat publik menuntut sikap jujur, objektif, dan bebas dari kepentingan pribadi dalam menjalankan kewenangan. Ketika salah satu peserta tender merupakan perusahaan milik kerabat dekat, terdapat potensi konflik kepentingan yang dapat memengaruhi atau menimbulkan keraguan terhadap objektivitas proses. Pilihan ini paling tepat karena pejabat mengungkapkan hubungan tersebut secara terbuka dan menarik diri dari proses penentuan pemenang. Tindakan ini menjaga transparansi sekaligus memastikan keputusan tetap independen. Karena itu, pilihan ini paling mencerminkan integritas melalui transparansi, objektivitas, dan penghindaran konflik kepentingan."
       },
       {
         "teks": "Mengubah nilai perusahaan kerabatnya menjadi lebih rendah agar tidak terkesan memihak.",
         "bobot": 0,
-        "pembahasan": "Menurunkan nilai tanpa dasar penilaian juga tidak objektif dan merugikan peserta, sedangkan konflik kepentingannya tetap ada."
+        "pembahasan": "Pilihan ini memang menyerahkan keputusan kepada mayoritas, tetapi pejabat masih berada dalam proses yang berpotensi dipengaruhi kepentingan pribadi."
       }
     ]
   },
