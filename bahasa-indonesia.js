@@ -50,7 +50,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Kebijakan pemerintah diarahkan untuk meningkatkan pertumbuhan ekonomi.",
         "bobot": 5,
-        "pembahasan": "Paragraf di atas secara keseluruhan menjelaskan bagaimana berbagai kebijakan pemerintah, termasuk insentif pajak dan pengembangan infrastruktur, diarahkan untuk meningkatkan pertumbuhan ekonomi. Oleh karena itu, pilihan ini paling tepat karena merangkum inti dari seluruh paragraf."
+        "pembahasan": "Paragraf di atas secara keseluruhan menjelaskan bagaimana berbagai kebijakan pemerintah, termasuk insentif pajak dan pengembangan infrastruktur, diarahkan untuk meningkatkan pertumbuhan ekonomi. Oleh karena itu, pilihan yang mengatakan bahwa kebijakan pemerintah diarahkan untuk meningkatkan pertumbuhan ekonomi adalah yang paling tepat karena merangkum inti dari seluruh paragraf."
       },
       {
         "teks": "Peningkatan investasi dapat menciptakan lapangan kerja baru di sektor industri kreatif.",
@@ -130,7 +130,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Pelaksanaan evaluasi kinerja berbasis kompetensi kualitatif mutlak menuntut kesiapan infrastruktur pendampingan agar tidak menimbulkan bias yang merugikan SDM.",
         "bobot": 5,
-        "pembahasan": "Kesimpulan merupakan hasil penalaran menyeluruh dari fakta-fakta yang disajikan, bukan sekadar mengulang satu kalimat tertentu di dalam teks. Paragraf tersebut secara sistematis memaparkan dua sisi, yaitu kelebihan metode evaluasi kualitatif yang komprehensif (kalimat 1 dan 2) yang dihadapkan langsung dengan kendala pelaksanaannya akibat kurangnya waktu dan infrastruktur pendampingan (kalimat 3, 4, dan 5). Pilihan ini merupakan konklusi logis yang paling kokoh karena sukses merangkum keseluruhan teks dengan menghubungkan gagasan utama dan risikonya."
+        "pembahasan": "Kesimpulan merupakan hasil penalaran menyeluruh dari fakta-fakta yang disajikan, bukan sekadar mengulang satu kalimat tertentu di dalam teks. Paragraf tersebut secara sistematis memaparkan dua sisi mata uang: kelebihan metode evaluasi kualitatif yang komprehensif (kalimat 1 dan 2) yang dihadapkan langsung dengan kendala pelaksanaannya akibat kurangnya waktu dan infrastruktur pendampingan (kalimat 3, 4, dan 5). Pilihan ini merupakan konklusi logis yang paling kokoh karena sukses merangkum keseluruhan teks dengan menghubungkan gagasan utama dan risikonya."
       },
       {
         "teks": "Metode evaluasi kualitatif lebih komprehensif dibandingkan kuantitatif karena mampu mengukur kemampuan adaptasi dan kolaborasi karyawan modern.",
@@ -190,7 +190,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(1)",
         "bobot": 5,
-        "pembahasan": "Kalimat (1) memuat gagasan utama mengenai peran penting kemampuan pemimpin operasional dalam menjaga daya tahan perusahaan. Paragraf ini berpola deduktif karena pokok pikiran diletakkan di awal, lalu dijabarkan melalui kalimat (2) tentang agilitas tim, kalimat (3) tentang pengawasan teknologi distribusi, dan kalimat (4) tentang kolaborasi lintas divisi."
+        "pembahasan": "Pilihan ini paling tepat karena paragraf tersebut dikembangkan dengan pola deduktif yang meletakkan pokok pikiran utamanya di awal teks. Kalimat (1) memuat gagasan utama mengenai peran krusial seorang pemimpin operasional dalam menjaga daya tahan perusahaan, yang kemudian dijabarkan secara spesifik melalui kalimat (2) tentang agilitas tim, kalimat (3) tentang pengawasan teknologi distribusi, dan kalimat (4) tentang dorongan kolaborasi lintas divisi."
       },
       {
         "teks": "(2)",
@@ -210,7 +210,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(5)",
         "bobot": 0,
-        "pembahasan": "Kalimat (5) merupakan jebakan karena strukturnya sangat menyerupai kesimpulan akhir, tetapi bukan gagasan yang menjadi dasar pengembangan paragraf."
+        "pembahasan": "Pilihan ini yang merujuk pada kalimat (5) merupakan jebakan karena strukturnya sangat menyerupai sebuah kesimpulan akhir."
       }
     ]
   },
@@ -305,7 +305,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Transisi menuju model kerja hibrida menuntut perusahaan untuk mendefinisikan ulang indikator produktivitas karyawan secara lebih komprehensif. (2) Selama ini, sebagian besar manajer mengukur kinerja tim semata-mata berdasarkan tingkat kehadiran fisik dan pemenuhan jam kerja di kantor. (3) Padahal, dalam ekosistem kerja yang mengutamakan fleksibilitas, parameter kuantitatif tersebut tidak lagi relevan untuk menilai kualitas <i>output</i> yang dihasilkan secara objektif. (4) Oleh karena itu, pengintegrasian perangkat lunak manajemen proyek berbasis komputasi awan mulai masif dilakukan guna melacak pencapaian target spesifik tiap individu secara <i>real-time</i>. (5) Pergeseran paradigma evaluasi ini pada akhirnya mendorong terciptanya budaya kerja yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran.\n\nGagasan utama paragraf tersebut adalah ...",
+    "soal": "(1) Transisi menuju model kerja hibrida menuntut perusahaan untuk mendefinisikan ulang indikator produktivitas karyawan secara lebih komprehensif. (2) Selama ini, sebagian besar manajer mengukur kinerja tim semata-mata berdasarkan tingkat kehadiran fisik dan pemenuhan jam kerja di kantor. (3) Padahal, dalam ekosistem kerja yang mengutamakan fleksibilitas, parameter kuantitatif tersebut tidak lagi relevan untuk menilai kualitas <i>output</i> yang dihasilkan secara objektif. (4) Oleh karena itu, pengintegrasian perangkat lunak manajemen proyek berbasis komputasi awan mulai masif dilakukan guna melacak pencapaian target spesifik tiap individu secara <i>real-time</i>. (5) Pergeseran paradigma evaluasi ini pada akhirnya mendorong terciptanya budaya kerja yang lebih berorientasi pada hasil nyata dibandingkan sekadar unjuk kehadiran.\n\nManakah kalimat di bawah ini yang merupakan gagasan utama paragraf tersebut ...",
     "opsi": [
       {
         "teks": "Pengintegrasian perangkat lunak manajemen proyek guna melacak pencapaian target karyawan secara <i>real-time</i>.",
@@ -380,7 +380,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Akses layanan keuangan digital yang tidak dibarengi kecakapan manajemen risiko memicu kerentanan ekonomi pada generasi muda.",
         "bobot": 5,
-        "pembahasan": "Paragraf tersebut secara utuh memaparkan sebuah paradoks, yaitu adanya kemudahan akses yang meningkatkan inklusi keuangan (kalimat 1 dan 2), tetapi menjadi bumerang berupa kerentanan ekonomi karena minimnya pemahaman risiko (kalimat 3, 4, dan 5). Pilihan ini paling tepat karena menggabungkan premis positif dan negatif tersebut menjadi satu kesimpulan yang utuh."
+        "pembahasan": "Paragraf tersebut secara utuh memaparkan sebuah paradoks, yaitu adanya kemudahan akses yang meningkatkan inklusi keuangan (kalimat 1 dan 2), tetapi menjadi bumerang berupa kerentanan ekonomi karena minimnya pemahaman risiko (kalimat 3, 4, dan 5). Pilihan ini secara sempurna menggabungkan premis positif dan negatif tersebut menjadi sebuah simpulan mutlak."
       },
       {
         "teks": "Literasi keuangan digital yang rendah menyebabkan generasi produktif terjebak dalam utang berbunga tinggi di platform pinjaman daring.",
@@ -395,7 +395,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "(1) Keberhasilan peluncuran <b>merek</b> eksklusif terbaru berdampak sangat positif pada profitabilitas perusahaan secara keseluruhan. (2) Pada kuartal ketiga tahun ini, nilai valuasi pasar anak perusahaan ditargetkan mampu menembus angka belasan <b>miliar</b> rupiah. (3) Meskipun demikian, tim riset tetap diwajibkan untuk melakukan <b>analisa</b> pasar secara berkala guna memantau pergerakan taktis kompetitor. (4) Hasil pemantauan tersebut nantinya akan disajikan dalam bentuk laporan <b>survei</b> yang komprehensif kepada jajaran direksi. (5) Langkah preventif ini dinilai sangat krusial agar <b>fondasi</b> bisnis tetap kokoh di tengah ancaman resesi ekonomi global.\n\nKata bercetak tebal pada teks di atas yang tidak baku adalah ...",
+    "soal": "(1) Keberhasilan peluncuran <b>merek</b> eksklusif terbaru berdampak sangat positif pada profitabilitas perusahaan secara keseluruhan. (2) Pada kuartal ketiga tahun ini, nilai valuasi pasar anak perusahaan ditargetkan mampu menembus angka belasan <b>miliar</b> rupiah. (3) Meskipun demikian, tim riset tetap diwajibkan untuk melakukan <b>analisa</b> pasar secara berkala guna memantau pergerakan taktis kompetitor. (4) Hasil pemantauan tersebut nantinya akan disajikan dalam bentuk laporan <b>survei</b> yang komprehensif kepada jajaran direksi. (5) Langkah preventif ini dinilai sangat krusial agar <b>fondasi</b> bisnis tetap kokoh di tengah ancaman resesi ekonomi global.\n\nManakah kata bercetak tebal pada teks di atas yang merupakan kata tidak baku ...",
     "opsi": [
       {
         "teks": "Miliar (kalimat 2).",
@@ -460,7 +460,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "(3)",
         "bobot": 5,
-        "pembahasan": "Penulisan <i>jeruk Bali</i> pada kalimat (3) salah dan seharusnya ditulis dengan huruf kecil, yaitu <i>jeruk bali</i>. Menurut EYD, nama geografi yang menjadi bagian dari nama jenis, seperti jeruk bali, kacang bogor, dan bika ambon, tidak ditulis dengan huruf kapital."
+        "pembahasan": "Pilihan ini paling tepat karena penulisan <i>jeruk Bali</i> pada kalimat tersebut salah dan seharusnya ditulis menggunakan huruf kecil sepenuhnya menjadi <i>jeruk bali</i>. Berdasarkan kaidah EYD V, nama geografi yang difungsikan sebagai penunjuk nama jenis biologi/makanan (seperti <i>jeruk bali</i>, kacang bogor, bika ambon) tidak boleh ditulis dengan awalan kapital pada unsur geografinya."
       },
       {
         "teks": "(1)",
@@ -550,7 +550,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Efektivitas rumput laut merah dalam menekan emisi metana ternak belum diimbangi oleh jaminan keamanan produk pangan dan kelestarian lingkungan dalam rantai penerapannya.",
         "bobot": 5,
-        "pembahasan": "Simpulan yang tepat menggabungkan seluruh informasi penting: penurunan emisi metana hingga delapan puluh persen (kalimat 1–2), risiko residu karsinogenik pada pangan (kalimat 3), serta dampak terhadap ozon dan atmosfer (kalimat 4–5)."
+        "pembahasan": "Kesimpulan yang tepat tidak sekadar mengulang satu kalimat tertentu, melainkan menggabungkan seluruh informasi penting yang tersebar di dalam teks, yaitu keberhasilan penekanan emisi metana sebesar delapan puluh persen (kalimat 1-2), ancaman residu karsinogenik pada pangan (kalimat 3), dan emisi perusak ozon dari proses industrinya (kalimat 4-5). Pilihan ini merupakan simpulan yang paling komprehensif karena mampu memadukan aspek efektivitas reduksi gas metana dengan dua konsekuensi negatif yang belum terselesaikan, yakni keamanan rantai pangan dan kelestarian atmosfer lingkungan."
       },
       {
         "teks": "Pemanfaatan rumput laut merah sebagai suplemen pakan baru dapat mereduksi gas metana secara maksimal apabila residu bromoform pada daging dan susu berhasil dieliminasi.",
@@ -605,7 +605,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "Manakah kalimat di bawah ini yang tidak efektif?",
+    "soal": "Manakah kalimat di bawah ini yang merupakan kalimat tidak efektif ...",
     "opsi": [
       {
         "teks": "Pemerintah daerah mengalokasikan dana darurat guna memitigasi dampak banjir bandang di sepanjang daerah aliran sungai.",
