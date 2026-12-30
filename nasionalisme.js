@@ -10,27 +10,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mendorong rasa persatuan dengan mengedepankan kesamaan di antara warga negara.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini tampak positif, tetapi mengabaikan keragaman yang ada, sehingga dapat menyingkirkan atau mengabaikan kelompok yang berbeda."
+        "pembahasan": "Pilihan ini, yang mendorong rasa persatuan dengan mengedepankan kesamaan di antara warga negara, tampak positif, tetapi mengabaikan keragaman yang ada, sehingga dapat menyingkirkan atau mengabaikan kelompok yang berbeda."
       },
       {
         "teks": "Menggunakan semangat nasionalisme untuk melindungi kepentingan nasional secara tegas.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini juga terlihat baik, tetapi pendekatan yang terlalu tegas bisa menjadi eksklusif dan malah memicu ketegangan dengan kelompok lain."
+        "pembahasan": "Pilihan ini, yang menggunakan semangat nasionalisme untuk melindungi kepentingan nasional secara tegas, juga terlihat baik, tetapi pendekatan yang terlalu tegas bisa menjadi eksklusif dan malah memicu ketegangan dengan kelompok lain."
       },
       {
         "teks": "Menerapkan nasionalisme inklusif yang cenderung mengurangi kemungkinan perpecahan.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena nasionalisme yang inklusif memastikan bahwa semua kelompok dalam masyarakat merasa dihargai dan diterima, sehingga meminimalkan potensi konflik dan memperkuat kerukunan sosial."
+        "pembahasan": "Pilihan ini paling tepat karena praktik nasionalisme yang inklusif yang cenderung mengurangi kemungkinan perpecahan. Nasionalisme yang inklusif memastikan bahwa semua kelompok dalam masyarakat merasa dihargai dan diterima, sehingga meminimalkan potensi konflik dan memperkuat kerukunan sosial."
       },
       {
         "teks": "Meningkatkan kesadaran akan pentingnya identitas nasional di atas identitas lain.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berisiko menimbulkan perpecahan dengan mengutamakan satu identitas tertentu, sehingga mengabaikan keragaman yang ada."
+        "pembahasan": "Pilihan ini, yang meningkatkan kesadaran akan pentingnya identitas nasional di atas identitas lain, berisiko menimbulkan perpecahan dengan mengutamakan satu identitas tertentu, sehingga mengabaikan keragaman yang ada."
       },
       {
         "teks": "Menjunjung tinggi nilai-nilai nasionalisme dengan menekankan pentingnya loyalitas pada negara.",
         "bobot": 0,
-        "pembahasan": "Loyalitas pada negara tampak positif, tetapi jika terlalu ditekankan, hal itu dapat menyebabkan eksklusivitas dan pengabaian terhadap keragaman sosial yang seharusnya dihargai dalam masyarakat yang inklusif."
+        "pembahasan": "Pilihan ini, yang menekankan pentingnya loyalitas pada negara, bisa tampak positif, tetapi jika terlalu ditekankan, dapat menyebabkan eksklusivitas dan pengabaian terhadap keragaman sosial yang seharusnya dihargai dalam masyarakat yang inklusif."
       }
     ]
   },
@@ -70,27 +70,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mendorong masyarakat untuk menjunjung tinggi hak asasi manusia.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih berkaitan dengan penghormatan terhadap hak-hak individu daripada upaya menjaga persatuan secara langsung."
+        "pembahasan": "Pilihan ini, yang menekankan pada pentingnya menjunjung tinggi hak asasi manusia, lebih berkaitan dengan penghormatan terhadap hak-hak individu daripada upaya menjaga persatuan secara langsung."
       },
       {
         "teks": "Mendorong masyarakat untuk bersikap toleran terhadap perbedaan.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena toleransi merupakan inti dalam menjaga persatuan di masyarakat yang beragam seperti Indonesia. Toleransi memungkinkan individu untuk menerima dan menghormati perbedaan yang ada, sehingga mencegah terjadinya konflik dan memelihara harmoni."
+        "pembahasan": "Pilihan ini paling tepat karena mendorong masyarakat untuk bersikap toleran terhadap perbedaan, sedangkan toleransi merupakan inti dalam menjaga persatuan di masyarakat yang beragam seperti Indonesia. Toleransi memungkinkan individu untuk menerima dan menghormati perbedaan yang ada, sehingga mencegah terjadinya konflik dan memelihara harmoni. Oleh karena itu, pilihan ini adalah jawaban yang paling relevan dan tepat dalam konteks menjaga persatuan di tengah keragaman masyarakat Indonesia."
       },
       {
         "teks": "Menjaga keadilan sosial bagi seluruh rakyat Indonesia.",
         "bobot": 0,
-        "pembahasan": "Keadilan sosial merupakan nilai yang penting dalam menciptakan kesejahteraan bersama, tetapi tidak sekuat toleransi dalam konteks menjaga persatuan."
+        "pembahasan": "Pilihan ini, yang berfokus pada menjaga keadilan sosial, adalah nilai yang penting dalam menciptakan kesejahteraan bersama, tetapi tidak sekuat toleransi dalam konteks menjaga persatuan."
       },
       {
         "teks": "Menginspirasi semangat gotong royong dalam kehidupan sehari-hari.",
         "bobot": 0,
-        "pembahasan": "Semangat gotong royong memang penting dalam kerja sama sosial, tetapi tidak secara langsung berhubungan dengan toleransi yang diperlukan untuk menjaga persatuan."
+        "pembahasan": "Pilihan ini, yang menginspirasi semangat gotong royong, meskipun penting dalam kerja sama sosial, tidak secara langsung berhubungan dengan toleransi yang diperlukan untuk menjaga persatuan."
       },
       {
         "teks": "Mendorong rasa bangga terhadap identitas nasional.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkontribusi pada persatuan dengan membangun kebanggaan kolektif, tetapi lebih berfokus pada identitas nasional daripada tindakan konkret dalam menerima dan menghargai perbedaan."
+        "pembahasan": "Pilihan ini, yang mendorong rasa bangga terhadap identitas nasional, berkontribusi pada persatuan dengan membangun kebanggaan kolektif, tetapi lebih berfokus pada identitas nasional daripada tindakan konkret dalam menerima dan menghargai perbedaan."
       }
     ]
   },
@@ -110,7 +110,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyaring pengaruh budaya asing dengan tetap menjaga nilai luhur bangsa.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini tepat karena bela negara dalam bidang sosial budaya dapat diwujudkan dengan menjaga ketahanan budaya bangsa dari pengaruh yang bertentangan dengan nilai luhur Indonesia. Sikap ini menunjukkan sikap terbuka sekaligus selektif dalam menjaga ketahanan budaya bangsa."
+        "pembahasan": "Pilihan ini paling tepat karena bela negara dalam bidang sosial budaya dapat diwujudkan dengan menjaga ketahanan budaya bangsa dari pengaruh yang bertentangan dengan nilai luhur Indonesia. Oleh karena itu, pilihan ini paling tepat karena menunjukkan sikap terbuka sekaligus selektif dalam menjaga ketahanan budaya bangsa."
       },
       {
         "teks": "Memperluas pengenalan budaya Indonesia untuk memperkuat pengakuan dunia.",
@@ -140,7 +140,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengajarkan sejarah nasional dari berbagai sudut pandang untuk memastikan inklusivitas.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat. Dengan mengajarkan sejarah dari berbagai sudut pandang, pendidikan dapat memastikan bahwa semua kelompok merasa diakui dan dihargai, sehingga mengurangi potensi nasionalisme berlebihan dan diskriminasi."
+        "pembahasan": "Mengajarkan sejarah nasional dari berbagai sudut pandang untuk memastikan inklusivitas. Dengan mengajarkan sejarah dari berbagai sudut pandang, pendidikan dapat memastikan bahwa semua kelompok merasa diakui dan dihargai, sehingga mengurangi potensi nasionalisme berlebihan dan diskriminasi."
       },
       {
         "teks": "Menciptakan lingkungan pendidikan yang mendukung dialog antarkelompok budaya.",
@@ -380,7 +380,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mencari kesepakatan agar kegiatan tetap berjalan dan persatuan warga terjaga.",
         "bobot": 5,
-        "pembahasan": "Nasionalisme tercermin dalam sikap menjaga persatuan, menghargai perbedaan, dan mengutamakan kepentingan bersama. Pada soal, perbedaan pendapat mengenai kegiatan hari nasional sudah mulai mengganggu hubungan antarwarga. Karena itu, diperlukan penyelesaian yang dapat mempertemukan berbagai pandangan sekaligus menjaga kebersamaan. Pilihan ini paling tepat karena mencari kesepakatan agar kegiatan kebangsaan tetap terlaksana dan persatuan warga tetap terpelihara. Sikap tersebut menunjukkan kesediaan bermusyawarah serta menempatkan kepentingan bersama di atas kehendak masing-masing."
+        "pembahasan": "Nasionalisme tercermin dalam sikap menjaga persatuan, menghargai perbedaan, dan mengutamakan kepentingan bersama. Pada soal, perbedaan pendapat mengenai kegiatan hari nasional sudah mulai mengganggu hubungan antarwarga. Pilihan ini paling tepat karena mencari kesepakatan agar kegiatan kebangsaan tetap terlaksana dan persatuan warga tetap terpelihara. Sikap tersebut menunjukkan kesediaan bermusyawarah serta menempatkan kepentingan bersama di atas kehendak masing-masing. Karena itu, diperlukan penyelesaian yang dapat mempertemukan berbagai pandangan sekaligus menjaga kebersamaan."
       },
       {
         "teks": "Menyesuaikan kegiatan dengan berbagai pandangan yang berkembang.",
@@ -405,7 +405,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengemas pertunjukan seni daerah agar lebih menarik bagi peserta.",
         "bobot": 5,
-        "pembahasan": "Nasionalisme tidak hanya ditunjukkan dengan mempertahankan budaya daerah, tetapi juga dengan menjaga agar budaya tersebut tetap dikenal, dihargai, dan relevan bagi generasi muda. Pada soal, masalah utamanya adalah pertunjukan seni daerah dianggap kurang diminati. Karena itu, sikap yang diperlukan adalah upaya membuat seni daerah tetap mendapat tempat sekaligus menarik perhatian peserta. Pilihan ini paling sesuai karena mengemas pertunjukan secara lebih menarik dapat mendekatkan seni daerah dengan minat generasi muda. Upaya ini menunjukkan bahwa pelestarian budaya dapat dilakukan melalui penyajian yang kreatif dengan tetap menjaga nilai budayanya."
+        "pembahasan": "Nasionalisme tidak hanya ditunjukkan dengan mempertahankan budaya daerah, tetapi juga dengan menjaga agar budaya tersebut tetap dikenal, dihargai, dan relevan bagi generasi muda. Pada soal, masalah utamanya adalah pertunjukan seni daerah dianggap kurang diminati. Pilihan ini paling sesuai karena mengemas pertunjukan secara lebih menarik dapat mendekatkan seni daerah dengan minat generasi muda. Upaya ini menunjukkan bahwa pelestarian budaya dapat dilakukan melalui penyajian yang kreatif dengan tetap menjaga nilai budayanya. Karena itu, sikap yang diperlukan adalah upaya membuat seni daerah tetap mendapat tempat sekaligus menarik perhatian peserta."
       },
       {
         "teks": "Menjelaskan nilai budaya pertunjukan tersebut kepada panitia.",
@@ -670,27 +670,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menjadikan kekuatan ekonomi sebagai dasar utama dalam menghadapi pemerintahan kolonial.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini tetap menempatkan kekuatan ekonomi sebagai dasar utama, padahal perjuangan Sarekat Islam sudah meluas ke bidang sosial dan kebangsaan."
+        "pembahasan": "Pilihan ini kurang tepat karena tetap menempatkan kekuatan ekonomi sebagai dasar utama perjuangan, padahal perkembangan Sarekat Islam sudah meluas ke bidang sosial dan kebangsaan."
       },
       {
         "teks": "Berkembang dari kepentingan kelompok menuju gerakan massa yang membawa kepentingan masyarakat lebih luas.",
         "bobot": 5,
-        "pembahasan": "Sarekat Islam berkembang dari Sarekat Dagang Islam yang beranggotakan pedagang menjadi organisasi massa dengan anggota dari berbagai lapisan. Kegiatannya meluas dari perdagangan ke persoalan sosial, pendidikan, keagamaan, dan kebangsaan. Ini menandai makin luasnya partisipasi masyarakat dalam pergerakan nasional."
+        "pembahasan": "Perkembangan Sarekat Islam menunjukkan perubahan penting dalam pola pergerakan nasional Indonesia. Organisasi ini berkembang dari Sarekat Dagang Islam yang pada awalnya memiliki latar belakang ekonomi dan beranggotakan kalangan pedagang. Setelah berkembang menjadi Sarekat Islam, keanggotaannya tidak lagi terbatas pada pedagang, tetapi meluas ke berbagai lapisan masyarakat. Tujuan dan kegiatannya juga berkembang dari kepentingan perdagangan menuju persoalan sosial, pendidikan, keagamaan, hingga kebangsaan. Perubahan tersebut membuat Sarekat Islam tumbuh menjadi salah satu organisasi massa besar pada masa pergerakan nasional. Pilihan ini paling tepat karena menggambarkan perubahan dari gerakan yang semula berangkat dari kepentingan kelompok tertentu menuju organisasi massa yang membawa kepentingan masyarakat secara lebih luas. Hal ini menjadi salah satu ciri penting perkembangan pergerakan nasional, yaitu semakin luasnya partisipasi masyarakat dan tumbuhnya kesadaran bersama untuk memperjuangkan kepentingan yang melampaui kelompok asal."
       },
       {
         "teks": "Memusatkan perjuangan pada persatuan pedagang pribumi untuk menghadapi persaingan ekonomi kolonial.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini masih berfokus pada persatuan pedagang pribumi, padahal keanggotaan Sarekat Islam kemudian tidak terbatas pada pedagang."
+        "pembahasan": "Pilihan ini juga masih berfokus pada persatuan pedagang pribumi, sedangkan keanggotaan Sarekat Islam kemudian tidak terbatas pada kalangan pedagang."
       },
       {
         "teks": "Memperluas organisasi agar semakin banyak masyarakat memperoleh perlindungan dalam kegiatan ekonomi.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkaitan dengan perluasan organisasi, tetapi terlalu menekankan perlindungan ekonomi sehingga belum menggambarkan perubahan arah gerakan secara menyeluruh."
+        "pembahasan": "Pilihan ini memang berkaitan dengan perluasan organisasi, tetapi terlalu menekankan perlindungan dalam kegiatan ekonomi sehingga belum menggambarkan perubahan arah gerakan secara menyeluruh."
       },
       {
         "teks": "Mengutamakan pembentukan jaringan sosial sebagai sarana memperkuat hubungan antarkelompok masyarakat.",
         "bobot": 0,
-        "pembahasan": "Hubungan sosial antarkelompok penting, tetapi pilihan ini belum menonjolkan perubahan menjadi gerakan massa dengan kepentingan sosial dan kebangsaan yang lebih luas."
+        "pembahasan": "Pilihan ini menunjukkan pentingnya hubungan sosial antarkelompok, tetapi belum menonjolkan perubahan Sarekat Islam menjadi gerakan massa dengan kepentingan sosial dan kebangsaan yang lebih luas."
       }
     ]
   },
@@ -700,27 +700,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Membangun kerja sama antarkelompok untuk memperluas perjuangan bersama.",
         "bobot": 0,
-        "pembahasan": "Kerja sama antarkelompok mendukung perjuangan, tetapi masih menekankan hubungan antarorganisasi, belum identitas bersama sebagai bangsa."
+        "pembahasan": "Pilihan ini kurang tepat karena kerja sama antarkelompok memang mendukung perjuangan, tetapi masih menekankan hubungan antarorganisasi. Inti perkembangan gerakan pemuda saat itu lebih jauh, yaitu mulai membangun identitas bersama sebagai bangsa Indonesia."
       },
       {
-        "teks": "Mempererat hubungan antarpemuda melalui pengenalan budaya daerah masing-masing.",
+        "teks": "Mengurangi sekat kedaerahan untuk memperkuat hubungan antarpemuda.",
         "bobot": 0,
-        "pembahasan": "Pengenalan budaya daerah dapat mempererat hubungan antarpemuda, tetapi masih bertumpu pada identitas daerah dan belum menegaskan identitas nasional sebagai dasar perjuangan."
+        "pembahasan": "Pilihan ini kurang tepat karena mengurangi sekat kedaerahan merupakan bagian dari proses menuju persatuan. Namun, pilihan ini baru menunjukkan berkurangnya batas antardaerah, belum menegaskan munculnya identitas nasional sebagai dasar perjuangan."
       },
       {
         "teks": "Mengutamakan identitas nasional sebagai dasar perjuangan bersama.",
         "bobot": 5,
-        "pembahasan": "Dorongan PPPI menunjukkan bahwa pemuda tidak lagi menjadikan asal daerah sebagai identitas utama, tetapi menempatkan kebangsaan Indonesia sebagai dasar perjuangan. Semangat ini menguat dalam Sumpah Pemuda: satu tanah air, satu bangsa, dan satu bahasa persatuan."
+        "pembahasan": "Menjelang Kongres Pemuda II, banyak organisasi pemuda masih membawa identitas daerah masing-masing. Dorongan PPPI untuk memperkuat persatuan menunjukkan bahwa gerakan pemuda mulai berkembang dari kepentingan kelompok atau daerah menuju kesadaran sebagai satu bangsa Indonesia. Hal ini kemudian semakin kuat dalam Kongres Pemuda II yang menegaskan satu tanah air, satu bangsa, dan satu bahasa persatuan. Pilihan ini paling tepat karena menunjukkan perubahan utama dalam gerakan pemuda, yaitu tidak lagi menjadikan asal daerah sebagai identitas utama dalam perjuangan, tetapi menempatkan kebangsaan Indonesia sebagai dasar untuk mencapai tujuan bersama. Inilah makna penting yang mengarah pada semangat Sumpah Pemuda."
       },
       {
         "teks": "Menyatukan arah organisasi untuk memperkuat gerakan pemuda.",
         "bobot": 0,
-        "pembahasan": "Penyatuan arah organisasi lebih bersifat organisatoris dan belum menunjukkan perubahan kesadaran dari kedaerahan menuju kebangsaan."
+        "pembahasan": "Pilihan ini kurang tepat karena menyatukan arah organisasi berkaitan dengan koordinasi gerakan. Walaupun penting, hal tersebut lebih bersifat organisatoris dan belum menunjukkan perubahan kesadaran dari kedaerahan menuju kebangsaan."
       },
       {
         "teks": "Memperluas keterlibatan pemuda dalam kepentingan bangsa.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini terlalu umum dan tidak menjelaskan penguatan identitas nasional di atas ikatan kedaerahan."
+        "pembahasan": "Pilihan ini kurang tepat karena keterlibatan pemuda dalam kepentingan bangsa memang mencerminkan nasionalisme. Namun, pilihan ini terlalu umum dan tidak secara khusus menjelaskan perubahan yang terjadi menjelang Kongres Pemuda II, yaitu penguatan identitas nasional di atas ikatan kedaerahan."
       }
     ]
   },
@@ -730,27 +730,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memanfaatkan dukungan Jepang untuk mempercepat kemerdekaan.",
         "bobot": 0,
-        "pembahasan": "Penggunaan rumah Maeda tidak berarti kemerdekaan terjadi karena dukungan Jepang. Keputusan memproklamasikan kemerdekaan tetap berasal dari tokoh-tokoh Indonesia."
+        "pembahasan": "Pilihan ini kurang tepat karena penggunaan rumah Maeda tidak berarti kemerdekaan Indonesia terjadi karena dukungan Jepang. Tempat tersebut memang membantu proses perumusan, tetapi keputusan untuk memproklamasikan kemerdekaan tetap berasal dari tokoh-tokoh Indonesia."
       },
       {
         "teks": "Mencari tempat netral untuk menyatukan pandangan antartokoh.",
         "bobot": 0,
-        "pembahasan": "Rumah Maeda terutama dipilih karena relatif aman, bukan untuk menyatukan perbedaan pandangan antartokoh."
+        "pembahasan": "Pilihan ini kurang tepat karena rumah Maeda bukan terutama dipilih untuk menyatukan perbedaan pandangan antartokoh. Perbedaan memang ada dalam proses menuju Proklamasi, tetapi fungsi utama tempat tersebut adalah menyediakan lokasi yang relatif aman untuk merumuskan naskah."
       },
       {
         "teks": "Memanfaatkan situasi secara strategis tanpa menyerahkan arah kemerdekaan.",
         "bobot": 5,
-        "pembahasan": "Para tokoh membaca situasi dengan cermat dan memanfaatkan tempat yang relatif aman, tetapi keputusan tentang kemerdekaan tetap berada di tangan bangsa Indonesia sendiri."
+        "pembahasan": "Pemilihan rumah Laksamana Maeda sebagai tempat merumuskan naskah Proklamasi menunjukkan bahwa para tokoh Indonesia mampu membaca situasi dengan cermat. Mereka memanfaatkan tempat yang relatif aman agar proses perumusan dapat berlangsung, tetapi keputusan mengenai kemerdekaan tetap ditentukan oleh bangsa Indonesia sendiri. Artinya, para tokoh menggunakan keadaan yang tersedia secara strategis tanpa menyerahkan arah perjuangan kepada pihak Jepang. Pilihan ini tepat karena menunjukkan sikap strategis para tokoh. Mereka memanfaatkan kondisi yang memungkinkan proses perumusan berjalan aman, tetapi tetap mempertahankan kemandirian dalam menentukan kemerdekaan Indonesia. Jadi, pilihan ini paling tepat karena menggambarkan kecermatan para tokoh dalam menggunakan situasi yang ada sekaligus tetap menjaga bahwa keputusan tentang kemerdekaan berada di tangan bangsa Indonesia sendiri."
       },
       {
         "teks": "Membangun hubungan dengan Jepang untuk menjaga proses kemerdekaan.",
         "bobot": 0,
-        "pembahasan": "Hubungan dengan Jepang bukan tujuan utama pemilihan tempat. Para tokoh tidak menyerahkan proses kemerdekaan kepada Jepang."
+        "pembahasan": "Pilihan ini kurang tepat karena hubungan dengan pihak Jepang bukan tujuan utama pemilihan tempat tersebut. Para tokoh tidak menyerahkan proses kemerdekaan kepada Jepang, melainkan tetap menjalankan keputusan sendiri sebagai bangsa yang ingin merdeka."
       },
       {
         "teks": "Menghindari tekanan pihak lain agar perumusan berjalan lancar.",
         "bobot": 0,
-        "pembahasan": "Keamanan memang menjadi pertimbangan, tetapi pilihan ini hanya menjelaskan alasan praktis dan belum menunjukkan kemandirian para tokoh dalam menentukan kemerdekaan."
+        "pembahasan": "Pilihan ini kurang tepat karena menghindari tekanan dan memilih tempat yang aman memang menjadi pertimbangan. Namun, pilihan ini hanya menjelaskan alasan praktis pemilihan tempat, belum menunjukkan makna yang lebih penting, yaitu kemampuan para tokoh memanfaatkan situasi tanpa kehilangan kemandirian dalam menentukan kemerdekaan."
       }
     ]
   },
@@ -760,17 +760,17 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memperkuat kepedulian antardaerah melalui kegiatan sosial bersama.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mencerminkan kepedulian, tetapi belum secara langsung menunjukkan pengutamaan identitas kebangsaan."
+        "pembahasan": "Pilihan ini memang mencerminkan kepedulian serta kerja sama, tetapi belum secara langsung menunjukkan pengutamaan identitas kebangsaan."
       },
       {
         "teks": "Mengutamakan kebutuhan masyarakat agar bantuan dapat diberikan secara efektif.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih menekankan efektivitas penyaluran bantuan daripada persatuan sebagai satu bangsa."
+        "pembahasan": "Pilihan ini lebih menekankan efektivitas penyaluran bantuan."
       },
       {
         "teks": "Membangun kerja sama pemuda untuk mempercepat pemulihan masyarakat terdampak.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mencerminkan kerja sama, tetapi belum secara langsung menunjukkan pengutamaan identitas kebangsaan."
+        "pembahasan": "Pilihan ini memang mencerminkan kepedulian serta kerja sama, tetapi belum secara langsung menunjukkan pengutamaan identitas kebangsaan."
       },
       {
         "teks": "Menjaga solidaritas nasional dengan memberikan kesempatan yang sama kepada setiap daerah.",
@@ -780,7 +780,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menempatkan identitas sebagai satu bangsa di atas kepentingan kedaerahan.",
         "bobot": 5,
-        "pembahasan": "Para pemuda tidak mendahulukan daerah asal, tetapi menentukan bantuan berdasarkan kebutuhan secara objektif. Ikatan kedaerahan tidak dijadikan dasar keputusan sehingga semangat satu bangsa tampak paling kuat."
+        "pembahasan": "Nilai utama Sumpah Pemuda dalam konteks ini adalah menempatkan identitas dan kepentingan sebagai satu bangsa di atas kepentingan daerah atau kelompok. Dalam kasus tersebut, para pemuda tidak mendahulukan daerah asal masing-masing, tetapi menentukan bantuan berdasarkan kebutuhan masyarakat secara objektif. Pilihan ini paling tepat karena menunjukkan bahwa ikatan kedaerahan tidak dijadikan dasar utama dalam mengambil keputusan. Dengan demikian, sikap tersebut paling kuat mencerminkan semangat persatuan dan satu bangsa sebagaimana nilai Sumpah Pemuda."
       }
     ]
   },
@@ -790,27 +790,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memakai kedua sebutan agar wisatawan lebih mudah mengenali lokasi.",
         "bobot": 0,
-        "pembahasan": "Penggunaan dua sebutan dapat membuat identitas resmi lokasi kurang tegas. Kemudahan bagi wisatawan dapat diberikan melalui penjelasan."
+        "pembahasan": "Pilihan ini kurang tepat karena penggunaan dua sebutan dapat membuat identitas resmi lokasi menjadi kurang tegas. Kemudahan bagi wisatawan tetap dapat diberikan melalui penjelasan tanpa mengubah nama resminya."
       },
       {
         "teks": "Mempertahankan nama resmi Indonesia disertai penjelasan bagi wisatawan.",
         "bobot": 5,
-        "pembahasan": "Nama resmi merupakan bagian dari identitas wilayah Indonesia sehingga perlu dipertahankan, sedangkan penjelasan tambahan membantu wisatawan memahaminya. Ini menunjukkan nasionalisme yang terbuka dan tidak kaku."
+        "pembahasan": "Nasionalisme tidak berarti menutup diri terhadap kebutuhan wisatawan asing, tetapi tetap menjaga identitas dan kepentingan bangsa dalam berhubungan dengan dunia luar. Dalam kasus ini, nama resmi lokasi merupakan bagian dari identitas wilayah Indonesia. Pilihan ini paling tepat karena menjaga identitas wilayah Indonesia sekaligus tetap mempertimbangkan kebutuhan wisatawan. Sikap ini menunjukkan nasionalisme yang terbuka dan tidak kaku. Karena itu, nama tersebut tetap perlu dipertahankan, sementara penjelasan tambahan dapat diberikan agar wisatawan tetap mudah memahaminya. Oleh karena itu, pilihan ini paling tepat karena mampu menjaga identitas nasional sekaligus menyesuaikan cara penyampaian kepada masyarakat internasional."
       },
       {
         "teks": "Memakai sebutan asing pada promosi namun tetap mencantumkan asal Indonesia.",
         "bobot": 0,
-        "pembahasan": "Mencantumkan asal Indonesia memang positif, tetapi sebutan asing sebagai nama utama tetap dapat mengaburkan identitas resmi lokasi."
+        "pembahasan": "Pilihan ini kurang tepat karena mencantumkan asal Indonesia memang positif, tetapi penggunaan sebutan asing sebagai nama utama tetap dapat mengaburkan identitas resmi lokasi tersebut."
       },
       {
         "teks": "Memilih sebutan yang paling dikenal agar promosi lebih efektif.",
         "bobot": 0,
-        "pembahasan": "Efektivitas promosi penting, tetapi tidak seharusnya mengorbankan identitas wilayah Indonesia demi lebih dikenal."
+        "pembahasan": "Pilihan ini kurang tepat karena efektivitas promosi penting, tetapi tidak seharusnya mengorbankan identitas wilayah Indonesia demi alasan lebih dikenal."
       },
       {
         "teks": "Menggunakan nama resmi Indonesia tanpa tambahan istilah lain.",
         "bobot": 0,
-        "pembahasan": "Mempertahankan nama resmi menghargai identitas nasional. Namun, tanpa penjelasan bagi wisatawan, penyampaian informasi menjadi kurang adaptif."
+        "pembahasan": "Pilihan ini kurang tepat karena mempertahankan nama resmi memang mencerminkan penghargaan terhadap identitas nasional. Namun, tidak memberi penjelasan kepada wisatawan membuat penyampaian informasi menjadi kurang adaptif. Nasionalisme tetap dapat berjalan bersama keterbukaan."
       }
     ]
   },
@@ -820,12 +820,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memberikan ruang kepada setiap kelompok untuk menjelaskan kepentingannya sebelum keputusan bersama ditetapkan.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menghargai aspirasi setiap kelompok, tetapi belum secara langsung mengatasi pengelompokan berdasarkan daerah."
+        "pembahasan": "Pilihan ini menunjukkan penghargaan terhadap aspirasi setiap kelompok, tetapi belum secara langsung mengatasi pengelompokan berdasarkan daerah."
       },
       {
         "teks": "Meminta perwakilan setiap daerah menyelesaikan perbedaan agar koordinasi antarkelompok kembali berjalan tertib.",
         "bobot": 0,
-        "pembahasan": "Cara ini dapat memperbaiki koordinasi, tetapi masih bertumpu pada perwakilan daerah sehingga batas antarkelompok tetap dipertahankan."
+        "pembahasan": "Pilihan ini dapat membantu memperbaiki koordinasi, tetapi penyelesaiannya masih bertumpu pada perwakilan daerah sehingga batas antarkelompok tetap dipertahankan."
       },
       {
         "teks": "Membagi tanggung jawab secara proporsional agar setiap kelompok memperoleh peran yang seimbang dalam kegiatan.",
@@ -835,12 +835,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mempertahankan pembagian kelompok yang ada sambil memperkuat komunikasi agar perbedaan tidak menimbulkan konflik.",
         "bobot": 0,
-        "pembahasan": "Hubungan antarkelompok dijaga, tetapi pola pengelompokan yang menjadi sumber masalah tetap dipertahankan."
+        "pembahasan": "Pilihan ini menjaga hubungan antarkelompok, tetapi tetap mempertahankan pola pengelompokan yang menjadi sumber masalah."
       },
       {
         "teks": "Menyusun tim secara lintas daerah dan menyepakati prioritas kerja yang dapat dijalankan seluruh anggota bersama.",
         "bobot": 5,
-        "pembahasan": "Tim lintas daerah langsung mengurangi sekat kedaerahan dan mengarahkan seluruh anggota pada prioritas bersama. Keberagaman tetap dihargai, tetapi tidak menghalangi persatuan."
+        "pembahasan": "Nasionalisme menumbuhkan kesadaran bahwa perbedaan latar belakang daerah tidak boleh mengalahkan identitas dan kepentingan bersama sebagai satu bangsa. Dalam kasus tersebut, masalah utamanya adalah munculnya pengelompokan berdasarkan daerah dan kecenderungan mempertahankan kepentingan kelompok sehingga kerja bersama terganggu. Pilihan ini paling tepat karena langsung mengurangi sekat kedaerahan melalui pembentukan tim lintas daerah sekaligus mengarahkan seluruh anggota pada prioritas yang disepakati bersama. Tindakan ini menunjukkan bahwa keberagaman tetap dihargai, tetapi tidak menjadi penghalang bagi persatuan. Dengan demikian, tindakan yang paling mencerminkan nasionalisme adalah membangun kerja lintas daerah dan mengarahkan seluruh anggota pada tujuan bersama."
       }
     ]
   },
@@ -850,27 +850,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menumbuhkan penghargaan terhadap keberanian pejuang sebagai teladan sikap rela berkorban bagi bangsa.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menghargai keberanian dan sikap rela berkorban pejuang sehingga lebih dekat dengan patriotisme."
+        "pembahasan": "Pilihan ini menunjukkan penghargaan terhadap keberanian dan sikap rela berkorban para pejuang sehingga lebih dekat dengan patriotisme."
       },
       {
         "teks": "Memperkuat kepedulian terhadap peninggalan sejarah sebagai bagian dari warisan budaya bangsa Indonesia.",
         "bobot": 0,
-        "pembahasan": "Kepedulian terhadap peninggalan sejarah lebih berkaitan dengan cinta tanah air dan pelestarian budaya."
+        "pembahasan": "Pilihan ini menunjukkan kepedulian terhadap peninggalan sejarah sebagai warisan bangsa sehingga lebih berkaitan dengan cinta tanah air dan pelestarian budaya."
       },
       {
         "teks": "Mendorong penghargaan terhadap keberagaman masyarakat sebagai bagian dari kehidupan bangsa Indonesia.",
         "bobot": 0,
-        "pembahasan": "Penghargaan terhadap keberagaman penting, tetapi belum secara langsung menunjukkan kesadaran persatuan nasional."
+        "pembahasan": "Pilihan ini menekankan penghargaan terhadap keberagaman masyarakat, yang penting dalam kehidupan bangsa, tetapi belum secara langsung menunjukkan kesadaran persatuan nasional."
       },
       {
         "teks": "Menumbuhkan kesadaran bahwa perjuangan bersama menjadi dasar untuk menjaga persatuan sebagai satu bangsa.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini menghubungkan perjuangan bersama pada masa lalu dengan kesadaran menjaga persatuan bangsa pada masa kini. Pemahaman sejarah berkembang menjadi kemauan menjaga kebersamaan sebagai satu bangsa."
+        "pembahasan": "Nasionalisme merupakan sikap yang menunjukkan kesadaran sebagai bagian dari satu bangsa serta kemauan untuk menjaga persatuan, identitas, dan kepentingan bersama. Pemahaman terhadap sejarah perjuangan penting karena generasi muda dapat melihat bahwa terbentuknya bangsa Indonesia merupakan hasil perjuangan bersama dari berbagai kelompok, daerah, dan latar belakang. Pemahaman tersebut diharapkan tidak berhenti pada pengetahuan sejarah, tetapi berkembang menjadi kesadaran untuk terus menjaga kebersamaan sebagai satu bangsa. Pilihan ini paling tepat karena menekankan hubungan antara perjuangan bersama pada masa lalu dengan kesadaran untuk menjaga persatuan bangsa pada masa kini. Hal tersebut paling kuat menunjukkan nasionalisme."
       },
       {
         "teks": "Membantu generasi muda memahami perkembangan bangsa melalui berbagai peristiwa sejarah yang telah terjadi.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih menekankan pemahaman sejarah sehingga masih berada pada aspek pengetahuan."
+        "pembahasan": "Pilihan ini lebih menekankan pemahaman sejarah dan perkembangan bangsa, sehingga masih berada pada aspek pengetahuan."
       }
     ]
   },
@@ -910,27 +910,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyepakati pola komunikasi bersama agar pekerjaan lebih teratur.",
         "bobot": 0,
-        "pembahasan": "Kesepakatan ini membuat pekerjaan lebih teratur, tetapi fokusnya pada efektivitas kerja, bukan membangun persatuan dari perbedaan latar belakang."
+        "pembahasan": "Pilihan ini kurang tepat karena menyepakati pola komunikasi bersama memang dapat membuat pekerjaan lebih teratur. Namun, fokus utamanya adalah efektivitas kerja, bukan membangun persatuan dari perbedaan latar belakang."
       },
       {
         "teks": "Memberi ruang pada kebiasaan berbeda selama pekerjaan tetap berjalan.",
         "bobot": 0,
-        "pembahasan": "Memberi ruang menunjukkan toleransi, tetapi sikap ini masih pasif dan belum menyelesaikan salah paham yang sudah terjadi."
+        "pembahasan": "Pilihan ini kurang tepat karena memberi ruang terhadap kebiasaan yang berbeda menunjukkan sikap toleran. Akan tetapi, sikap ini masih bersifat pasif dan belum menyelesaikan salah paham yang sudah terjadi."
       },
       {
         "teks": "Saling menyesuaikan cara komunikasi agar perbedaan tidak menghambat kebersamaan.",
         "bobot": 5,
-        "pembahasan": "Penyesuaian dilakukan oleh kedua pihak, bukan hanya Rendi. Perbedaan tetap dihargai dan semua pihak berusaha berkomunikasi serta bekerja sama dengan baik sehingga persatuan ditempatkan di atas perbedaan latar belakang."
+        "pembahasan": "Nasionalisme dalam kehidupan sehari-hari tidak hanya berarti mencintai bangsa, tetapi juga mampu menjaga persatuan di tengah perbedaan. Dalam kasus ini, perbedaan logat dan kebiasaan komunikasi telah menimbulkan salah paham. Inilah bentuk nasionalisme dalam kehidupan bersama yaitu menempatkan persatuan di atas perbedaan latar belakang. Pilihan ini paling tepat karena menunjukkan penyesuaian yang dilakukan oleh kedua pihak, bukan hanya Rendi. Sikap ini mencerminkan semangat persatuan karena perbedaan tetap dihargai, tetapi semua pihak juga berusaha mencari cara agar dapat berkomunikasi dan bekerja sama dengan baik. Karena itu, sikap yang paling tepat adalah saling menyesuaikan cara komunikasi, sehingga perbedaan tidak berubah menjadi jarak atau hambatan dalam kebersamaan. Dengan demikian, pilihan ini paling tepat karena mampu menyelesaikan masalah komunikasi sekaligus menjaga kebersamaan tanpa menghilangkan perbedaan yang ada."
       },
       {
         "teks": "Membantu Rendi mengikuti pola komunikasi yang biasa digunakan tim.",
         "bobot": 0,
-        "pembahasan": "Penyesuaian lebih banyak dibebankan kepada Rendi, padahal semangat nasionalisme menekankan saling memahami, bukan menuntut satu pihak mengikuti mayoritas."
+        "pembahasan": "Pilihan ini kurang tepat karena penyesuaian lebih banyak dibebankan kepada Rendi. Padahal, semangat nasionalisme dalam keberagaman menekankan kebersamaan dan saling memahami, bukan menuntut satu pihak mengikuti kebiasaan kelompok mayoritas."
       },
       {
         "teks": "Menghargai kebiasaan masing-masing untuk menjaga hubungan profesional.",
         "bobot": 0,
-        "pembahasan": "Saling menghargai itu penting, tetapi belum cukup untuk mengatasi salah paham yang sudah muncul."
+        "pembahasan": "Pilihan ini kurang tepat karena saling menghargai merupakan sikap yang baik dan penting dalam hubungan profesional. Namun, hanya menghargai kebiasaan masing-masing belum cukup untuk mengatasi salah paham yang sudah muncul."
       }
     ]
   },
