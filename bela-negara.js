@@ -25,7 +25,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Membangun dialog antarkelompok untuk mengatasi prasangka dan memperkuat kepercayaan.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini tepat karena dialog antarkelompok dapat mengatasi prasangka dan membangun kepercayaan yang diperlukan untuk menjaga persatuan masyarakat. Hal ini mencerminkan bela negara dalam menghadapi ancaman nonmiliter yang berpotensi mengganggu keutuhan NKRI. Pilihan ini menekankan penyelesaian sumber perpecahan melalui komunikasi dan saling pengertian antarkelompok."
+        "pembahasan": "Pilihan ini paling tepat karena dialog antarkelompok dapat mengatasi prasangka dan membangun kepercayaan yang diperlukan untuk menjaga persatuan masyarakat. Hal ini mencerminkan bela negara dalam menghadapi ancaman nonmiliter yang berpotensi mengganggu keutuhan NKRI. Oleh karena itu, pilihan ini paling tepat karena menekankan penyelesaian sumber perpecahan melalui komunikasi dan saling pengertian antarkelompok."
       },
       {
         "teks": "Meningkatkan kerja sama warga dalam mengawasi penyebaran paham yang memecah persatuan.",
@@ -40,17 +40,17 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menginspirasi siswa untuk tetap semangat belajar meskipun dalam kondisi yang serba terbatas.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menginspirasi siswa untuk tetap bersemangat belajar, yang penting, tetapi lebih berfokus pada dampaknya terhadap siswa daripada tindakan guru itu sendiri."
+        "pembahasan": "Pilihan ini menginspirasi siswa untuk mencintai tanah air, yang penting, tetapi lebih berfokus pada efek terhadap siswa daripada tindakan guru itu sendiri."
       },
       {
         "teks": "Dedikasi dan pengabdian guru sebagai wujud cinta terhadap bangsa.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena tindakan guru di daerah terpencil yang tetap berusaha memberikan pendidikan terbaik meskipun dengan fasilitas yang terbatas adalah bukti nyata dari dedikasi dan pengabdiannya. Dedikasi ini menunjukkan bahwa kesejahteraan pendidikan tidak hanya bergantung pada fasilitas, tetapi juga pada komitmen guru untuk mendidik dengan sepenuh hati. Dengan demikian, pilihan ini menyoroti inti dari tindakan guru sebagai wujud nyata dari cinta dan pengabdian terhadap bangsa."
+        "pembahasan": "Tindakan guru di daerah terpencil yang tetap berusaha memberikan pendidikan terbaik meskipun dengan fasilitas yang terbatas adalah bukti nyata dari dedikasi dan pengabdiannya. Dedikasi ini menunjukkan bahwa kesejahteraan pendidikan tidak hanya bergantung pada fasilitas, tetapi juga pada komitmen guru untuk mendidik dengan sepenuh hati. Dengan demikian, pilihan ini adalah jawaban yang paling tepat karena menyoroti inti dari tindakan guru sebagai wujud nyata dari cinta dan pengabdian terhadap bangsa."
       },
       {
         "teks": "Membangkitkan rasa tanggung jawab siswa untuk menghargai pendidikan yang mereka terima.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menekankan tanggung jawab siswa, yang relevan, tetapi kurang spesifik dalam menangkap esensi pengabdian guru."
+        "pembahasan": "Pilihan ini menekankan tanggung jawab sosial dan nasionalisme, yang relevan, tetapi kurang spesifik dalam menangkap esensi pengabdian guru."
       },
       {
         "teks": "Mendorong siswa untuk saling membantu dan bekerja sama dalam menghadapi tantangan pendidikan.",
@@ -60,7 +60,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menanamkan nilai-nilai kegigihan dan dedikasi melalui teladan yang diberikan oleh guru.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menanamkan nilai kegigihan dan dedikasi, yang penting, tetapi lebih bersifat umum dibandingkan dengan pengabdian langsung yang ditunjukkan oleh guru."
+        "pembahasan": "Pilihan ini menanamkan nilai-nilai kebangsaan, yang penting, tetapi lebih bersifat umum dibandingkan dengan pengabdian langsung yang ditunjukkan oleh guru."
       }
     ]
   },
@@ -70,12 +70,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memanfaatkan teknologi digital untuk memperkuat kesadaran nasional dan memperjuangkan keadilan di ranah publik.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini memanfaatkan teknologi digital, yang penting, tetapi lebih berfokus pada kesadaran daripada tindakan langsung yang memperjuangkan keadilan."
+        "pembahasan": "Pilihan ini tentang memanfaatkan teknologi digital penting, tetapi lebih berfokus pada kesadaran daripada tindakan langsung yang memperjuangkan keadilan."
       },
       {
         "teks": "Menggalang dukungan rakyat untuk memberantas praktik korupsi yang merusak fondasi negara.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat. Semangat Pangeran Diponegoro dalam melawan penjajahan Belanda dapat diadaptasi di era modern melalui upaya untuk memberantas korupsi, yang merupakan ancaman serius terhadap kedaulatan dan keadilan di Indonesia. Dengan menggalang dukungan rakyat untuk melawan korupsi, kita dapat memperkuat fondasi negara dan memastikan bahwa keadilan ditegakkan. Dengan demikian, pilihan ini secara langsung mengadaptasi semangat perjuangan Pangeran Diponegoro dalam konteks modern, melalui upaya memberantas korupsi yang merusak kedaulatan dan keadilan di Indonesia."
+        "pembahasan": "Semangat Pangeran Diponegoro dalam melawan penjajahan Belanda dapat diadaptasi di era modern melalui upaya untuk memberantas korupsi, yang merupakan ancaman serius terhadap kedaulatan dan keadilan di Indonesia. Dengan menggalang dukungan rakyat untuk melawan korupsi, kita dapat memperkuat fondasi negara dan memastikan bahwa keadilan ditegakkan. Dengan demikian, pilihan ini adalah jawaban yang paling tepat karena secara langsung mengadaptasi semangat perjuangan Pangeran Diponegoro dalam konteks modern, melalui upaya memberantas korupsi yang merusak kedaulatan dan keadilan di Indonesia."
       },
       {
         "teks": "Menginisiasi diplomasi aktif untuk memperkuat pengaruh Indonesia di tingkat internasional.",
@@ -85,12 +85,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mendorong revitalisasi ekonomi dengan fokus pada kemandirian dan keberlanjutan sumber daya lokal.",
         "bobot": 0,
-        "pembahasan": "Revitalisasi ekonomi juga penting, tetapi lebih terkait dengan kemandirian ekonomi daripada langsung memperjuangkan kedaulatan dan keadilan."
+        "pembahasan": "Pilihan ini tentang revitalisasi ekonomi juga penting, tetapi lebih terkait dengan kemandirian ekonomi daripada langsung memperjuangkan kedaulatan dan keadilan."
       },
       {
         "teks": "Menginspirasi generasi muda untuk terlibat aktif dalam proses demokrasi guna memastikan tegaknya kedaulatan rakyat.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mendorong keterlibatan dalam demokrasi, yang penting, tetapi dalam konteks ini memberantas korupsi lebih langsung mencerminkan semangat perjuangan Pangeran Diponegoro."
+        "pembahasan": "Pilihan ini mendorong keterlibatan dalam demokrasi adalah hal penting, tetapi dalam konteks ini, memberantas korupsi lebih langsung mencerminkan semangat perjuangan Pangeran Diponegoro."
       }
     ]
   },
@@ -130,7 +130,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Aktif berpartisipasi dalam program pemerintah dan inisiatif lokal yang bertujuan untuk menguatkan pertahanan dan keamanan nasional.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena mencerminkan kesadaran berbangsa dan bernegara secara praktis, yaitu melalui partisipasi aktif dalam program yang ditujukan untuk memperkuat pertahanan dan keamanan negara. Dengan terlibat dalam kegiatan tersebut, seseorang tidak hanya menunjukkan dedikasi terhadap kepentingan nasional, tetapi juga mendukung upaya pemerintah dalam mengamankan wilayah negara dari berbagai ancaman. Pilihan lain juga menunjukkan kesadaran berbangsa dan bernegara, tetapi tidak sefokus pilihan ini pada tindakan langsung."
+        "pembahasan": "Pilihan ini paling tepat karena secara langsung menekankan kesadaran berbangsa dan bernegara dengan cara yang operasional dan praktis, yaitu melalui partisipasi aktif dalam program-program yang secara spesifik ditujukan untuk menguatkan fondasi pertahanan dan keamanan negara. Dengan terlibat dalam kegiatan semacam ini, individu tidak hanya menunjukkan dedikasi mereka terhadap kepentingan nasional, tetapi juga secara praktis mendukung upaya-upaya pemerintah dalam mempertahankan dan mengamankan wilayah negara dari berbagai ancaman. Pilihan lain juga menunjukkan bentuk kesadaran berbangsa dan bernegara, tetapi pilihan ini langsung mengaitkan kesadaran tersebut dengan aksi nyata yang mendukung struktur pertahanan bangsa sehingga paling relevan."
       },
       {
         "teks": "Menjaga kesehatan fisik dan mental sebagai persiapan diri untuk dapat berkontribusi pada kebutuhan pertahanan negara.",
@@ -490,27 +490,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Pentingnya mempertahankan keberlangsungan negara ketika kedaulatan menghadapi ancaman.",
         "bobot": 5,
-        "pembahasan": "Pembentukan PDRI menunjukkan bahwa bela negara tidak hanya dilakukan melalui perlawanan bersenjata, tetapi juga dengan menjaga keberlangsungan pemerintahan dan eksistensi negara ketika kedaulatan terancam. Meskipun Yogyakarta diduduki dan para pemimpin Republik ditangkap, pemerintahan tetap berjalan sehingga keberadaan Republik Indonesia dapat dipertahankan."
+        "pembahasan": "Pembentukan PDRI menunjukkan bahwa bela negara tidak hanya dilakukan melalui perlawanan bersenjata, tetapi juga melalui upaya menjaga keberlangsungan pemerintahan dan eksistensi negara ketika kedaulatan sedang terancam. Meskipun Yogyakarta diduduki dan para pemimpin Republik ditangkap, pemerintahan Indonesia tidak berhenti. Pilihan ini paling tepat karena PDRI berfungsi memastikan negara tetap memiliki pemerintahan yang berjalan sehingga keberadaan Republik Indonesia tetap dipertahankan dalam situasi darurat. Karena itu, pilihan ini paling sesuai dengan nilai bela negara dalam menjaga keberlangsungan dan kedaulatan negara saat menghadapi ancaman."
       },
       {
         "teks": "Pentingnya membangun pemerintahan daerah untuk membantu pemerintah pusat menghadapi keadaan darurat.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini kurang tepat karena PDRI bukan sekadar pemerintahan daerah yang membantu pusat, melainkan penerus jalannya pemerintahan Republik Indonesia dalam keadaan darurat."
+        "pembahasan": "Pilihan ini kurang tepat karena PDRI bukan sekadar pemerintahan daerah."
       },
       {
         "teks": "Pentingnya perjuangan diplomasi untuk memperoleh dukungan internasional terhadap kemerdekaan Indonesia.",
         "bobot": 0,
-        "pembahasan": "Perjuangan diplomasi memang bagian penting perjuangan Indonesia, tetapi bukan makna utama pembentukan PDRI."
+        "pembahasan": "Pilihan ini memang menjadi bagian penting perjuangan Indonesia, tetapi bukan makna utama pembentukan PDRI."
       },
       {
         "teks": "Pentingnya menjaga hubungan antara pemerintah dan masyarakat dalam mempertahankan semangat perjuangan.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkaitan dengan semangat perjuangan, tetapi belum menunjukkan makna utama PDRI, yaitu menjaga keberlangsungan negara."
+        "pembahasan": "Pilihan ini berkaitan dengan semangat perjuangan."
       },
       {
         "teks": "Pentingnya membentuk kepemimpinan alternatif agar pelayanan pemerintahan tetap berjalan pada masa konflik.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih menekankan pelayanan pemerintahan, bukan upaya mempertahankan keberadaan dan kedaulatan negara."
+        "pembahasan": "Pilihan ini lebih menekankan pelayanan pemerintahan."
       }
     ]
   },
@@ -520,27 +520,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengajak masyarakat memperkuat kegiatan kebangsaan.",
         "bobot": 0,
-        "pembahasan": "Kegiatan kebangsaan dapat memperkuat rasa cinta tanah air, tetapi tidak langsung menghentikan informasi provokatif yang sedang beredar."
+        "pembahasan": "Pilihan ini kurang tepat karena kegiatan kebangsaan dapat memperkuat rasa cinta tanah air, tetapi tidak langsung menghentikan informasi provokatif yang sedang beredar."
       },
       {
         "teks": "Mengadakan dialog untuk memperkuat pemahaman antarkelompok.",
         "bobot": 0,
-        "pembahasan": "Dialog dapat membantu memperbaiki hubungan dan mengurangi salah paham antarkelompok. Namun, penyebaran informasi provokatif perlu dikendalikan terlebih dahulu agar konflik tidak meluas."
+        "pembahasan": "Pilihan ini kurang tepat karena dialog dapat membantu memperbaiki hubungan dan mengurangi salah paham antarkelompok. Namun, penyebaran informasi provokatif tetap perlu dikendalikan terlebih dahulu agar konflik tidak semakin meluas."
       },
       {
         "teks": "Memastikan kebenaran, menghentikan penyebaran, dan melaporkan konten.",
         "bobot": 5,
-        "pembahasan": "Bela negara juga diwujudkan dengan menghadapi ancaman nonmiliter terhadap persatuan. Memeriksa kebenaran mencegah penyebaran informasi yang belum jelas, menghentikan penyebaran membatasi dampaknya, dan melaporkan konten mencegah provokasi terus berkembang. Tindakan ini langsung menangani sumber ancaman."
+        "pembahasan": "Bela negara tidak hanya berkaitan dengan pertahanan fisik, tetapi juga dapat diwujudkan melalui tindakan menghadapi ancaman nonmiliter yang mengganggu persatuan. Dalam kasus ini, informasi provokatif sudah mulai memicu permusuhan antarkelompok sehingga tindakan yang dibutuhkan adalah langkah yang langsung menangani sumber ancaman. Pilihan ini paling tepat karena mencakup tindakan langsung terhadap sumber masalah. Memeriksa kebenaran mencegah penyebaran informasi yang belum jelas, menghentikan penyebaran membatasi dampaknya, dan melaporkan konten membantu mencegah provokasi terus berkembang. Jadi, pilihan ini paling tepat karena langsung mengatasi sumber ancaman sekaligus mencegah informasi provokatif berkembang menjadi konflik yang dapat mengganggu persatuan dan keutuhan NKRI."
       },
       {
         "teks": "Membagikan konten positif tentang persatuan di ruang digital.",
         "bobot": 0,
-        "pembahasan": "Konten positif tentang persatuan dapat memperkuat narasi kebangsaan, tetapi belum secara langsung menghentikan konten provokatif yang menjadi sumber ancaman."
+        "pembahasan": "Pilihan ini kurang tepat karena konten positif tentang persatuan dapat memperkuat narasi kebangsaan. Namun, langkah ini belum secara langsung menghentikan konten provokatif yang menjadi sumber ancaman."
       },
       {
         "teks": "Mengingatkan masyarakat agar tidak mudah terpancing informasi.",
         "bobot": 0,
-        "pembahasan": "Mengingatkan masyarakat merupakan bentuk kewaspadaan. Akan tetapi, tindakan ini masih sebatas pencegahan umum dan belum menangani informasi yang sudah memicu permusuhan."
+        "pembahasan": "Pilihan ini kurang tepat karena mengingatkan masyarakat agar tidak terpancing merupakan bentuk kewaspadaan. Akan tetapi, tindakan ini masih sebatas pencegahan umum dan belum menangani informasi yang sudah memicu permusuhan."
       }
     ]
   },
@@ -550,27 +550,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengawasi aktivitas kapal tersebut agar masyarakat memperoleh informasi mengenai pelanggaran yang terjadi.",
         "bobot": 0,
-        "pembahasan": "Tindakan ini hanya sebatas mengawasi sehingga belum menghasilkan tindak lanjut."
+        "pembahasan": "Pilihan ini hanya sebatas mengawasi sehingga belum menghasilkan tindak lanjut."
       },
       {
         "teks": "Mengajak nelayan lain menjaga wilayah perairan secara bersama agar kapal asing tidak kembali memasuki wilayah tersebut.",
         "bobot": 0,
-        "pembahasan": "Tindakan ini menunjukkan kepedulian, tetapi berpotensi mendorong masyarakat mengambil peran yang menjadi kewenangan aparat."
+        "pembahasan": "Pilihan ini menunjukkan kepedulian, tetapi berpotensi mendorong masyarakat mengambil peran yang seharusnya menjadi kewenangan aparat."
       },
       {
         "teks": "Mendokumentasikan aktivitas kapal lalu melaporkannya kepada aparat yang berwenang untuk ditindak sesuai hukum.",
         "bobot": 5,
-        "pembahasan": "Warga tetap berperan aktif menjaga kedaulatan dengan cara yang bertanggung jawab dan sesuai hukum. Dokumentasi dan laporan menjadi dasar penanganan oleh aparat tanpa menimbulkan risiko konflik atau tindakan di luar kewenangan."
+        "pembahasan": "Bela negara dalam menjaga kedaulatan wilayah tidak berarti masyarakat harus bertindak sendiri terhadap pihak yang melakukan pelanggaran. Warga tetap perlu berperan aktif, tetapi tindakan tersebut harus dilakukan melalui cara yang bertanggung jawab dan sesuai hukum. Pilihan ini paling tepat karena nelayan dapat membantu menjaga kedaulatan dengan mendokumentasikan pelanggaran dan melaporkannya kepada aparat yang berwenang. Dengan demikian, informasi dari masyarakat dapat digunakan sebagai dasar penanganan tanpa menimbulkan risiko konflik atau tindakan di luar kewenangan."
       },
       {
         "teks": "Menyampaikan kejadian tersebut kepada masyarakat agar kesadaran menjaga kekayaan laut Indonesia semakin meningkat.",
         "bobot": 0,
-        "pembahasan": "Tindakan ini lebih bersifat membangun kesadaran dan belum menangani pelanggaran yang terjadi."
+        "pembahasan": "Pilihan ini lebih bersifat membangun kesadaran."
       },
       {
         "teks": "Membentuk kelompok pengawasan masyarakat untuk membantu menjaga sumber daya laut di wilayah perbatasan.",
         "bobot": 0,
-        "pembahasan": "Tindakan ini merupakan pengawasan jangka panjang dan belum langsung menangani pelanggaran yang sedang terjadi."
+        "pembahasan": "Pilihan ini merupakan langkah pengawasan jangka panjang dan belum langsung menangani pelanggaran yang sedang terjadi."
       }
     ]
   },
