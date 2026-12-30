@@ -40,7 +40,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengutamakan semangat persatuan di tengah keberagaman peserta yang hadir.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini paling tepat karena Sila Ketiga Pancasila, \"Persatuan Indonesia\", menekankan pentingnya menjaga persatuan di tengah keberagaman yang ada di Indonesia. Dalam konteks peringatan Hari Kemerdekaan di Ibu Kota Nusantara, penerapan Sila Ketiga dapat diwujudkan dengan mengutamakan semangat persatuan di tengah keberagaman peserta, yang mungkin berasal dari berbagai suku, agama, dan latar belakang budaya."
+        "pembahasan": "Jawaban yang paling tepat adalah mengutamakan semangat persatuan di tengah keberagaman peserta yang hadir. Sila Ketiga Pancasila, \"Persatuan Indonesia,\" menekankan pentingnya menjaga persatuan di tengah keberagaman yang ada di Indonesia. Dalam konteks peringatan Hari Kemerdekaan di Ibu Kota Nusantara, penerapan Sila Ketiga dapat diwujudkan dengan mengutamakan semangat persatuan di tengah keberagaman peserta, yang mungkin berasal dari berbagai suku, agama, dan latar belakang budaya."
       },
       {
         "teks": "Memastikan seluruh kegiatan mencerminkan kebersamaan dan keadilan bagi semua peserta.",
@@ -55,7 +55,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mendorong kerja sama dan gotong royong dalam persiapan serta pelaksanaan acara.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini fokus pada kerja sama dan gotong royong, yang merupakan nilai penting, tetapi lebih dekat dengan pengamalan Sila Kelima."
+        "pembahasan": "Pilihan ini fokus pada kerja sama dan gotong royong, yang merupakan nilai penting, tetapi lebih mencerminkan Sila Kelima secara tidak langsung."
       },
       {
         "teks": "Memperkuat rasa bangga terhadap keindahan budaya lokal yang ditampilkan dalam setiap acara.",
@@ -75,12 +75,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengurangi perbedaan harga beras agar biaya hidup masyarakat antardaerah semakin seimbang.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini cukup dekat dengan jawaban yang tepat karena pemerataan harga dapat membantu masyarakat memperoleh pangan, tetapi harga yang seimbang hanya merupakan salah satu hasil dari kerja sama pangan, bukan dasarnya."
+        "pembahasan": "Pilihan ini merupakan pengecoh terdekat karena pemerataan harga dapat membantu masyarakat memperoleh pangan. Namun, harga yang lebih seimbang merupakan salah satu hasil yang diharapkan, sedangkan dasar kerja samanya adalah keterkaitan kebutuhan antardaerah."
       },
       {
         "teks": "Menjaga ketersediaan pangan sebagai kebutuhan bersama dalam satu kesatuan ekonomi nasional.",
         "bobot": 5,
-        "pembahasan": "Wawasan Nusantara memandang wilayah dan kehidupan masyarakat Indonesia sebagai satu kesatuan, termasuk dalam bidang ekonomi. Kelebihan pangan di suatu daerah perlu dilihat dalam hubungannya dengan kebutuhan masyarakat di daerah lain. Pilihan ini paling tepat karena menempatkan ketersediaan pangan sebagai kepentingan bersama bangsa. Batas daerah membagi wilayah pemerintahan, tetapi tidak memisahkan kebutuhan masyarakat dari kehidupan ekonomi nasional. Harga yang lebih seimbang merupakan salah satu hasil yang diharapkan, tetapi dasar kerja samanya adalah keterkaitan kebutuhan antardaerah. Kepentingan daerah penghasil tetap diperhatikan, sekaligus dihubungkan dengan kebutuhan masyarakat Indonesia secara keseluruhan."
+        "pembahasan": "Wawasan Nusantara memandang wilayah dan kehidupan masyarakat Indonesia sebagai satu kesatuan, termasuk dalam bidang ekonomi. Kelebihan pangan di suatu daerah perlu dilihat dalam hubungannya dengan kebutuhan masyarakat di daerah lain. Pilihan ini paling tepat karena menempatkan ketersediaan pangan sebagai kepentingan bersama bangsa. Batas daerah membagi wilayah pemerintahan, tetapi tidak memisahkan kebutuhan masyarakat dari kehidupan ekonomi nasional."
       },
       {
         "teks": "Memanfaatkan kelebihan produksi agar hasil pertanian nasional memiliki nilai jual yang lebih baik.",
@@ -90,7 +90,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memperkuat hubungan dagang agar setiap daerah memperoleh keuntungan sesuai sumbangannya.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mendukung hubungan dagang yang saling menguntungkan, tetapi pemenuhan kebutuhan pangan bersama tidak cukup didasarkan pada besarnya keuntungan sesuai sumbangan masing-masing."
+        "pembahasan": "Pilihan ini mendukung hubungan dagang yang saling menguntungkan, tetapi pemenuhan kebutuhan pangan bersama tidak cukup didasarkan pada besarnya keuntungan sesuai sumbangan masing-masing. Kepentingan daerah penghasil tetap diperhatikan, sekaligus dihubungkan dengan kebutuhan masyarakat Indonesia secara keseluruhan."
       }
     ]
   },
@@ -110,7 +110,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyesuaikan kontribusi dengan kemampuan dan menjamin manfaat bagi semua.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini tepat karena sila kelima Pancasila menekankan keadilan sosial dengan memperhatikan kemampuan dan kebutuhan setiap warga. Dalam gotong royong, keadilan bukan berarti semua orang harus memberikan sumbangan yang sama, melainkan setiap orang dapat berkontribusi sesuai kemampuannya dan memperoleh manfaat bersama. Dengan demikian, pilihan ini mengutamakan keadilan dalam pembagian tanggung jawab dan manfaat pembangunan."
+        "pembahasan": "Pilihan ini paling tepat karena sila kelima Pancasila menekankan keadilan sosial dengan memperhatikan kemampuan dan kebutuhan setiap warga. Dalam gotong royong, keadilan bukan berarti semua orang harus memberikan sumbangan yang sama, melainkan setiap orang dapat berkontribusi sesuai kemampuannya dan memperoleh manfaat bersama. Oleh karena itu, pilihan ini paling tepat karena mengutamakan keadilan dalam pembagian tanggung jawab dan manfaat pembangunan."
       },
       {
         "teks": "Menyamakan waktu kerja setiap warga agar pembagian tanggung jawab tetap adil.",
@@ -125,7 +125,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     ]
   },
   {
-    "soal": "Menurut sila ke-5 Pancasila, mengapa hak milik penting digunakan secara adil dan tidak merugikan orang lain?",
+    "soal": "Mengapa penting untuk menggunakan hak milik secara adil dan tidak merugikan orang lain menurut sila ke-5 Pancasila?",
     "opsi": [
       {
         "teks": "Karena hak milik harus selalu diprioritaskan di atas kepentingan orang lain.",
@@ -140,7 +140,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Karena penggunaan hak milik yang tidak adil melanggar prinsip keadilan sosial bagi seluruh rakyat Indonesia.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini tepat karena sila ke-5 Pancasila menekankan pentingnya keadilan sosial, yang berarti bahwa setiap warga negara harus menggunakan hak miliknya dengan cara yang adil dan bertanggung jawab, serta tidak merugikan orang lain. Penggunaan hak milik yang tidak adil dapat menimbulkan ketidakadilan dan ketimpangan dalam masyarakat, yang bertentangan dengan semangat Pancasila."
+        "pembahasan": "Penggunaan hak milik yang tidak adil melanggar prinsip keadilan sosial bagi seluruh rakyat Indonesia. Sila ke-5 Pancasila menekankan pentingnya keadilan sosial, yang berarti bahwa setiap warga negara harus menggunakan hak miliknya dengan cara yang adil dan bertanggung jawab, serta tidak merugikan orang lain. Penggunaan hak milik yang tidak adil dapat menimbulkan ketidakadilan dan ketimpangan dalam masyarakat, yang bertentangan dengan semangat Pancasila."
       },
       {
         "teks": "Karena hak milik hanya berlaku untuk kepentingan pribadi tanpa memperhatikan kepentingan umum.",
@@ -180,7 +180,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menjadi simbol konsensus nasional yang mengakomodasi keragaman dan menyatukan visi kebangsaan.",
         "bobot": 5,
-        "pembahasan": "Pancasila berfungsi sebagai pemersatu karena mampu menyatukan berbagai elemen masyarakat di Indonesia dengan keragaman yang ada. Dengan demikian, pilihan ini paling tepat karena langsung menjelaskan peran Pancasila dalam menyatukan visi kebangsaan di tengah keragaman."
+        "pembahasan": "Menjadi simbol konsensus nasional yang mengakomodasi keragaman dan menyatukan visi kebangsaan. Pancasila berfungsi sebagai pemersatu karena mampu menyatukan berbagai elemen masyarakat di Indonesia dengan keragaman yang ada. Dengan demikian, pilihan ini paling tepat karena langsung menjelaskan peran Pancasila dalam menyatukan visi kebangsaan di tengah keragaman."
       }
     ]
   },
@@ -190,7 +190,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menjadikan nilai ketuhanan sebagai landasan kebijakan tanpa mengutamakan agama tertentu.",
         "bobot": 5,
-        "pembahasan": "Pilihan ini tepat karena Pasal 29 ayat (1) UUD 1945 menegaskan bahwa negara berdasar atas Ketuhanan Yang Maha Esa. Prinsip ini menjadi landasan penyelenggaraan negara dengan tetap menghormati keberagaman agama. Pilihan ini menempatkan nilai Ketuhanan Yang Maha Esa sebagai landasan kehidupan bernegara."
+        "pembahasan": "Pilihan ini paling tepat karena Pasal 29 ayat (1) UUD 1945 menegaskan bahwa negara berdasar atas Ketuhanan Yang Maha Esa. Prinsip ini menjadi landasan penyelenggaraan negara dengan tetap menghormati keberagaman agama. Oleh karena itu, pilihan ini paling tepat karena menempatkan nilai Ketuhanan Yang Maha Esa sebagai landasan kehidupan bernegara."
       },
       {
         "teks": "Menjamin kebebasan setiap penduduk dalam menjalankan agama dan ibadahnya.",
@@ -235,12 +235,12 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Penghormatan terhadap perbedaan memungkinkan warga menjalankan tanggung jawab bersama secara setara.",
         "bobot": 5,
-        "pembahasan": "Kesepakatan warga menunjukkan bahwa perbedaan kebutuhan ibadah dapat diakomodasi tanpa mengurangi tanggung jawab dalam kehidupan bersama. Pilihan ini paling tepat karena penyesuaian jadwal membuka kesempatan bagi seluruh warga untuk berpartisipasi sekaligus tetap menjalankan keyakinannya. Kesetaraan dalam kasus ini terletak pada kesempatan berpartisipasi dan tanggung jawab yang sama, bukan pemaksaan jadwal yang mengabaikan kebutuhan sebagian warga. Perbedaan kebutuhan menjadi pertimbangan dalam mengatur kegiatan bersama, tanpa dijadikan alasan untuk membedakan kewajiban warga."
+        "pembahasan": "Kesepakatan warga menunjukkan bahwa perbedaan kebutuhan ibadah dapat diakomodasi tanpa mengurangi tanggung jawab dalam kehidupan bersama. Pilihan ini paling tepat karena penyesuaian jadwal membuka kesempatan bagi seluruh warga untuk berpartisipasi sekaligus tetap menjalankan keyakinannya. Kesetaraan dalam kasus ini terletak pada kesempatan berpartisipasi dan tanggung jawab yang sama, bukan pemaksaan jadwal yang mengabaikan kebutuhan sebagian warga."
       },
       {
         "teks": "Persatuan diperkuat melalui pembagian tanggung jawab berdasarkan kebutuhan setiap kelompok agama.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini tampak mengakomodasi kebutuhan kelompok, tetapi yang disesuaikan adalah waktu kegiatan, bukan pembagian tanggung jawab menurut agama."
+        "pembahasan": "Pilihan ini tampak mengakomodasi kebutuhan kelompok, tetapi yang disesuaikan adalah waktu kegiatan, bukan pembagian tanggung jawab menurut agama. Perbedaan kebutuhan menjadi pertimbangan dalam mengatur kegiatan bersama, tanpa dijadikan alasan untuk membedakan kewajiban warga."
       }
     ]
   },
@@ -350,7 +350,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memberikan pilihan beberapa kegiatan keagamaan yang dapat diikuti oleh penerima bantuan.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini memberi beberapa alternatif, tetapi jika kegiatan keagamaan tetap menjadi bagian wajib dari bantuan, kebebasan penerima belum sepenuhnya dihormati."
+        "pembahasan": "Pilihan ini memberi pilihan, tetapi jika kegiatan keagamaan tetap menjadi bagian wajib dari bantuan, kebebasan penerima belum sepenuhnya dihormati."
       },
       {
         "teks": "Mengadakan kegiatan kerohanian secara bersama dengan menyesuaikan latar belakang peserta.",
@@ -370,7 +370,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mengajukan pengujian peraturan menteri kepada MA, pengujian undang-undang kepada MK, dan laporan perilaku hakim kepada KY.",
         "bobot": 5,
-        "pembahasan": "Pembagian kewenangan MA, MK, dan KY dibedakan berdasarkan objek serta persoalan yang ditangani. MA berwenang menguji peraturan di bawah undang-undang terhadap undang-undang. MK menguji undang-undang terhadap UUD NRI Tahun 1945. Sementara itu, KY berwenang menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim. Pilihan ini paling tepat karena ketiga persoalan diarahkan kepada lembaga yang sesuai. Peraturan menteri diuji oleh MA, undang-undang diuji oleh MK, sedangkan dugaan pelanggaran perilaku hakim dilaporkan kepada KY."
+        "pembahasan": "Pembagian kewenangan MA, MK, dan KY dibedakan berdasarkan objek serta persoalan yang ditangani. MA berwenang menguji peraturan di bawah undang-undang terhadap undang-undang. MK menguji undang-undang terhadap UUD NRI Tahun 1945. KY berwenang menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim. Pilihan ini paling tepat karena ketiga persoalan diarahkan kepada lembaga yang sesuai. Peraturan menteri diuji oleh MA, undang-undang diuji oleh MK, sedangkan dugaan pelanggaran perilaku hakim dilaporkan kepada KY."
       },
       {
         "teks": "Mengajukan pengujian peraturan menteri dan undang-undang kepada MK serta laporan perilaku hakim kepada KY.",
@@ -383,9 +383,9 @@ window.BANK_SOAL = window.BANK_SOAL || {};
         "pembahasan": "Pilihan ini juga tidak tepat karena MA tidak berwenang menguji undang-undang terhadap UUD NRI Tahun 1945. Kewenangan tersebut dimiliki oleh MK."
       },
       {
-        "teks": "Mengajukan pengujian peraturan menteri kepada MA, pengujian undang-undang kepada MK, dan laporan perilaku hakim kepada MK.",
+        "teks": "Mengajukan pengujian peraturan menteri kepada MA, pengujian undang-undang kepada MK, dan laporan perilaku hakim kepada MA.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini tidak tepat karena dua langkah pertama sudah sesuai, tetapi MK tidak berwenang menangani laporan perilaku hakim pengadilan negeri. Dugaan pelanggaran perilaku hakim tersebut dilaporkan kepada KY."
+        "pembahasan": "Pilihan ini tidak tepat karena dua langkah pertama sudah sesuai, tetapi persoalan dalam narasi berkaitan dengan dugaan pelanggaran perilaku hakim sehingga paling tepat dilaporkan kepada KY."
       },
       {
         "teks": "Mengajukan pengujian peraturan menteri kepada MK, pengujian undang-undang kepada MA, dan laporan perilaku hakim kepada KY.",
@@ -428,9 +428,9 @@ window.BANK_SOAL = window.BANK_SOAL || {};
     "soal": "Presiden mengajukan RUU kepada DPR. Dalam pembahasan, DPR meminta perubahan pada beberapa ketentuan, sedangkan pemerintah tetap mempertahankan sebagian naskah awal. Langkah yang paling tepat adalah ...",
     "opsi": [
       {
-        "teks": "DPR dan Presiden melanjutkan pembahasan untuk memperoleh persetujuan bersama.",
+        "teks": "DPR dan Presiden melanjutkan pembahasan hingga mencapai kesepakatan atas rancangan tersebut.",
         "bobot": 5,
-        "pembahasan": "Dalam pembentukan undang-undang, Presiden memang memiliki hak mengajukan RUU kepada DPR, sedangkan DPR memegang kekuasaan membentuk undang-undang. Namun, kedua kewenangan tersebut tidak membuat salah satu pihak dapat menentukan substansi akhir RUU secara sepihak. Pasal 20 ayat (2) UUD NRI Tahun 1945 mengatur bahwa setiap RUU harus dibahas oleh DPR dan Presiden untuk memperoleh persetujuan bersama. Pilihan ini paling tepat karena perbedaan antara DPR dan pemerintah mengenai isi rancangan dibahas bersama untuk memperoleh persetujuan bersama. Jika persetujuan tidak tercapai, Pasal 20 ayat (3) mengatur bahwa RUU tersebut tidak boleh diajukan lagi dalam persidangan DPR masa itu. Artinya, DPR dan Presiden sama-sama terlibat dalam pembahasan dan persetujuan rancangan. Dengan demikian, langkah yang sesuai dengan mekanisme konstitusional adalah DPR dan Presiden melanjutkan pembahasan untuk memperoleh persetujuan bersama."
+        "pembahasan": "Dalam pembentukan undang-undang, Presiden memang memiliki hak mengajukan RUU kepada DPR, sedangkan DPR memegang kekuasaan membentuk undang-undang. Namun, kedua kewenangan tersebut tidak membuat salah satu pihak dapat menentukan substansi akhir RUU secara sepihak. Pasal 20 ayat (2) UUD NRI Tahun 1945 mengatur bahwa setiap RUU harus dibahas oleh DPR dan Presiden untuk memperoleh persetujuan bersama. Pilihan ini paling tepat karena perbedaan antara DPR dan pemerintah mengenai isi rancangan harus diselesaikan melalui pembahasan bersama sampai diperoleh kesepakatan terhadap RUU tersebut. Artinya, proses legislasi menempatkan DPR dan Presiden sama-sama terlibat dalam pembahasan dan persetujuan rancangan. Dengan demikian, langkah yang sesuai dengan mekanisme konstitusional adalah DPR dan Presiden melanjutkan pembahasan hingga mencapai kesepakatan atas rancangan tersebut."
       },
       {
         "teks": "Presiden menetapkan naskah awal karena RUU berasal dari pemerintah.",
@@ -500,7 +500,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyepakati jadwal yang tidak menghambat ibadah serta aturan kerja yang memberi ruang setara kepada seluruh anggota.",
         "bobot": 5,
-        "pembahasan": "Bhinneka Tunggal Ika menekankan bahwa perbedaan agama, kebiasaan, dan cara berkomunikasi tidak boleh menghambat kebersamaan. Dalam konteks soal, masalah utamanya adalah jadwal kelompok yang bertepatan dengan waktu ibadah sebagian anggota. Karena itu, solusi yang tepat harus tetap menghormati kebutuhan ibadah sekaligus menjaga keterlibatan semua anggota dalam kerja kelompok. Pilihan ini paling tepat karena jadwal disepakati bersama tanpa mengganggu waktu ibadah dan aturan kerja disusun agar setiap anggota memperoleh ruang yang setara. Sikap tersebut menunjukkan bahwa perbedaan dapat dikelola melalui kesepakatan yang tetap menjaga kebersamaan. Oleh karena itu, pilihan ini paling sesuai dengan Bhinneka Tunggal Ika karena menghargai perbedaan sekaligus mempertahankan kerja sama dan kesetaraan dalam kelompok."
+        "pembahasan": "Bhinneka Tunggal Ika menekankan bahwa perbedaan agama, kebiasaan, dan cara berkomunikasi tidak boleh menghambat kebersamaan. Dalam konteks soal, masalah utamanya adalah jadwal kelompok yang bertepatan dengan waktu ibadah sebagian anggota. Pilihan ini paling tepat karena jadwal disepakati bersama tanpa mengganggu waktu ibadah dan aturan kerja disusun agar setiap anggota memperoleh ruang yang setara. Sikap tersebut menunjukkan bahwa perbedaan dapat dikelola melalui kesepakatan yang tetap menjaga kebersamaan. Karena itu, solusi yang tepat harus tetap menghormati kebutuhan ibadah sekaligus menjaga keterlibatan semua anggota dalam kerja kelompok. Oleh karena itu, pilihan ini paling sesuai dengan Bhinneka Tunggal Ika karena menghargai perbedaan sekaligus mempertahankan kerja sama dan kesetaraan dalam kelompok."
       },
       {
         "teks": "Menggunakan jadwal yang dipilih mayoritas dan memberikan kelonggaran kepada anggota yang tidak dapat hadir.",
@@ -520,7 +520,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memperluas layanan pemerintah agar keterikatan warga dengan negara semakin kuat.",
         "bobot": 5,
-        "pembahasan": "Wawasan kebangsaan menekankan cara pandang yang mengutamakan persatuan, rasa memiliki terhadap bangsa, dan keutuhan NKRI. Dalam soal, masalah utama terjadi karena masyarakat perbatasan lebih bergantung pada negara tetangga akibat terbatasnya akses terhadap layanan nasional. Pilihan ini paling tepat karena perluasan layanan pemerintah dapat memperkuat kehadiran negara sekaligus meningkatkan keterikatan masyarakat perbatasan dengan Indonesia. Kebutuhan masyarakat pun terpenuhi tanpa mengurangi rasa kebersamaan sebagai bagian dari NKRI. Oleh karena itu, pilihan ini paling sesuai karena memperkuat kehadiran negara di wilayah perbatasan sekaligus membangun keterikatan masyarakat terhadap Indonesia sebagai bagian dari upaya menjaga keutuhan NKRI."
+        "pembahasan": "Wawasan kebangsaan menekankan cara pandang yang mengutamakan persatuan, rasa memiliki terhadap bangsa, dan keutuhan NKRI. Dalam soal, masalah utama terjadi karena masyarakat perbatasan lebih bergantung pada negara tetangga akibat terbatasnya akses terhadap layanan nasional. Pilihan ini paling tepat karena perluasan layanan pemerintah dapat memperkuat kehadiran negara sekaligus meningkatkan keterikatan masyarakat perbatasan dengan Indonesia. Dengan demikian, kebutuhan masyarakat terpenuhi tanpa mengurangi rasa kebersamaan sebagai bagian dari NKRI. Oleh karena itu, pilihan ini paling sesuai karena memperkuat kehadiran negara di wilayah perbatasan sekaligus membangun keterikatan masyarakat terhadap Indonesia sebagai bagian dari upaya menjaga keutuhan NKRI."
       },
       {
         "teks": "Mengembangkan ekonomi lokal agar kebutuhan warga dapat dipenuhi secara mandiri.",
@@ -595,7 +595,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memeriksa pengelolaan anggaran dan melaporkan hasilnya kepada lembaga perwakilan.",
         "bobot": 5,
-        "pembahasan": "Badan Pemeriksa Keuangan bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri. Berdasarkan Pasal 23E Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, hasil pemeriksaannya disampaikan kepada lembaga perwakilan sesuai kewenangannya. Pilihan ini paling tepat karena memuat kegiatan pemeriksaan dan pelaporan yang sesuai dengan tugas tersebut. Permintaan masyarakat tidak memberikan kewenangan untuk mengambil alih pengelolaan anggaran kementerian. Dengan demikian, hanya pilihan ini yang seluruh tindakannya sesuai dengan kewenangan Badan Pemeriksa Keuangan."
+        "pembahasan": "Badan Pemeriksa Keuangan bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri. Berdasarkan Pasal 23E Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, hasil pemeriksaannya disampaikan kepada lembaga perwakilan sesuai kewenangannya. Pilihan ini paling tepat karena memuat kegiatan pemeriksaan dan pelaporan yang sesuai dengan tugas tersebut. Permintaan masyarakat tidak memberikan kewenangan untuk mengambil alih pengelolaan anggaran kementerian. Dengan demikian, pilihan ini merupakan satu-satunya opsi yang seluruh tindakannya sesuai dengan kewenangan Badan Pemeriksa Keuangan."
       },
       {
         "teks": "Mengkaji pelaksanaan program dan mengendalikan pencairan anggaran berikutnya.",
@@ -680,7 +680,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Melakukan klarifikasi informasi bersama perwakilan kelompok agar prasangka tidak berkembang menjadi perpecahan.",
         "bobot": 5,
-        "pembahasan": "Sila ketiga Pancasila menekankan pentingnya menjaga persatuan Indonesia dengan menghindari sikap yang dapat memperbesar prasangka, konflik, dan perpecahan antarkelompok. Dalam kasus tersebut, masalah utama bukan hanya adanya video viral, tetapi juga narasi yang menyudutkan kelompok tertentu hingga memicu saling menyalahkan. Karena itu, tindakan yang paling tepat adalah langkah yang mampu meluruskan sumber kesalahpahaman sekaligus mencegah ketegangan berkembang lebih jauh. Pilihan ini paling tepat karena klarifikasi bersama perwakilan kelompok dapat memastikan informasi yang beredar diperiksa secara lebih objektif dan tidak ditafsirkan sepihak. Langkah ini juga melibatkan pihak-pihak terkait sehingga kesalahpahaman dapat diluruskan sebelum berkembang menjadi konflik yang lebih besar. Oleh karena itu, pilihan ini paling sesuai dengan sila Persatuan Indonesia karena berupaya mencegah perpecahan dengan meluruskan sumber kesalahpahaman dan menjaga hubungan antarkelompok tetap harmonis."
+        "pembahasan": "Sila ketiga Pancasila menekankan pentingnya menjaga persatuan Indonesia dengan menghindari sikap yang dapat memperbesar prasangka, konflik, dan perpecahan antarkelompok. Dalam kasus tersebut, masalah utama bukan hanya adanya video viral, tetapi juga narasi yang menyudutkan kelompok tertentu hingga memicu saling menyalahkan. Pilihan ini paling tepat karena klarifikasi bersama perwakilan kelompok dapat memastikan informasi yang beredar diperiksa secara lebih objektif dan tidak ditafsirkan sepihak. Langkah ini juga melibatkan pihak-pihak terkait sehingga kesalahpahaman dapat diluruskan sebelum berkembang menjadi konflik yang lebih besar. Karena itu, tindakan yang paling tepat adalah langkah yang mampu meluruskan sumber kesalahpahaman sekaligus mencegah ketegangan berkembang lebih jauh. Oleh karena itu, pilihan ini paling sesuai dengan sila Persatuan Indonesia karena berupaya mencegah perpecahan dengan meluruskan sumber kesalahpahaman dan menjaga hubungan antarkelompok tetap harmonis."
       },
       {
         "teks": "Mengadakan dialog antarkelompok setelah ketegangan muncul untuk memulihkan hubungan yang terganggu.",
@@ -690,7 +690,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Menyelenggarakan kegiatan bersama untuk memperkuat kebersamaan setelah situasi mulai terkendali.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini kurang tepat karena kegiatan bersama dapat memperkuat kebersamaan dan hubungan antarkelompok. Namun, langkah ini lebih efektif dilakukan setelah sumber konflik dan kesalahpahaman diselesaikan terlebih dahulu."
+        "pembahasan": "Pilihan ini kurang tepat karena kegiatan bersama dapat memperkuat kebersamaan dan hubungan antarkelompok. Namun, langkah ini lebih efektif dilakukan setelah sumber konflik dan kesalahpahaman sudah lebih dahulu diselesaikan."
       }
     ]
   },
@@ -705,7 +705,7 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Keputusan tetap berlaku meskipun pandangan pengurus terhadap program berbeda.",
         "bobot": 5,
-        "pembahasan": "Sila keempat Pancasila menekankan musyawarah, penghargaan terhadap pendapat, dan tanggung jawab dalam menjalankan keputusan bersama. Apabila musyawarah telah diupayakan tetapi mufakat belum tercapai, pemungutan suara dapat digunakan melalui prosedur yang demokratis. Dalam soal, pengurus telah menyepakati cara tersebut sehingga hasilnya menjadi keputusan bersama yang perlu dihormati. Pilihan ini paling tepat karena perbedaan pandangan tidak dengan sendirinya membatalkan keputusan yang diambil secara sah. Kelompok yang kalah tetap dapat menyampaikan kritik dan mengikuti evaluasi, sambil menjalankan keputusan yang telah ditetapkan."
+        "pembahasan": "Sila keempat Pancasila menekankan musyawarah, penghargaan terhadap pendapat, dan tanggung jawab dalam menjalankan keputusan bersama. Apabila musyawarah telah diupayakan, tetapi mufakat belum tercapai, pemungutan suara dapat digunakan melalui prosedur yang demokratis. Dalam soal, pengurus telah menyepakati cara tersebut sehingga hasilnya menjadi keputusan bersama yang perlu dihormati. Pilihan ini paling tepat karena perbedaan pandangan tidak dengan sendirinya membatalkan keputusan yang diambil secara sah. Kelompok yang kalah tetap dapat menyampaikan kritik dan mengikuti evaluasi, sambil menjalankan keputusan yang telah ditetapkan."
       },
       {
         "teks": "Dukungan terbanyak membuktikan bahwa alasan program terpilih paling benar.",
@@ -850,27 +850,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Membuka aspirasi tanpa menjadikannya pertimbangan keputusan.",
         "bobot": 5,
-        "pembahasan": "Sila keempat menekankan bahwa musyawarah tidak cukup hanya dengan membuka forum. Aspirasi harus benar-benar dipertimbangkan dalam pengambilan keputusan. Karena keputusan tetap mengikuti rencana awal tanpa mempertimbangkan masukan, forum tersebut hanya menjadi formalitas."
+        "pembahasan": "Pilihan ini paling tepat karena sila keempat menekankan bahwa musyawarah tidak cukup dilakukan hanya dengan membuka forum atau memberi kesempatan berbicara. Aspirasi yang disampaikan harus benar-benar dipertimbangkan dalam proses pengambilan keputusan. Pada soal, masalah utamanya adalah keputusan tetap mengikuti rencana awal tanpa mempertimbangkan masukan warga. Karena itu, forum yang dilakukan hanya menjadi formalitas dan tidak mencerminkan musyawarah yang bermakna."
       },
       {
         "teks": "Menetapkan keputusan setelah warga menyampaikan pendapat.",
         "bobot": 0,
-        "pembahasan": "Memberi kesempatan warga menyampaikan pendapat justru bagian dari musyawarah. Pilihan ini tidak menjelaskan letak pelanggarannya, yaitu pendapat warga yang diabaikan."
+        "pembahasan": "Pilihan ini kurang tepat karena memberi kesempatan kepada warga untuk menyampaikan pendapat justru merupakan bagian dari musyawarah. Pilihan ini tidak menjelaskan letak pelanggarannya, yaitu pendapat warga yang diabaikan dalam keputusan."
       },
       {
         "teks": "Menggunakan kewenangan meski terdapat perbedaan pandangan.",
         "bobot": 0,
-        "pembahasan": "Pemerintah tetap berwenang menetapkan keputusan. Perbedaan pandangan tidak berarti sila keempat dilanggar selama berbagai pendapat sudah dipertimbangkan secara adil."
+        "pembahasan": "Pilihan ini kurang tepat karena pemerintah tetap memiliki kewenangan untuk menetapkan keputusan. Adanya perbedaan pandangan juga tidak berarti sila keempat dilanggar, selama berbagai pendapat sudah dipertimbangkan secara adil sebelum keputusan diambil."
       },
       {
         "teks": "Mengutamakan efektivitas dibanding menyatukan pendapat.",
         "bobot": 0,
-        "pembahasan": "Efektivitas dapat menjadi salah satu pertimbangan kebijakan. Masalahnya bukan keinginan bertindak efektif, melainkan masukan warga yang tidak dipertimbangkan."
+        "pembahasan": "Pilihan ini kurang tepat karena efektivitas dapat menjadi salah satu pertimbangan dalam kebijakan. Yang membuat kasus ini bermasalah bukan karena pemerintah ingin bertindak efektif, tetapi karena masukan warga tidak dijadikan bahan pertimbangan."
       },
       {
         "teks": "Memakai rencana pemerintah tanpa menyerahkan keputusan kepada warga.",
         "bobot": 0,
-        "pembahasan": "Sila keempat tidak mengharuskan keputusan diserahkan sepenuhnya kepada warga. Musyawarah dapat berakhir pada keputusan pemerintah asalkan aspirasi dipertimbangkan."
+        "pembahasan": "Pilihan ini kurang tepat karena sila keempat tidak mengharuskan keputusan diserahkan sepenuhnya kepada warga. Musyawarah tetap dapat berakhir pada keputusan pemerintah, asalkan prosesnya mempertimbangkan aspirasi yang disampaikan."
       }
     ]
   },
@@ -880,27 +880,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memperlakukan warga secara manusiawi dengan menghormati martabat setiap orang.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkaitan dengan sila kedua, tetapi belum menjelaskan tindakan mempertemukan kelompok-kelompok warga dalam kegiatan bersama."
+        "pembahasan": "Pilihan ini mencerminkan penghormatan terhadap martabat manusia yang berkaitan dengan sila kedua, tetapi belum menjelaskan secara khusus tindakan mempertemukan kelompok-kelompok warga dalam kegiatan bersama."
       },
       {
         "teks": "Menentukan keputusan melalui musyawarah dengan mendengarkan pendapat setiap kelompok.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mencerminkan sila keempat, tetapi soal tidak menyebutkan pembahasan pendapat atau pengambilan keputusan melalui musyawarah. Mengajak warga menyiapkan acara bersama tidak otomatis menunjukkan proses musyawarah."
+        "pembahasan": "Pilihan ini mencerminkan sila keempat, tetapi soal tidak menyebutkan adanya pembahasan pendapat atau pengambilan keputusan melalui musyawarah. Mengajak warga menyiapkan acara bersama tidak otomatis menunjukkan proses musyawarah."
       },
       {
         "teks": "Memberikan kebebasan kepada warga untuk beribadah sesuai keyakinan masing-masing.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkaitan dengan sila pertama, sedangkan soal tidak membahas ibadah atau kebebasan beragama."
+        "pembahasan": "Pilihan ini berkaitan dengan sila pertama, sedangkan soal tidak membahas pelaksanaan ibadah atau kebebasan beragama."
       },
       {
         "teks": "Membagi tugas dan biaya kegiatan secara adil kepada setiap kelompok.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini berkaitan dengan sila kelima, tetapi pembagian tugas dan biaya tidak dijelaskan dalam soal."
+        "pembahasan": "Pilihan ini menekankan keadilan dalam pembagian tugas dan biaya yang berkaitan dengan sila kelima, tetapi pembagian tersebut tidak dijelaskan."
       },
       {
         "teks": "Membangun kebersamaan antarwarga dengan tetap menghargai perbedaan budaya mereka.",
         "bobot": 5,
-        "pembahasan": "Sila ketiga, Persatuan Indonesia, mengajarkan kebersamaan di tengah keberagaman. Ketua RW mengajak warga menyiapkan satu acara bersama dan tetap memberi ruang bagi tradisi masing-masing. Keduanya menunjukkan persatuan yang menghargai keberagaman."
+        "pembahasan": "Sila ketiga Pancasila, Persatuan Indonesia, mengajarkan pentingnya membangun kebersamaan di tengah keberagaman masyarakat. Persatuan memungkinkan warga bekerja sama untuk kepentingan bersama sekaligus mempertahankan identitas budayanya. Pilihan ini paling tepat karena tindakan ketua RW menghubungkan dua hal: mengajak kelompok warga menyiapkan satu acara bersama dan tetap memberikan ruang bagi tradisi masing-masing. Keduanya menunjukkan persatuan yang menghargai keberagaman. Dengan demikian, dasar pilihan ini adalah upaya membangun kebersamaan antarkelompok sambil tetap menghargai perbedaan budaya."
       }
     ]
   },
@@ -915,22 +915,22 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Memperbarui sistem menggunakan data pengaduan sebelumnya agar hasil penilaian lebih konsisten.",
         "bobot": 0,
-        "pembahasan": "Pembaruan sistem dapat meningkatkan konsistensi, tetapi data sebelumnya belum tentu mampu menggambarkan konteks setiap pengaduan."
+        "pembahasan": "Pilihan ini dapat meningkatkan konsistensi sistem, tetapi data sebelumnya belum tentu mampu menggambarkan konteks setiap pengaduan."
       },
       {
         "teks": "Memeriksa kembali kondisi warga sebelum menjadikan rekomendasi AI sebagai dasar keputusan akhir.",
         "bobot": 5,
-        "pembahasan": "Nilai Kemanusiaan yang Adil dan Beradab menempatkan manusia sebagai pertimbangan utama. Pedoman etika kecerdasan artifisial pemerintah juga menempatkan AI sebagai pendukung aktivitas manusia, bukan penentu keputusan yang menyangkut kemanusiaan. Dengan memeriksa kondisi warga, keterbatasan sistem tidak langsung merugikan mereka."
+        "pembahasan": "Penggunaan AI yang sesuai dengan nilai Kemanusiaan yang Adil dan Beradab harus tetap menempatkan manusia sebagai pertimbangan utama ketika teknologi digunakan untuk mengambil keputusan yang berdampak pada masyarakat. Pedoman Etika Kecerdasan Artifisial pemerintah juga menekankan nilai kemanusiaan serta menempatkan AI sebagai pendukung aktivitas manusia, bukan sebagai penentu keputusan yang menyangkut kemanusiaan. Pilihan ini paling tepat karena petugas tetap memanfaatkan AI, tetapi melakukan pemeriksaan terhadap kondisi sebenarnya sebelum keputusan akhir ditetapkan. Dengan demikian, keterbatasan sistem tidak langsung merugikan warga. Oleh karena itu, pilihan ini paling kuat mencerminkan nilai kemanusiaan karena keputusan yang berdampak pada masyarakat tetap berada dalam pertimbangan dan tanggung jawab manusia."
       },
       {
         "teks": "Menggunakan AI pada pengaduan yang memiliki informasi lengkap agar hasil penilaian lebih akurat.",
         "bobot": 0,
-        "pembahasan": "Pembatasan ini mengurangi risiko kesalahan, tetapi belum menyelesaikan persoalan ketika laporan penting memiliki informasi terbatas."
+        "pembahasan": "Pilihan ini mengurangi risiko kesalahan dengan membatasi penggunaan AI, tetapi belum menyelesaikan persoalan ketika suatu laporan penting memiliki informasi yang terbatas."
       },
       {
         "teks": "Memberikan kesempatan kepada warga untuk melengkapi laporan ketika hasil penilaian sistem kurang sesuai.",
         "bobot": 0,
-        "pembahasan": "Ini langkah yang baik, tetapi koreksi baru dilakukan setelah sistem menghasilkan penilaian yang kurang sesuai."
+        "pembahasan": "Pilihan ini memberikan kesempatan kepada warga untuk melengkapi informasi dan merupakan langkah yang baik, tetapi koreksi baru dilakukan setelah sistem menghasilkan penilaian yang kurang sesuai."
       }
     ]
   },
@@ -940,27 +940,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mahkamah Konstitusi menetapkan undang-undang pengganti setelah memperoleh persetujuan dari Presiden.",
         "bobot": 0,
-        "pembahasan": "Persetujuan Presiden tidak memberi Mahkamah Konstitusi kewenangan untuk menetapkan undang-undang pengganti."
+        "pembahasan": "Pilihan ini keliru karena persetujuan Presiden tidak memberikan kewenangan kepada Mahkamah Konstitusi untuk menetapkan undang-undang pengganti."
       },
       {
         "teks": "Dewan Perwakilan Rakyat membahas perubahan undang-undang bersama Presiden sesuai putusan.",
         "bobot": 5,
-        "pembahasan": "Berdasarkan Pasal 24C ayat (1) UUD 1945, Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Sementara itu, Pasal 20 ayat (1) dan (2) mengatur bahwa DPR memegang kekuasaan membentuk undang-undang dengan pembahasan bersama Presiden. Jadi, perubahan undang-undang dilakukan melalui proses legislasi tersebut. Putusan Mahkamah Konstitusi tetap mengikat; pembahasan perubahan bukan proses meminta persetujuan atas putusan itu."
+        "pembahasan": "Soal ini menguji perbedaan kewenangan menguji dan membentuk undang-undang. Berdasarkan Pasal 24C ayat (1) UUD 1945, Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Pasal 20 ayat (1) dan ayat (2) mengatur bahwa Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang, dengan pembahasan rancangan bersama Presiden untuk memperoleh persetujuan bersama. Pilihan ini paling tepat karena perubahan undang-undang sebagai tindak lanjut putusan dilakukan melalui proses legislasi tersebut."
       },
       {
         "teks": "Presiden mengubah pasal yang dibatalkan melalui peraturan pemerintah sebagai pelaksanaan putusan.",
         "bobot": 0,
-        "pembahasan": "Peraturan pemerintah berfungsi menjalankan undang-undang sehingga tidak dapat digunakan untuk mengubah pasalnya."
+        "pembahasan": "Pilihan ini keliru karena peraturan pemerintah berfungsi menjalankan undang-undang, sehingga tidak dapat digunakan untuk mengubah pasalnya."
       },
       {
         "teks": "Mahkamah Agung menyusun pasal pengganti sebagai pedoman pelaksanaan putusan Mahkamah Konstitusi.",
         "bobot": 0,
-        "pembahasan": "Mahkamah Agung tidak berwenang membentuk pasal undang-undang pengganti. Kewenangan ujinya menyangkut peraturan di bawah undang-undang terhadap undang-undang."
+        "pembahasan": "Pilihan ini keliru karena Mahkamah Agung tidak berwenang membentuk pasal undang-undang pengganti; kewenangan pengujian peraturannya menyangkut peraturan di bawah undang-undang terhadap undang-undang."
       },
       {
         "teks": "Majelis Permusyawaratan Rakyat menetapkan perubahan undang-undang melalui pembahasan dalam sidang paripurna.",
         "bobot": 0,
-        "pembahasan": "Majelis Permusyawaratan Rakyat berwenang mengubah dan menetapkan UUD, bukan perubahan undang-undang biasa."
+        "pembahasan": "Pilihan ini keliru karena Majelis Permusyawaratan Rakyat berwenang mengubah dan menetapkan UUD, bukan menetapkan perubahan undang-undang biasa. Putusan Mahkamah Konstitusi tetap mengikat. Pembahasan perubahan undang-undang merupakan tindak lanjut untuk menyesuaikan pengaturan, bukan proses meminta persetujuan atas putusan tersebut."
       }
     ]
   },
@@ -1000,27 +1000,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "DPR menyusun Peraturan Pemerintah kemudian menyerahkannya kepada Presiden.",
         "bobot": 0,
-        "pembahasan": "DPR bukan lembaga yang menyusun Peraturan Pemerintah lalu menyerahkannya kepada Presiden untuk ditetapkan."
+        "pembahasan": "Pilihan ini kurang tepat karena DPR bukan lembaga yang menyusun Peraturan Pemerintah lalu menyerahkannya kepada Presiden untuk ditetapkan."
       },
       {
         "teks": "Presiden menetapkan Peraturan Pemerintah dengan mengacu pada undang-undang yang berlaku.",
         "bobot": 5,
-        "pembahasan": "Pasal 5 ayat (2) UUD NRI Tahun 1945 menegaskan bahwa Presiden menetapkan Peraturan Pemerintah untuk menjalankan undang-undang sebagaimana mestinya. Peraturan Pemerintah merupakan aturan pelaksana, dan persetujuan DPR bukan syarat penetapannya."
+        "pembahasan": "Pasal 5 ayat (2) UUD NRI Tahun 1945 menegaskan bahwa Presiden menetapkan Peraturan Pemerintah untuk menjalankan undang-undang sebagaimana mestinya. Artinya, Peraturan Pemerintah merupakan aturan pelaksana yang berfungsi menjabarkan ketentuan dalam undang-undang agar dapat diterapkan secara lebih teknis dan operasional. Dalam proses tersebut, persetujuan DPR bukan syarat untuk menetapkan Peraturan Pemerintah. Oleh karena itu, pilihan ini paling tepat karena Presiden memiliki kewenangan untuk menetapkan Peraturan Pemerintah dengan tetap berpedoman pada undang-undang yang menjadi dasar pembentukannya. Dengan demikian, ketika suatu undang-undang membutuhkan aturan teknis untuk pelaksanaannya, Presiden dapat menetapkan Peraturan Pemerintah berdasarkan undang-undang tersebut tanpa memerlukan persetujuan DPR."
       },
       {
         "teks": "Presiden dan DPR menyetujui Peraturan Pemerintah sebelum diberlakukan.",
         "bobot": 0,
-        "pembahasan": "Peraturan Pemerintah tidak dibentuk melalui persetujuan bersama Presiden dan DPR. Persetujuan bersama berlaku pada pembentukan undang-undang."
+        "pembahasan": "Pilihan ini juga tidak tepat karena Peraturan Pemerintah tidak dibentuk melalui mekanisme persetujuan bersama antara Presiden dan DPR."
       },
       {
         "teks": "Presiden menetapkan Peraturan Pemerintah setelah memperoleh persetujuan DPR.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini keliru karena menjadikan persetujuan DPR sebagai syarat, padahal UUD memberikan kewenangan tersebut langsung kepada Presiden."
+        "pembahasan": "Pilihan ini keliru karena menempatkan persetujuan DPR sebagai syarat sebelum Presiden menetapkan Peraturan Pemerintah, padahal kewenangan tersebut diberikan langsung kepada Presiden oleh UUD NRI Tahun 1945."
       },
       {
         "teks": "DPR menetapkan materi pelaksanaan kemudian Presiden menyempurnakan aturannya.",
         "bobot": 0,
-        "pembahasan": "DPR tidak menetapkan materi pelaksanaan undang-undang untuk kemudian disempurnakan Presiden."
+        "pembahasan": "Pilihan ini juga tidak sesuai karena DPR tidak menetapkan terlebih dahulu materi pelaksanaan undang-undang yang kemudian disempurnakan Presiden. Mekanisme ini berbeda dengan pembentukan undang-undang, yang memang melibatkan DPR dan Presiden dalam pembahasan serta persetujuan bersama."
       }
     ]
   },
@@ -1030,27 +1030,27 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Mempertemukan para pemuda untuk menyelesaikan persoalan melalui dialog bersama.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini mencerminkan penyelesaian konflik melalui dialog bersama sehingga bukan jawaban pengecualian."
+        "pembahasan": "Pilihan ini mencerminkan penyelesaian konflik melalui dialog bersama."
       },
       {
         "teks": "Mengadakan kegiatan lintas lingkungan untuk membangun kembali hubungan antarpemuda.",
         "bobot": 0,
-        "pembahasan": "Kegiatan lintas lingkungan membangun kembali hubungan antarpemuda sehingga sesuai dengan persatuan."
+        "pembahasan": "Pilihan ini lebih kuat dalam membangun kembali hubungan karena melibatkan kegiatan lintas lingkungan."
       },
       {
         "teks": "Mengembangkan kegiatan sesuai karakter tiap lingkungan agar hubungan tetap terkendali.",
         "bobot": 5,
-        "pembahasan": "Inilah pengecualiannya. Kegiatan sesuai karakter tiap lingkungan terdengar positif, tetapi masih memisahkan kegiatan berdasarkan lingkungan dan belum membangun kembali kebersamaan lintas kelompok setelah konflik."
+        "pembahasan": "Bhinneka Tunggal Ika menekankan bahwa perbedaan latar belakang, lingkungan, maupun kelompok tetap harus ditempatkan dalam semangat persatuan. Nilai tersebut sejalan dengan sila ke-3 Pancasila, Persatuan Indonesia, yang mendorong masyarakat mengutamakan kebersamaan dan mencegah perbedaan berkembang menjadi perpecahan. Pilihan ini merupakan jawaban yang tepat untuk pertanyaan “kecuali”. Mengembangkan kegiatan pemuda sesuai karakter tiap lingkungan memang terdengar positif karena dapat membuat hubungan antarkelompok lebih terkendali. Namun, tindakan tersebut masih mempertahankan kegiatan berdasarkan lingkungan masing-masing dan belum secara langsung membangun kembali kebersamaan lintas kelompok setelah konflik."
       },
       {
         "teks": "Membuat kesepakatan bersama untuk mencegah provokasi yang dapat memicu permusuhan.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menunjukkan komitmen bersama untuk mencegah provokasi sehingga sesuai dengan persatuan."
+        "pembahasan": "Pilihan ini menunjukkan komitmen bersama untuk mencegah provokasi yang dapat memicu permusuhan."
       },
       {
         "teks": "Membangun komunikasi antarpemuda agar perbedaan tidak kembali berkembang menjadi konflik.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini memperkuat komunikasi agar perbedaan tidak kembali menjadi konflik sehingga sesuai dengan persatuan."
+        "pembahasan": "Pilihan ini memperkuat komunikasi agar perbedaan tidak kembali berkembang menjadi konflik. Keempat tindakan tersebut lebih langsung mendukung persatuan dan hubungan antarkelompok."
       }
     ]
   },
@@ -1060,22 +1060,22 @@ window.BANK_SOAL = window.BANK_SOAL || {};
       {
         "teks": "Perbedaan latar belakang dapat diterima selama setiap pihak tetap menjalankan tanggung jawabnya.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini menekankan penerimaan perbedaan dan tanggung jawab masing-masing, tetapi belum menunjukkan bagaimana perbedaan dipadukan dalam kebersamaan."
+        "pembahasan": "Pilihan ini menekankan penerimaan terhadap perbedaan dan tanggung jawab masing-masing, tetapi belum menunjukkan bagaimana perbedaan tersebut dipadukan dalam kebersamaan."
       },
       {
         "teks": "Perbedaan cara kerja perlu diselaraskan agar koordinasi berlangsung lebih efektif.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini lebih berfokus pada penyelarasan cara kerja agar koordinasi efektif."
+        "pembahasan": "Pilihan ini lebih berfokus pada penyelarasan cara kerja agar koordinasi berjalan efektif."
       },
       {
         "teks": "Perbedaan kemampuan dapat dimanfaatkan melalui pembagian peran yang sesuai.",
         "bobot": 0,
-        "pembahasan": "Pilihan ini hanya menekankan pembagian peran berdasarkan kemampuan."
+        "pembahasan": "Pilihan ini menekankan pembagian peran berdasarkan kemampuan."
       },
       {
         "teks": "Perbedaan yang ada dapat saling melengkapi ketika diarahkan pada tujuan bersama.",
         "bobot": 5,
-        "pembahasan": "Bhinneka Tunggal Ika berarti keberagaman tidak menghalangi persatuan. Perbedaan tidak hanya diterima, tetapi juga saling melengkapi ketika diarahkan pada tujuan bersama, tanpa harus dihilangkan."
+        "pembahasan": "Bhinneka Tunggal Ika mengandung makna bahwa keberagaman tidak menjadi penghalang bagi terciptanya persatuan. Perbedaan latar belakang, kebiasaan, cara kerja, maupun kemampuan tetap dapat dipertahankan selama setiap pihak mampu membangun kebersamaan dalam mencapai tujuan yang sama. Dalam kasus tersebut, warga lokal dan relawan berasal dari berbagai daerah serta memiliki kebiasaan dan cara kerja yang berbeda. Perbedaan itu sempat menimbulkan ketidaksepahaman, tetapi mereka tidak menjadikannya alasan untuk bekerja sendiri-sendiri. Mereka justru menyesuaikan peran dan tetap bekerja sama dalam menangani kebakaran hutan. Pilihan ini paling tepat karena menunjukkan bahwa perbedaan tidak hanya diterima, tetapi juga dapat menjadi unsur yang saling melengkapi ketika diarahkan pada tujuan bersama. Hal ini paling utuh mencerminkan semangat Bhinneka Tunggal Ika, yaitu tetap bersatu tanpa harus menghilangkan perbedaan."
       },
       {
         "teks": "Perbedaan peran dapat dikelola agar kerja sama tetap berjalan secara tertib.",
