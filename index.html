@@ -182,12 +182,15 @@
   .ket-durasi.salah{color:#8b0000}
   @media (max-width:420px){
     .login-card{padding-left:16px;padding-right:16px}
-    .field.durasi .icon{width:40px}
-    .durasi-wrap{gap:3px;padding:6px}
-    .durasi-wrap .lbl{font-size:12px;padding-left:2px}
-    .durasi-wrap select{padding:9px 1px}
+    .durasi-wrap{gap:4px;padding:6px}
+    .durasi-wrap select{width:clamp(44px,12.7vw,50px);height:37px;padding:0 4px}
   }
-  @media (max-width:340px){ .field.durasi .icon{display:none} }
+  @media (max-width:359px){
+    .field.durasi .icon{width:40px}
+    .durasi-wrap{gap:2px;padding:6px 4px}
+    .durasi-wrap .lbl{font-size:12px;padding-left:2px}
+    .durasi-wrap select{width:42px;padding:0}
+  }
 
   /* ============ PEMBAHASAN ============ */
   .rv-title{font-size:20px;font-weight:700;color:#222;margin-bottom:6px}
