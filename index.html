@@ -489,8 +489,8 @@
     $('ketDurasi').textContent = selisih > 0 ? 'Durasi: ' + teksDurasi(selisih) : PESAN_WAKTU;
     $('ketDurasi').classList.toggle('salah', selisih <= 0);
   }
-  aturWaktu('mulai', [0, 30, 0]);   // default MULAI
-  aturWaktu('akhir', [0, 0, 0]);    // default BERAKHIR
+  aturWaktu('mulai', [1, 10, 0]);   // default MULAI
+  aturWaktu('akhir', [0, 40, 0]);   // default BERAKHIR
   ['mulai', 'akhir'].forEach(p => ['Jam', 'Menit', 'Detik'].forEach(k =>
     $(p + k).addEventListener('change', () => { aturWaktu(p); perbaruiKeterangan(); })));
   perbaruiKeterangan();
